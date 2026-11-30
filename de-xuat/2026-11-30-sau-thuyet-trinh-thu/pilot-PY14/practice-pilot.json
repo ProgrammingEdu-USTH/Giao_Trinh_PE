@@ -1,0 +1,242 @@
+{
+  "ghiChu": "Thí điểm đề xuất, CHƯA nối vào khoá. Các bài code theo đúng khuôn exercises[] của PE_Python_DA/source/practice.json.",
+  "bai": "PY14",
+  "deLoi": {
+    "kyNang": "theo dõi trạng thái qua vòng lặp",
+    "dauVao": "một list số nguyên không âm",
+    "quyTac": "chỉ cộng phần tử đạt điều kiện của đề; list rỗng cho 0",
+    "dauRa": "biến total",
+    "loiCanBat": ["bỏ điều kiện", "nhầm >= với >", "đặt lại total trong vòng lặp", "gán đè thay vì cộng dồn"]
+  },
+  "duDoan": {
+    "id": "PY14-pilot-du-doan",
+    "type": "mcq",
+    "prompt": "Chạy đoạn này sẽ in gì?\n\nweights = [2, 3, 4]\ntotal = 0\nfor weight in weights:\n    if weight >= 3:\n        total += weight\nprint(total)",
+    "options": [
+      {"id": "a", "text": "7", "feedback": "Đúng. Chỉ 3 và 4 đạt điều kiện, nên tổng là 7."},
+      {"id": "b", "text": "9", "feedback": "9 là cộng cả 2. Điều kiện weight >= 3 đã loại số 2."},
+      {"id": "c", "text": "4", "feedback": "4 là số cuối. Phép += cộng dồn chứ không gán đè."}
+    ],
+    "correctOption": "a"
+  },
+  "tuDungBang": {
+    "id": "PY14-pilot-bang-vet",
+    "type": "code",
+    "title": "Tự điền bảng vết",
+    "prompt": "Tính bằng tay, chưa chạy máy. Với weights = [2, 5, 1, 3] và quy tắc chỉ cộng số từ 3 trở lên, gán vào bang một list ghi giá trị của total SAU mỗi lượt lặp.",
+    "mode": "script",
+    "starter": "# Điền bằng tay: giá trị total sau từng lượt, theo thứ tự.\nbang = []\n",
+    "referenceSolution": "bang = []\ntotal = 0\nfor weight in weights:\n    if weight >= 3:\n        total += weight\n    bang.append(total)\n",
+    "tests": [{"name": "Bốn lượt", "input": [2, 5, 1, 3], "expected": [0, 5, 5, 8]}],
+    "hints": ["Số bị loại không làm total đổi, nhưng lượt đó vẫn có một ô trong bảng."],
+    "inputVariable": "weights",
+    "resultVariable": "bang",
+    "bienTheSai": ["bang = [2, 7, 8, 11]\n", "bang = [5, 8]\n"]
+  },
+  "chuDe": [
+    {
+      "chuDe": "giao-hang",
+      "id": "PY14-pilot-chude-giao-hang",
+      "type": "code",
+      "title": "Chuyến hàng lớn",
+      "prompt": "Hệ thống cung cấp weights là khối lượng (kg) của từng kiện hàng. Chỉ kiện từ 3 kg trở lên được đưa vào chuyến lớn. Gán tổng khối lượng các kiện đó vào total. Không có kiện nào thì total là 0.",
+      "mode": "script",
+      "starter": "# Hệ thống cung cấp weights; gán kết quả vào total.\n",
+      "referenceSolution": "total = 0\nfor weight in weights:\n    if weight >= 3:\n        total += weight\n",
+      "tests": [
+        {"name": "Có phần tử bị bỏ", "input": [2, 3, 4], "expected": 7},
+        {"name": "Đúng ngưỡng", "input": [3], "expected": 3},
+        {"name": "Dãy rỗng", "input": [], "expected": 0},
+        {"name": "Có số 0", "input": [0, 3], "expected": 3}
+      ],
+      "hints": ["Đặt total bằng 0 trước vòng lặp.", "Chỉ cộng khi weight >= 3."],
+      "inputVariable": "weights",
+      "resultVariable": "total",
+      "bienTheSai": [
+        "total = sum(weights)\n",
+        "total = 0\nfor weight in weights:\n    if weight > 3:\n        total += weight\n",
+        "total = 0\nfor weight in weights:\n    if weight >= 3:\n        total = weight\n"
+      ]
+    },
+    {
+      "chuDe": "quan-ca-phe",
+      "id": "PY14-pilot-chude-quan-ca-phe",
+      "type": "code",
+      "title": "Quỹ tích điểm của quán",
+      "prompt": "Hệ thống cung cấp cups là số cốc của từng đơn hôm nay. Chỉ đơn từ 3 cốc trở lên được cộng vào quỹ tích điểm. Gán tổng số cốc của các đơn đó vào total. Không có đơn nào thì total là 0.",
+      "mode": "script",
+      "starter": "# Hệ thống cung cấp cups; gán kết quả vào total.\n",
+      "referenceSolution": "total = 0\nfor cup in cups:\n    if cup >= 3:\n        total += cup\n",
+      "tests": [
+        {"name": "Có phần tử bị bỏ", "input": [2, 3, 4], "expected": 7},
+        {"name": "Đúng ngưỡng", "input": [3], "expected": 3},
+        {"name": "Dãy rỗng", "input": [], "expected": 0},
+        {"name": "Có số 0", "input": [0, 3], "expected": 3}
+      ],
+      "hints": ["Đặt total bằng 0 trước vòng lặp.", "Chỉ cộng khi cup >= 3."],
+      "inputVariable": "cups",
+      "resultVariable": "total",
+      "bienTheSai": [
+        "total = sum(cups)\n",
+        "total = 0\nfor cup in cups:\n    if cup > 3:\n        total += cup\n",
+        "total = 0\nfor cup in cups:\n    if cup >= 3:\n        total = cup\n"
+      ]
+    },
+    {
+      "chuDe": "tro-choi",
+      "id": "PY14-pilot-chude-tro-choi",
+      "type": "code",
+      "title": "Chuỗi combo",
+      "prompt": "Hệ thống cung cấp damage là sát thương của từng đòn trong một trận. Chỉ đòn từ 3 điểm trở lên được tính vào combo. Gán tổng sát thương của các đòn đó vào total. Trận không có đòn nào thì total là 0.",
+      "mode": "script",
+      "starter": "# Hệ thống cung cấp damage; gán kết quả vào total.\n",
+      "referenceSolution": "total = 0\nfor hit in damage:\n    if hit >= 3:\n        total += hit\n",
+      "tests": [
+        {"name": "Có phần tử bị bỏ", "input": [2, 3, 4], "expected": 7},
+        {"name": "Đúng ngưỡng", "input": [3], "expected": 3},
+        {"name": "Dãy rỗng", "input": [], "expected": 0},
+        {"name": "Có số 0", "input": [0, 3], "expected": 3}
+      ],
+      "hints": ["Đặt total bằng 0 trước vòng lặp.", "Chỉ cộng khi hit >= 3."],
+      "inputVariable": "damage",
+      "resultVariable": "total",
+      "bienTheSai": [
+        "total = sum(damage)\n",
+        "total = 0\nfor hit in damage:\n    if hit > 3:\n        total += hit\n",
+        "total = 0\nfor hit in damage:\n    if hit >= 3:\n        total = hit\n"
+      ]
+    },
+    {
+      "chuDe": "am-nhac",
+      "id": "PY14-pilot-chude-am-nhac",
+      "type": "code",
+      "title": "Danh sách phát chính",
+      "prompt": "Hệ thống cung cấp minutes là độ dài (phút) của từng bài hát. Chỉ bài từ 3 phút trở lên được đưa vào danh sách chính. Gán tổng số phút của các bài đó vào total. Không có bài nào thì total là 0.",
+      "mode": "script",
+      "starter": "# Hệ thống cung cấp minutes; gán kết quả vào total.\n",
+      "referenceSolution": "total = 0\nfor minute in minutes:\n    if minute >= 3:\n        total += minute\n",
+      "tests": [
+        {"name": "Có phần tử bị bỏ", "input": [2, 3, 4], "expected": 7},
+        {"name": "Đúng ngưỡng", "input": [3], "expected": 3},
+        {"name": "Dãy rỗng", "input": [], "expected": 0},
+        {"name": "Có số 0", "input": [0, 3], "expected": 3}
+      ],
+      "hints": ["Đặt total bằng 0 trước vòng lặp.", "Chỉ cộng khi minute >= 3."],
+      "inputVariable": "minutes",
+      "resultVariable": "total",
+      "bienTheSai": [
+        "total = sum(minutes)\n",
+        "total = 0\nfor minute in minutes:\n    if minute > 3:\n        total += minute\n",
+        "total = 0\nfor minute in minutes:\n    if minute >= 3:\n        total = minute\n"
+      ]
+    }
+  ],
+  "tuGiai": [
+    {
+      "id": "PY14-pilot-e1",
+      "type": "code",
+      "title": "Tự giải 1 · Đơn lớn",
+      "prompt": "cups là số cốc của từng đơn. Gán vào total tổng số cốc của các đơn từ 10 cốc trở lên. Không có đơn nào thì total là 0.",
+      "mode": "script",
+      "starter": "# Hệ thống cung cấp cups; gán kết quả vào total.\n",
+      "referenceSolution": "total = 0\nfor cup in cups:\n    if cup >= 10:\n        total += cup\n",
+      "tests": [
+        {"name": "Trộn lớn nhỏ", "input": [12, 9, 10], "expected": 22},
+        {"name": "Toàn đơn nhỏ", "input": [9, 9], "expected": 0},
+        {"name": "Dãy rỗng", "input": [], "expected": 0},
+        {"name": "Đúng ngưỡng", "input": [10], "expected": 10}
+      ],
+      "hints": [],
+      "inputVariable": "cups",
+      "resultVariable": "total",
+      "bienTheSai": [
+        "total = 0\nfor cup in cups:\n    if cup > 10:\n        total += cup\n",
+        "total = sum(cups)\n"
+      ]
+    },
+    {
+      "id": "PY14-pilot-e2",
+      "type": "code",
+      "title": "Tự giải 2 · Đòn mạnh",
+      "prompt": "damage là sát thương của từng đòn. Gán vào total tổng sát thương của các đòn HƠN 7 điểm. Không có đòn nào thì total là 0.",
+      "mode": "script",
+      "starter": "# Hệ thống cung cấp damage; gán kết quả vào total.\n",
+      "referenceSolution": "total = 0\nfor hit in damage:\n    if hit > 7:\n        total += hit\n",
+      "tests": [
+        {"name": "Có đòn đúng 7", "input": [7, 8, 2], "expected": 8},
+        {"name": "Chỉ có đúng 7", "input": [7], "expected": 0},
+        {"name": "Hai đòn mạnh", "input": [20, 7, 9], "expected": 29},
+        {"name": "Dãy rỗng", "input": [], "expected": 0}
+      ],
+      "hints": [],
+      "inputVariable": "damage",
+      "resultVariable": "total",
+      "bienTheSai": [
+        "total = 0\nfor hit in damage:\n    if hit >= 7:\n        total += hit\n",
+        "total = sum(damage)\n"
+      ]
+    },
+    {
+      "id": "PY14-pilot-e3",
+      "type": "code",
+      "title": "Tự giải 3 · Bài ngắn",
+      "prompt": "minutes là độ dài (phút) của từng bài hát. Gán vào total tổng số phút của các bài không quá 2 phút. Không có bài nào thì total là 0.",
+      "mode": "script",
+      "starter": "# Hệ thống cung cấp minutes; gán kết quả vào total.\n",
+      "referenceSolution": "total = 0\nfor minute in minutes:\n    if minute <= 2:\n        total += minute\n",
+      "tests": [
+        {"name": "Trộn dài ngắn", "input": [1, 2, 3], "expected": 3},
+        {"name": "Toàn bài dài", "input": [3, 4], "expected": 0},
+        {"name": "Đúng ngưỡng", "input": [2], "expected": 2},
+        {"name": "Dãy rỗng", "input": [], "expected": 0}
+      ],
+      "hints": [],
+      "inputVariable": "minutes",
+      "resultVariable": "total",
+      "bienTheSai": [
+        "total = 0\nfor minute in minutes:\n    if minute < 2:\n        total += minute\n",
+        "total = sum(minutes)\n"
+      ]
+    }
+  ],
+  "kiemLaiBuoiSau": {
+    "id": "PY14-pilot-buoi-sau",
+    "type": "code",
+    "title": "Làm lại ở buổi sau",
+    "prompt": "weights là khối lượng (kg) của từng kiện. Gán vào total tổng khối lượng các kiện từ 6 kg trở lên. Không có kiện nào thì total là 0.",
+    "mode": "script",
+    "starter": "# Hệ thống cung cấp weights; gán kết quả vào total.\n",
+    "referenceSolution": "total = 0\nfor weight in weights:\n    if weight >= 6:\n        total += weight\n",
+    "tests": [
+      {"name": "Có kiện bị bỏ", "input": [6, 5, 7], "expected": 13},
+      {"name": "Không đủ ngưỡng", "input": [5], "expected": 0},
+      {"name": "Dãy rỗng", "input": [], "expected": 0},
+      {"name": "Hai kiện đúng ngưỡng", "input": [6, 6], "expected": 12}
+    ],
+    "hints": [],
+    "inputVariable": "weights",
+    "resultVariable": "total",
+    "bienTheSai": [
+      "total = 0\nfor weight in weights:\n    if weight > 6:\n        total += weight\n",
+      "total = sum(weights)\n"
+    ]
+  },
+  "chuyenGiao": {
+    "id": "PY14-pilot-sua-loi",
+    "type": "code",
+    "title": "Tìm và sửa lỗi",
+    "prompt": "Đoạn có sẵn cho sai tổng. Sửa để total đúng quy tắc: chỉ cộng kiện từ 3 kg trở lên, không có kiện nào thì total là 0.",
+    "mode": "script",
+    "starter": "for weight in weights:\n    total = 0\n    if weight >= 3:\n        total += weight\n",
+    "referenceSolution": "total = 0\nfor weight in weights:\n    if weight >= 3:\n        total += weight\n",
+    "tests": [
+      {"name": "Hai kiện được cộng", "input": [3, 4], "expected": 7},
+      {"name": "Kiện nhỏ đứng cuối", "input": [3, 2], "expected": 3},
+      {"name": "Dãy rỗng", "input": [], "expected": 0}
+    ],
+    "hints": [],
+    "inputVariable": "weights",
+    "resultVariable": "total",
+    "bienTheSai": ["total = 0\nfor weight in weights:\n    total += weight\n"]
+  }
+}
