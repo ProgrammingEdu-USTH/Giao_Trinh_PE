@@ -4,7 +4,7 @@
 
 ## Mở bản thử
 
-Tải [demo/quan-may-bai-hoc.html](demo/quan-may-bai-hoc.html) (nút *Download raw file*), mở bằng Chrome hoặc Edge. Cần mạng: Python và phông chữ tải từ ngoài. Lần chạy mã đầu tiên tải Python, đo được khoảng 5 giây trên máy soạn.
+Tải [demo/quan-may-bai-hoc.html](demo/quan-may-bai-hoc.html) (nút *Download raw file*), mở bằng Chrome hoặc Edge. Cần mạng: Python và phông chữ tải từ ngoài. Lần chạy mã đầu tiên tải Python, đo được 5–9 giây trên máy soạn.
 
 | Tự dựng bảng (ML05) | Vặn tốc độ học (ML05) | Viết mã (PY14) |
 |---|---|---|
