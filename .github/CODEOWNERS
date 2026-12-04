@@ -1,0 +1,8 @@
+# Người được GitHub tự mời review khi PR chạm vùng này. Đọc từ nhánh ĐÍCH của PR.
+# Chỉ dùng team có quyền ghi vào repo này (giao-trinh, production).
+
+# Giáo trình đang chạy
+/PE_Python_DA/ @ProgrammingEdu-USTH/giao-trinh
+
+# CI, quy trình
+/.github/      @ProgrammingEdu-USTH/production
