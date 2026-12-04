@@ -1,8 +1,9 @@
 # Người được GitHub tự mời review khi PR chạm vùng này. Đọc từ nhánh ĐÍCH của PR.
-# Chỉ dùng team có quyền ghi vào repo này (giao-trinh, production).
+# Dòng sau thắng dòng trước.
 
-# Giáo trình đang chạy
-/PE_Python_DA/ @ProgrammingEdu-USTH/giao-trinh
+# Mọi nội dung giáo trình: một reviewer chuyên trách (chỉ review, không nhận việc làm).
+# GitHub bỏ qua chính tác giả PR, nên PR của reviewer này sẽ không tự mời lại người đó.
+*              @SiPhung953
 
-# CI, quy trình
+# CI và quy trình: team production
 /.github/      @ProgrammingEdu-USTH/production
