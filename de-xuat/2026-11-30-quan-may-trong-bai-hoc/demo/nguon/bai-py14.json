@@ -1,0 +1,88 @@
+{
+  "schema": "ca-quan-may/v0",
+  "ma": "PY14",
+  "ten": "Quỹ tích điểm của quán",
+  "canh": "quay-tich-diem",
+  "nguon": "Đề lõi, bộ ca và đề tự giải giữ nguyên thí điểm PY14 (PR #3, thư mục de-xuat/2026-11-30-sau-thuyet-trinh-thu/pilot-PY14). Bài gốc: PY14 của PE_Python_DA.",
+  "hamGiai": "total = 0\nfor cup in cups:\n    if cup >= 3:\n        total += cup\n",
+  "bo": {
+    "doan": [[2, 3, 4], 3],
+    "bang": [[2, 5, 1, 3], 3],
+    "E1": [[12, 9, 10], 10, ">="],
+    "E2": [[7, 8, 2], 7, ">"],
+    "E3": [[1, 2, 3], 2, "<="],
+    "S": [[6, 5, 7], 6, ">="]
+  },
+  "buoc": [
+    {
+      "loai": "giao-ca",
+      "ten": "Giao ca",
+      "loi": "Mình lập **quỹ tích điểm**: chỉ đơn từ **3 ly trở lên** mới được cộng số ly vào quỹ. Cuối ngày mình cần tổng đó, đừng để mình cộng tay.",
+      "bang": {"cot": ["Đơn", "Số ly"], "hang": [["1", "2"], ["2", "3"], ["3", "4"]]},
+      "ghiChu": "Không có đơn nào thì quỹ là 0.",
+      "canh": {"bo": "doan", "tinh": false}
+    },
+    {
+      "loai": "doan",
+      "ten": "Đoán",
+      "loi": "Chưa chạy gì. Đoạn mã dưới in ra số nào?",
+      "ma": "cups = [2, 3, 4]\ntotal = 0\nfor cup in cups:\n    if cup >= 3:\n        total += cup\nprint(total)",
+      "o": [{"nhan": "Số in ra", "tinh": "tong:doan"}],
+      "sauKhiLat": {"bo": "doan", "tinh": true},
+      "giaiThich": "Đơn 2 ly không đạt. 3 + 4 = 7 vào quỹ."
+    },
+    {
+      "loai": "bang",
+      "ten": "Tự dựng bảng",
+      "loi": "Đơn hôm nay là `[2, 5, 1, 3]`. Ghi giá trị `total` **sau từng lượt lặp**. Mỗi ô đúng thì quầy đánh dấu đơn đó.",
+      "bo": "bang",
+      "cot": ["Lượt", "cup", "total sau lượt"],
+      "hang": [
+        ["1", "2", {"tinh": "vet0:bang"}],
+        ["2", "5", {"tinh": "vet1:bang"}],
+        ["3", "1", {"tinh": "vet2:bang"}],
+        ["4", "3", {"tinh": "vet3:bang"}]
+      ],
+      "cuoi": []
+    },
+    {
+      "loai": "viet",
+      "ten": "Viết mã",
+      "loi": "Giờ viết mã. Quán sẽ bỏ vào quỹ **đúng con số mã của bạn tính ra** cho đơn hôm nay.",
+      "kieu": "script",
+      "goi": [],
+      "bien": "cups",
+      "ketQua": "total",
+      "khung": "# Hệ thống cung cấp cups (số ly của từng đơn).\n# Gán kết quả vào total.\n",
+      "ca": [
+        {"vao": [2, 3, 4], "can": 7},
+        {"vao": [3], "can": 3},
+        {"vao": [], "can": 0},
+        {"vao": [0, 3], "can": 3}
+      ],
+      "loiThuongGap": [
+        {"ca": 0, "ra": 9, "noi": "Mã đang cộng cả đơn 2 ly. Chỉ cộng khi `cup >= 3`."},
+        {"ca": 0, "ra": 4, "noi": "Quỹ chỉ còn đơn cuối: dùng `+=` để cộng dồn, không gán đè."},
+        {"ca": 1, "ra": 0, "noi": "Đơn đúng 3 ly phải được tính: dùng `>=`, không phải `>`."}
+      ],
+      "duong": {"bo": "doan"},
+      "canh": {"bo": "doan", "tinh": false}
+    },
+    {
+      "loai": "khong-canh",
+      "ten": "Đề không cảnh",
+      "loi": "Hết cảnh. Tự tính `total` cho ba đề rồi **nộp cả ba**. Đạt khi đúng ít nhất 2 đề, trong đó **đề 2 bắt buộc đúng**.",
+      "de": ["E1", "E2", "E3"],
+      "dat": {"toiThieu": 2, "batBuoc": [2]},
+      "oNhap": ["total"]
+    },
+    {
+      "loai": "ca-sau",
+      "ten": "Ca ngày mai",
+      "loi": "Một ngày sau, không mở lại ca cũ: tính `total` cho đề này.",
+      "de": ["S"],
+      "dat": {"toiThieu": 1, "batBuoc": []},
+      "oNhap": ["total"]
+    }
+  ]
+}

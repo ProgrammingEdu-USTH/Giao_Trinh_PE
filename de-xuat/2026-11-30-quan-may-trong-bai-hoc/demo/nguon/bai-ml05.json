@@ -1,0 +1,114 @@
+{
+  "schema": "ca-quan-may/v0",
+  "ma": "ML05",
+  "ten": "Bảng dự báo ngày mai",
+  "canh": "bang-du-bao",
+  "nguon": "Số liệu, đề và ca kiểm giữ nguyên phiếu ML05 ở nhánh test-ML-nam (commit aa127b8, PE_Machine_Learning/source/primm.json). Phần thêm: câu chuyện, cảnh, bước tự dựng bảng và bước vặn tốc độ học.",
+  "hamGiai": "def gd_step(x, y, w, b, lr):\n    x, y = np.asarray(x, dtype=float), np.asarray(y, dtype=float)\n    if x.ndim != 1 or x.size == 0 or x.shape != y.shape or not np.isfinite(lr) or lr < 0:\n        raise ValueError(\"Đầu vào không hợp lệ\")\n    error = w * x + b - y\n    return float(w - lr * np.mean(error * x)), float(b - lr * error.mean())",
+  "bo": {
+    "B": [[0, 2], [1, 5], 0, 0, 0.1],
+    "D2": [[0, 2], [1, 5], 1, 0.5, 0.1],
+    "E1": [[1, 3], [3, 7], 0, 0, 0.1],
+    "E2": [[-1, 2], [0, 5], 1, 1, 0.2],
+    "E3": [[-2, 1], [-5, 1], 2, -1, 0.3],
+    "E4": [[-2, 2], [1, -1], 0, 0, 0.2],
+    "R1": [[0, 3], [2, 8], 0, 0, 0.2],
+    "R2": [[1, 3], [0, 5], 1, 0, 0.25],
+    "R3": [[-1, 2], [-1, 5], 2, 1, 0.3],
+    "R4": [[-3, 3], [2, -2], 0, 0, 0.1],
+    "S": [[-1, 3], [0, 6], 1, 1, 0.1]
+  },
+  "buoc": [
+    {
+      "loai": "giao-ca",
+      "ten": "Giao ca",
+      "loi": "Tối nào mình cũng phải đoán mai bán **hơn hay kém ngày thường** bao nhiêu để pha sẵn. Mình đoán bằng đường thẳng `ŷ = w·x + b`. Đang để `w = 0`, `b = 0` nên ngày nào mình cũng đoán như thường. Bạn chỉnh giúp mình nhé.",
+      "bang": {
+        "cot": ["Ngày", "x: nóng hơn thường (×5°C)", "y: bán hơn thường (chục ly)"],
+        "hang": [["1", "0", "1"], ["2", "2", "5"]]
+      },
+      "ghiChu": "Phần dư r = ŷ − y. r dương là pha thừa, r âm là khách phải đợi.",
+      "canh": {"bo": "B", "du": false}
+    },
+    {
+      "loai": "doan",
+      "ten": "Đoán",
+      "phieu": "A",
+      "loi": "Chưa chạy gì cả. Với `w = 0`, `b = 0`, tốc độ học `lr = 0.1`: hai phần dư là bao nhiêu, và sau **một** bước cập nhật thì `w`, `b` mới là bao nhiêu?",
+      "o": [
+        {"nhan": "Phần dư ngày 1", "tinh": "du0:B"},
+        {"nhan": "Phần dư ngày 2", "tinh": "du1:B"},
+        {"nhan": "w mới", "tinh": "w:B"},
+        {"nhan": "b mới", "tinh": "b:B"}
+      ],
+      "sauKhiLat": {"bo": "B", "du": true, "buocMoi": true},
+      "giaiThich": "Hai phần dư −1 và −5 cho gradient theo w là −5, theo b là −3. Bước 0,1 đưa đường về `w = 0,5`, `b = 0,3`: cả hai ngày bớt thiếu."
+    },
+    {
+      "loai": "bang",
+      "ten": "Tự dựng bảng",
+      "loi": "Giờ tự tính bằng tay một bước từ `w = 1`, `b = 0.5`, `lr = 0.1`. **Mỗi ô đúng** thì cảnh vẽ thêm một mảnh: bạn đang tự dựng nên hình.",
+      "bo": "D2",
+      "cot": ["x", "y", "ŷ = w·x + b", "r = ŷ − y", "r·x"],
+      "hang": [
+        ["0", "1", {"tinh": "yhat0:D2"}, {"tinh": "du0:D2"}, {"tinh": "rx0:D2"}],
+        ["2", "5", {"tinh": "yhat1:D2"}, {"tinh": "du1:D2"}, {"tinh": "rx1:D2"}]
+      ],
+      "cuoi": [
+        {"nhan": "gradient theo w = trung bình r·x", "tinh": "gw:D2"},
+        {"nhan": "gradient theo b = trung bình r", "tinh": "gb:D2"},
+        {"nhan": "w mới", "tinh": "w:D2"},
+        {"nhan": "b mới", "tinh": "b:D2"}
+      ]
+    },
+    {
+      "loai": "van",
+      "ten": "Vặn tốc độ học",
+      "loi": "Từ `w = 0`, `b = 0`, vặn tốc độ học rồi xem đường nhảy tới đâu sau **một** bước. Sai số `J` là trung bình của r² chia 2.",
+      "bo": "B",
+      "num": {"ten": "Tốc độ học lr", "min": 0, "max": 1, "step": 0.05, "dau": 0.1},
+      "nhiemVu": [
+        {"ten": "Một bước đưa J xuống dưới 0,1", "kieu": "duoi", "moc": 0.1},
+        {"ten": "Tìm một lr làm J tệ hơn cả lúc chưa sửa", "kieu": "hon-dau"}
+      ]
+    },
+    {
+      "loai": "viet",
+      "ten": "Viết hàm",
+      "loi": "Viết `gd_step`. Chạy đạt thì quán dùng **chính hàm của bạn** để chỉnh đường 12 bước liền, bắt đầu từ `w = 0`, `b = 0`.",
+      "kieu": "ham",
+      "goi": ["numpy"],
+      "khung": "import numpy as np\n\ndef gd_step(x, y, w, b, lr):\n    # Trả (w_moi, b_moi). Cả hai gradient dùng phần dư của w, b CŨ.\n    # Báo ValueError nếu kích thước sai hoặc lr không hợp lệ.\n    pass\n",
+      "ca": [
+        {"goi": "gd_step([1, 3], [2, 4], 0, 0, 0.1)", "can": [0.7, 0.3]},
+        {"goi": "gd_step([1, 2], [3, 5], 2, 1, 0.5)", "can": [2, 1]},
+        {"goi": "gd_step([1], [2], 3, 4, 0)", "can": [3, 4]},
+        {"goi": "gd_step([1], [1], 0, 0, -1)", "loi": "ValueError"}
+      ],
+      "loiThuongGap": [
+        {"ca": 0, "ra": [0.7, 0.16], "noi": "Bạn đã cập nhật `w` trước rồi dùng `w` mới để tính gradient của `b`. Tính **cả hai** gradient từ phần dư cũ rồi mới đổi tham số."}
+      ],
+      "duong": {"bo": "B", "buoc": 12, "lr": 0.2},
+      "canh": {"bo": "B", "du": false}
+    },
+    {
+      "loai": "khong-canh",
+      "ten": "Đề không cảnh",
+      "phieu": "E",
+      "loi": "Hết cảnh. Đóng mã lại, tự tính `w` và `b` mới cho bốn đề rồi **nộp cả bốn** mới thấy đáp án. Đạt khi đúng ít nhất 3 đề, trong đó **đề 2 bắt buộc đúng**.",
+      "de": ["E1", "E2", "E3", "E4"],
+      "lamLai": ["R1", "R2", "R3", "R4"],
+      "dat": {"toiThieu": 3, "batBuoc": [2]},
+      "oNhap": ["w mới", "b mới"]
+    },
+    {
+      "loai": "ca-sau",
+      "ten": "Ca ngày mai",
+      "phieu": "S",
+      "loi": "Một ngày sau, không mở lại ca cũ: tính `w` và `b` mới cho đề này.",
+      "de": ["S"],
+      "dat": {"toiThieu": 1, "batBuoc": []},
+      "oNhap": ["w mới", "b mới"]
+    }
+  ]
+}
