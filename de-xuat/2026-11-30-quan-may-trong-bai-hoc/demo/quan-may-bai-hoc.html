@@ -1,0 +1,1573 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quán Mây trong bài học (bản thử)</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Quán Mây. Taken from the team prototype (claude.ai artifact f3d755bb, version 1795568344-61d5); edit here from now on. */
+:root { color-scheme: light; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+img { max-width: 100%; }
+/* Layout: a slim shop bar, then one screen per episode: the stage (do) beside Linh (why). */
+:root {
+  --bg: #f4ede1; --surface: #fffaf1; --surface-2: #f6efe1; --ink: #221d17; --ink-2: #5a5146; --ink-3: #94897a; --line: #dbcfba; --edge: #2b241d; --drop: #2b241d;
+  --accent: #d65a22; --accent-ink: #9a3c0a; --accent-soft: #fde3cf; --brand: #1d6f5c; --brand-ink: #ffffff; --brand-soft: #d9eee4;
+  --ok: #176b43; --ok-soft: #d8efd9; --bad: #ac2f2f; --bad-soft: #fbdedb;
+  --floor: #ecd8b2; --floor-2: #ddc397; --wall: #6f9087; --sky: #cde8f1; --ground: #c6d8bd;
+  --s-one: #2a78d6; --s-guess: #eb6834; --s-two: #1baf7a; --code-bg: #231e19; --code-ink: #f6ecd9;
+  --o1: #2f74b8; --o2: #b85730; --o3: #1f805f; --o4: #7459c2; --o5: #8f6c10;
+  --display: 'Baloo 2', 'Be Vietnam Pro', system-ui, sans-serif; --body: 'Be Vietnam Pro', system-ui, sans-serif; --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #191612; --surface: #231f19; --surface-2: #2c271f; --ink: #f2e9d8; --ink-2: #c3b7a3; --ink-3: #8d8270; --line: #453d31; --edge: #d9cbb0; --drop: #050403;
+    --accent: #ff9256; --accent-ink: #ffb58c; --accent-soft: #46291a; --brand: #6fd0b4; --brand-ink: #0b231c; --brand-soft: #1c3b31;
+    --ok: #6ad89c; --ok-soft: #1b3a29; --bad: #ff9088; --bad-soft: #45211f;
+    --floor: #4d3f2c; --floor-2: #433726; --wall: #486a61; --sky: #17303a; --ground: #21332a;
+    --s-one: #5a9fee; --s-guess: #f0763e; --s-two: #2fbd86; --code-bg: #100d0a; --code-ink: #eee2cb;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #191612; --surface: #231f19; --surface-2: #2c271f; --ink: #f2e9d8; --ink-2: #c3b7a3; --ink-3: #8d8270; --line: #453d31; --edge: #d9cbb0; --drop: #050403;
+  --accent: #ff9256; --accent-ink: #ffb58c; --accent-soft: #46291a; --brand: #6fd0b4; --brand-ink: #0b231c; --brand-soft: #1c3b31;
+  --ok: #6ad89c; --ok-soft: #1b3a29; --bad: #ff9088; --bad-soft: #45211f;
+  --floor: #4d3f2c; --floor-2: #433726; --wall: #486a61; --sky: #17303a; --ground: #21332a;
+  --s-one: #5a9fee; --s-guess: #f0763e; --s-two: #2fbd86; --code-bg: #100d0a; --code-ink: #eee2cb;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 15px/1.5 var(--body); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--surface); z-index: 10; }
+#app { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 28px; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.15; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+code { font-family: var(--mono); font-size: .92em; background: var(--surface-2); border: 1px solid var(--line); border-radius: 5px; padding: 0 4px; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.eyebrow { display: block; font: 600 11.5px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.mi { width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+a.chip { color: var(--ink); text-decoration: none; font-weight: 600; }
+.chip { display: inline-flex; align-items: center; gap: 7px; border: 1.5px solid var(--line); background: var(--surface); border-radius: 99px; padding: 5px 12px; font-size: 13px; white-space: nowrap; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+.btn { border: 1.5px solid var(--line); background: var(--surface); border-radius: 12px; padding: 10px 16px; font-weight: 600; font-size: 14.5px; transition: transform .12s ease, background .12s ease; }
+.btn:active { transform: translateY(2px); }
+.btn.primary { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); box-shadow: 0 3px 0 color-mix(in srgb, var(--brand) 55%, #000); }
+.btn.ghost { background: transparent; }
+.btn.big { font-size: 16.5px; padding: 13px 24px; }
+.btn:disabled { opacity: .45; cursor: not-allowed; box-shadow: none; transform: none; }
+.linkbtn { background: none; border: 0; padding: 2px 0; color: var(--ink-2); text-decoration: underline; font-size: 13px; align-self: start; }
+
+/* ---------- top bar ---------- */
+#bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding-block: 9px; background: var(--bg); border-bottom: 1.5px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); font: 800 19px/1 var(--display); }
+.brand svg { width: 34px; height: 28px; }
+.brand .c1 { fill: var(--brand); } .brand .c2 { fill: var(--accent); }
+.eps { display: flex; gap: 6px; }
+.eps a { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); text-decoration: none; font: 700 13px/1 var(--mono); }
+.eps a.done { background: var(--ok); border-color: var(--ok); color: var(--surface); }
+.eps a.on { outline: 3px solid var(--accent); outline-offset: 1px; }
+.hud { display: flex; gap: 8px; margin-left: auto; }
+.hud-i { display: inline-flex; align-items: center; gap: 6px; border-radius: 10px; background: var(--surface); border: 1.5px solid var(--line); padding: 4px 10px; font-variant-numeric: tabular-nums; font-size: 13.5px; }
+.hud-i > span:first-child { display: grid; }
+.hud-i svg { width: 16px; height: 16px; fill: none; stroke: var(--ink-2); stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+.hud-i[data-dir="up"] { border-color: var(--ok); color: var(--ok); } .hud-i[data-dir="down"] { border-color: var(--bad); color: var(--bad); }
+.bar-r { display: flex; gap: 10px; align-items: center; }
+.maplink { color: var(--ink); font-weight: 600; font-size: 14px; text-decoration: none; border-bottom: 2px solid transparent; }
+.maplink.on { border-color: var(--accent); }
+.lang { display: flex; border: 1.5px solid var(--line); background: var(--surface); border-radius: 10px; padding: 2px; }
+.lang b { font: 700 12px/1 var(--mono); padding: 6px 9px; border-radius: 7px; }
+.lang b.on { background: var(--brand-soft); }
+
+/* ---------- characters ---------- */
+.ava { width: 100%; height: 100%; display: block; }
+.ava-bg { fill: var(--brand-soft); }
+.ava-linh .ava-shirt { fill: #e0702f; } .ava-ban .ava-shirt { fill: #12806d; }
+.bubble { display: flex; gap: 10px; align-items: flex-start; }
+.bubble .face { width: 54px; height: 54px; flex: none; }
+.bubble .say { position: relative; background: var(--surface); border: 1.5px solid var(--line); border-radius: 4px 16px 16px 16px; padding: 9px 13px 11px; min-width: 0; flex: 1; }
+.bubble .name { font: 700 13px/1.3 var(--display); color: var(--accent-ink); }
+.bubble.who-ban .name { color: var(--brand); }
+.bubble p { font-size: 15.5px; }
+.bubble p b { background: var(--accent-soft); border-radius: 4px; padding: 0 3px; }
+
+/* ---------- the world picture ---------- */
+.scene { display: block; width: 100%; height: auto; border-radius: 14px; }
+.scene-wrap { max-width: 760px; margin: auto; width: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .bob { animation: bob 2.4s ease-in-out infinite; }
+  .pulse { animation: pulse 1.3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+}
+@keyframes bob { 50% { transform: translateY(-4px); } }
+@keyframes pulse { 50% { transform: scale(1.1); } }
+
+/* ---------- episode shell ---------- */
+.ep-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 6px 16px; padding-block: 12px 10px; }
+.ep-head h1 { font-size: clamp(22px, 2.6vw, 28px); }
+.ep-meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.phases { display: flex; list-style: none; margin: 0; padding: 3px; gap: 2px; background: var(--surface); border: 1.5px solid var(--line); border-radius: 12px; }
+.phases button { background: none; border: 0; border-radius: 9px; padding: 5px 10px; font-size: 13px; color: var(--ink-2); }
+.phases li.past button { color: var(--ink); }
+.phases li.on button { background: var(--accent-soft); color: var(--accent-ink); font-weight: 700; }
+.ep-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr); gap: 14px; align-items: start; }
+.stage { background: var(--surface); border: 1.5px solid var(--line); border-radius: 18px; padding: 14px; min-height: 470px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.ph-intro .stage { justify-content: center; }
+.main-col, .side { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.ctl:empty, .acts:empty { display: none; }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.acts .btn.primary { flex: 1 1 200px; }
+.goals { list-style: none; margin: 0; padding: 9px 12px; border-radius: 14px; border: 1.5px dashed var(--ink-3); display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
+.goals li { display: flex; gap: 9px; align-items: flex-start; font-size: 13.5px; line-height: 1.4; }
+.goals .g-h { font: 700 11.5px/1.3 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-2); }
+.goals i { flex: none; width: 19px; height: 19px; border-radius: 50%; border: 1.5px solid var(--ink-3); display: grid; place-items: center; font: 700 11px/1 var(--mono); }
+.goals li.ok i { background: var(--ok); border-color: var(--ok); color: var(--surface); }
+.beatdots { display: flex; gap: 6px; padding-left: 64px; }
+.beatdots i { width: 22px; height: 5px; border-radius: 3px; background: var(--line); } .beatdots i.on { background: var(--accent); }
+.stage-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.stage-top b { font: 700 17px/1.25 var(--display); }
+.count { font: 600 12.5px/1 var(--mono); color: var(--ink-2); white-space: nowrap; }
+
+.options { display: grid; gap: 8px; }
+.option { display: flex; gap: 11px; align-items: flex-start; text-align: left; background: var(--surface); border: 1.5px solid var(--line); border-radius: 13px; padding: 10px 12px; font-size: 14.5px; }
+.option > span:last-child { min-width: 0; flex: 1; }
+.option .letter { flex: none; width: 24px; height: 24px; border-radius: 7px; background: var(--surface-2); display: grid; place-items: center; font: 700 12px/1 var(--mono); }
+.option code.block { display: block; white-space: pre-wrap; background: none; border: 0; padding: 2px 0 0; font-size: 13px; }
+.option.good { border-color: var(--ok); background: var(--ok-soft); }
+.option.bad { border-color: var(--bad); background: var(--bad-soft); }
+.option.meh { border-color: var(--ink-2); background: var(--surface-2); }
+
+.debrief { margin: auto; width: 100%; max-width: 560px; display: flex; flex-direction: column; gap: 14px; }
+.debrief h2 { font-size: clamp(24px, 3.4vw, 34px); }
+.debrief ul { margin: 0; padding-left: 20px; display: grid; gap: 9px; font-size: 15.5px; }
+.code { margin: 0; background: var(--code-bg); color: var(--code-ink); border-radius: 12px; padding: 12px 14px; font: 500 13px/1.6 var(--mono); overflow-x: auto; }
+.deltas { display: flex; flex-wrap: wrap; gap: 10px; }
+.deltas span { display: flex; flex-direction: column; border-radius: 12px; padding: 8px 14px; }
+.deltas small { font-size: 12px; color: var(--ink-2); } .deltas b { font: 800 20px/1.2 var(--display); }
+.deltas .up { background: var(--ok-soft); } .deltas .up b { color: var(--ok); }
+.deltas .down { background: var(--bad-soft); } .deltas .down b { color: var(--bad); }
+.scene-mini { max-width: 380px; }
+a.lesson { color: var(--brand); font-weight: 600; font-size: 14px; }
+
+/* ---------- episode 1: the room ---------- */
+.room { position: relative; height: 400px; border: 7px solid var(--wall); border-radius: 14px; overflow: hidden; background: repeating-linear-gradient(90deg, var(--floor) 0 52px, var(--floor-2) 52px 54px); transition: box-shadow .3s ease, border-color .3s ease; }
+.room.matched { border-color: var(--ok); box-shadow: 0 0 0 5px var(--ok-soft); }
+.flexbox { display: flex; position: absolute; top: 30px; left: 32px; right: 10px; bottom: 10px; }
+.room.narrow .flexbox { right: auto; width: min(352px, calc(100% - 42px)); border: 2px dashed var(--ink-2); border-radius: 10px; }
+.furn { --k: 1; width: calc(var(--w) * var(--k) * 1px); height: calc(var(--h) * var(--k) * 1px); flex: 0 1 auto; min-width: 0; border-radius: 12px; }
+.furn svg { display: block; width: 100%; height: 100%; }
+.flexbox.ghost { transition: opacity .3s ease; }
+.ghost .furn { outline: 2.5px dashed var(--accent); outline-offset: -1px; }
+.ghost .furn svg { opacity: .13; }
+.room.noghost .ghost { visibility: hidden; }
+.room.matched .ghost { opacity: 0; }
+.ax { position: absolute; display: flex; align-items: center; gap: 8px; font: 700 11.5px/1 var(--mono); color: var(--ink-2); z-index: 1; }
+.ax.main { color: var(--accent-ink); }
+.ax span { white-space: nowrap; background: var(--surface); border-radius: 6px; padding: 3px 6px; }
+.ax::after { content: ''; flex: 1; border-top: 2px dashed currentColor; opacity: .55; }
+.ax-h { top: 4px; left: 32px; right: 14px; }
+.ax-h span::after { content: ' →'; }
+.ax-v { left: 4px; top: 32px; bottom: 14px; writing-mode: vertical-rl; }
+.ax-v::after { border-top: 0; border-right: 2px dashed currentColor; height: auto; width: 0; align-self: center; flex: 1; }
+.ax-v span::after { content: ' →'; }
+.sample { margin: 0; display: grid; grid-template-columns: 196px 1fr; gap: 12px; align-items: center; }
+.sample-frame { width: 196px; overflow: hidden; border: 4px solid var(--surface); outline: 1.5px solid var(--line); border-radius: 6px; background: var(--floor); box-sizing: content-box; rotate: -1.5deg; box-shadow: 0 4px 10px rgb(0 0 0 / .14); }
+.sample-in { transform-origin: top left; }
+.sample-in .flexbox { position: relative; top: auto; left: auto; right: auto; bottom: auto; }
+.room.narrow .sample-in .flexbox, .sample-in .flexbox { margin: 0; }
+.sample figcaption { font: 600 14px/1.35 var(--display); color: var(--ink-2); }
+.css { background: var(--code-bg); color: var(--code-ink); border-radius: 12px; padding: 10px 12px; font: 500 13px/1.7 var(--mono); }
+.css .in { padding-left: 16px; } .css .dim { opacity: .6; }
+.css .prop { padding: 3px 0 5px 16px; }
+.css .pname { display: block; color: #ffb184; }
+.vals { display: flex; flex-wrap: wrap; gap: 5px; }
+.val { background: transparent; color: inherit; border: 1.5px solid rgb(255 255 255 / .22); border-radius: 7px; padding: 3px 8px; font: 500 12.5px/1.4 var(--mono); }
+.val[aria-checked="true"] { background: #ff9a5f; border-color: #ff9a5f; color: #1d0e05; font-weight: 700; }
+.phone-wrap { margin: auto; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.phone { width: 232px; height: 400px; border: 10px solid var(--code-bg); border-radius: 30px; background: var(--floor); overflow: hidden; }
+.phone-flex { position: relative; display: flex; align-items: center; width: 100%; height: 100%; padding: 12px 6px; overflow: hidden; }
+.phone-flex .furn { flex-shrink: 0; }
+.phone-badge { font-weight: 700; font-size: 14px; border-radius: 99px; padding: 5px 14px; }
+.phone-badge.good { background: var(--ok-soft); color: var(--ok); } .phone-badge.bad { background: var(--bad-soft); color: var(--bad); }
+
+/* ---------- episode 2: rush hour ---------- */
+.t-A { --t: var(--o1); } .t-B { --t: var(--o2); } .t-C { --t: var(--o3); } .t-D { --t: var(--o4); } .t-E { --t: var(--o5); } .t-P { --t: var(--o1); }
+.lane-h { font: 600 12px/1.3 var(--mono); color: var(--ink-2); }
+.pool, .slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(108px, 1fr)); gap: 8px; min-height: 100px; }
+.slot { border: 2px dashed var(--line); border-radius: 13px; min-height: 100px; position: relative; display: grid; }
+.slot:empty::before { content: attr(data-n); position: absolute; inset: 0; display: grid; place-items: center; font: 800 24px/1 var(--display); color: var(--ink-3); }
+.order { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 1px; text-align: left; background: var(--surface-2); border: 2px solid var(--t); border-radius: 13px; padding: 7px 9px 12px; min-height: 100px; overflow: hidden; }
+.order .tag { font: 800 12px/1 var(--mono); background: var(--t); color: #fff; border-radius: 5px; padding: 3px 6px; }
+.order .oname { font-weight: 600; font-size: 13px; line-height: 1.25; }
+.order .omin { font: 500 11.5px/1.3 var(--mono); color: var(--ink-2); }
+.order .ostate { font-size: 11.5px; line-height: 1.25; color: var(--ink-2); }
+.patience { position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--line); }
+.patience > i { display: block; height: 100%; width: 0; background: var(--ok); }
+.order.late .patience > i { background: var(--bad); } .order.late .ostate { color: var(--bad); font-weight: 700; }
+.order[data-state="making"] { box-shadow: 0 0 0 4px var(--accent); }
+.order[data-state="done"] { background: var(--ok-soft); }
+.order[data-state="away"] { opacity: .4; }
+.barista { display: flex; align-items: center; gap: 12px; }
+.barista > span { width: 52px; height: 52px; flex: none; }
+.cup { position: relative; width: 38px; height: 48px; border: 3px solid var(--ink-2); border-top: 0; border-radius: 0 0 12px 12px; overflow: hidden; flex: none; }
+.cup .fill { position: absolute; left: 0; right: 0; bottom: 0; height: 0; background: var(--t, var(--brand)); }
+.now { font-weight: 600; font-size: 14px; }
+.g-wrap { position: relative; }
+.g-track { position: relative; height: 30px; border-radius: 8px; background: var(--surface-2); outline: 1.5px solid var(--line); overflow: hidden; }
+.slice { position: absolute; top: 0; bottom: 0; background: var(--t); color: #fff; font: 700 12px/30px var(--mono); text-align: center; overflow: hidden; box-shadow: inset -1.5px 0 0 var(--surface); }
+.slice.switch { background: repeating-linear-gradient(45deg, var(--ink-3) 0 3px, var(--surface-2) 3px 6px); }
+.g-cursor { position: absolute; top: -4px; bottom: -4px; width: 3px; margin-left: -1.5px; border-radius: 2px; background: var(--ink); left: 0; }
+.g-ticks { position: relative; height: 17px; font: 500 11px/17px var(--mono); color: var(--ink-2); }
+.g-ticks span { position: absolute; transform: translateX(-50%); } .g-ticks span:first-child { transform: none; } .g-ticks span:last-child { transform: translateX(-100%); }
+.result { min-height: 44px; }
+.score { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; border-radius: 12px; padding: 6px 14px; }
+.score b { font: 800 26px/1.2 var(--display); } .score small { color: var(--ink-2); }
+.score.good { background: var(--ok-soft); } .score.good b { color: var(--ok); }
+.score.bad { background: var(--bad-soft); } .score.bad b { color: var(--bad); }
+.tries { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.tries li { display: flex; justify-content: space-between; gap: 10px; background: var(--surface); border: 1.5px solid var(--line); border-radius: 9px; padding: 5px 10px; font-size: 13px; }
+.tries li.good { border-color: var(--ok); }
+.mono { font-family: var(--mono); font-size: 12.5px; }
+.seg { display: grid; gap: 6px; }
+.seg button { text-align: left; background: var(--surface); border: 1.5px solid var(--line); border-radius: 11px; padding: 8px 12px; font-size: 14px; }
+.seg button[aria-checked="true"] { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
+.slider { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; font-size: 14px; }
+.slider input { width: 100%; accent-color: var(--accent); }
+.slider output { font: 700 14px/1 var(--mono); min-width: 3ch; }
+.slider.off { opacity: .4; }
+table.tries2 { width: 100%; border-collapse: collapse; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.tries2 caption { text-align: left; font: 600 12px/1.6 var(--mono); color: var(--ink-2); }
+.tries2 th { text-align: left; font-weight: 600; color: var(--ink-2); border-bottom: 1.5px solid var(--line); padding: 3px 6px 3px 0; }
+.tries2 td { border-bottom: 1px solid var(--line); padding: 4px 6px 4px 0; }
+.tries2 td.good { color: var(--ok); font-weight: 700; } .tries2 td.bad { color: var(--bad); font-weight: 700; }
+.compare { display: grid; gap: 14px; margin-block: auto; }
+.cmp p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; font-size: 13.5px; margin-bottom: 5px; }
+.cmp p b { font: 800 15px/1.2 var(--display); }
+
+/* ---------- episode 3: the table ---------- */
+.code.sql { min-height: 84px; padding-block: 8px; line-height: 1.5; }
+.code.sql.dirty { box-shadow: 0 0 0 3px var(--accent); }
+.table { font: 500 12.5px/1.2 var(--mono); overflow-x: auto; }
+.tr { display: grid; grid-template-columns: 46px 56px minmax(92px, 1.4fr) 66px minmax(84px, 1fr) 66px; gap: 8px; align-items: center; min-width: 470px; padding: 3px 8px; border-bottom: 1px solid var(--line); }
+.tr.th { font-weight: 700; color: var(--ink-2); border-bottom: 2px solid var(--ink-3); }
+.tr .c-gia, .tr .c-da_tra { text-align: right; }
+.tr .null, .tr.grp .null { color: var(--ink-2); font-style: italic; }
+.tr .zero { color: var(--bad); font-weight: 700; }
+.tr.grp { grid-template-columns: minmax(90px, 1fr) minmax(130px, 1.6fr) 90px 104px; min-width: 440px; padding-block: 9px; font-size: 14px; }
+.tr.grp.guilty { background: var(--bad-soft); box-shadow: inset 0 0 0 2px var(--bad); border-radius: 8px; }
+.tr.grp.cleared { opacity: .5; }
+.stack { display: flex; align-items: center; gap: 4px; } .stack b { margin-right: 6px; font-size: 17px; }
+.stack i { width: 11px; height: 15px; border-radius: 2px 2px 5px 5px; background: var(--brand); }
+.accuse { background: var(--accent-soft); color: var(--accent-ink); border: 1.5px solid var(--accent); border-radius: 8px; padding: 4px 8px; font: 700 12px/1.3 var(--body); }
+.empty { padding: 16px 8px; color: var(--ink-2); font-family: var(--body); }
+.qrow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: var(--surface); border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 10px; }
+.qrow .kw { font: 700 12.5px/1 var(--mono); color: var(--accent-ink); min-width: 74px; }
+.qrow select { background: var(--surface-2); border: 1.5px solid var(--line); border-radius: 8px; padding: 6px 8px; font: 500 13px/1.3 var(--mono); max-width: 100%; }
+.coupons { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: auto; }
+.coupon { display: flex; flex-direction: column; align-items: center; gap: 10px; border: 2px solid var(--ok); background: var(--ok-soft); border-radius: 16px; padding: 18px 10px; }
+.coupon code { font-size: 16px; font-weight: 700; background: var(--surface); }
+.coupon b { font: 600 12.5px/1 var(--mono); }
+.coupon .switch { width: 54px; height: 28px; border-radius: 20px; background: var(--ok); position: relative; }
+.coupon .switch i { position: absolute; top: 3px; left: 29px; width: 22px; height: 22px; border-radius: 50%; background: var(--surface); transition: left .45s cubic-bezier(.3, 1.4, .5, 1); }
+.coupon.off { border-color: var(--bad); background: var(--bad-soft); } .coupon.off .switch { background: var(--bad); } .coupon.off .switch i { left: 3px; }
+.ledger { margin-bottom: auto; display: grid; gap: 8px; padding-top: 14px; font-size: 14px; }
+.ev { display: flex; flex-wrap: wrap; gap: 8px; }
+.ev span { font: 600 13px/1 var(--mono); border: 1.5px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.ev.lost span { text-decoration: line-through; color: var(--bad); border-style: dashed; opacity: .5; }
+
+/* ---------- episode 4: the curve ---------- */
+.chart svg { display: block; width: 100%; height: auto; touch-action: none; cursor: crosshair; user-select: none; }
+.chart .grid { stroke: var(--line); stroke-width: 1; }
+.chart .tick { fill: var(--ink-2); font: 500 11.5px var(--mono); }
+.chart .axis { fill: var(--ink-2); font: 600 11.5px var(--body); }
+.chart .hintzone { fill: var(--accent); opacity: .07; }
+.chart .ln { fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.chart .ln.guess { stroke: var(--s-guess); stroke-width: 3; stroke-dasharray: 7 6; }
+.chart .ln.one { stroke: var(--s-one); stroke-width: 3; } .chart .ln.two { stroke: var(--s-two); stroke-width: 3; }
+.chart .pen { fill: var(--s-guess); stroke: var(--surface); stroke-width: 2; }
+.chart .anchor { fill: var(--ink); stroke: var(--surface); stroke-width: 2; }
+.chart .note, .chart .end { fill: var(--ink); font: 700 12px var(--body); }
+.chart .gap { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 2 4; }
+.chart .xline { stroke: var(--ink-3); stroke-width: 1; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; min-height: 20px; }
+.key { display: inline-flex; align-items: center; gap: 7px; }
+.key i { width: 20px; height: 0; border-top: 3px solid; }
+.key.guess i { border-color: var(--s-guess); border-top-style: dashed; } .key.one i { border-color: var(--s-one); } .key.two i { border-color: var(--s-two); }
+.readout { min-height: 19px; font: 600 12.5px/1.5 var(--mono); color: var(--ink-2); }
+.queue-sim { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: center; border-top: 1.5px solid var(--line); padding-top: 10px; }
+.q-servers { display: flex; gap: 10px; }
+.srv { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 46px; }
+.srv > span { width: 42px; height: 42px; }
+.srv i { display: block; height: 5px; width: 0; align-self: flex-start; border-radius: 3px; background: var(--brand); }
+.q-dots { display: flex; flex-wrap: wrap; align-content: center; gap: 5px; min-height: 42px; max-height: 64px; overflow: hidden; }
+.guest { width: 17px; height: 24px; border-radius: 9px 9px 4px 4px; background: var(--o1); position: relative; }
+.guest.g1 { background: var(--o2); } .guest.g2 { background: var(--o3); } .guest.g3 { background: var(--o4); }
+.guest::before { content: ''; position: absolute; left: 3.5px; top: 3px; width: 10px; height: 10px; border-radius: 50%; background: #f1c7a1; }
+.q-out { grid-column: 1 / -1; font: 500 12px/1.5 var(--mono); color: var(--ink-2); }
+
+/* ---------- home ---------- */
+.cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.cards li { display: grid; }
+.cards a { display: flex; flex-direction: column; gap: 5px; background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px; padding: 14px; text-decoration: none; color: var(--ink); transition: transform .15s ease, border-color .15s ease; }
+.card-n { width: 30px; height: 30px; border-radius: 9px; background: var(--accent-soft); color: var(--accent-ink); display: grid; place-items: center; font: 800 15px/1 var(--display); }
+.cards a.done .card-n { background: var(--ok-soft); color: var(--ok); }
+.cards b { font: 700 17px/1.25 var(--display); }
+.cards .sub { font-size: 13px; color: var(--ink-2); flex: 1; }
+.mechline { display: flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; color: var(--brand); border-top: 1.5px solid var(--line); padding-top: 9px; margin-top: 4px; }
+.why { margin-top: 30px; display: grid; gap: 12px; }
+.why h2 { font-size: 22px; }
+.rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.rules article { display: flex; flex-direction: column; gap: 6px; border-top: 3px solid var(--brand); padding-top: 10px; }
+.rules h3 { font-size: 16px; }
+.rules p { font-size: 13.5px; color: var(--ink-2); flex: 1; }
+.rules a { font-size: 12.5px; color: var(--brand); font-weight: 600; }
+
+/* ---------- curriculum map ---------- */
+.page-h { padding-block: 20px 12px; display: grid; gap: 6px; }
+.page-h p { color: var(--ink-2); max-width: 75ch; }
+.mechs { display: flex; flex-wrap: wrap; gap: 7px; }
+.mechs .chip small { font: 600 11px/1 var(--mono); color: var(--ink-2); }
+.mechs .chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+.seasons { display: grid; gap: 22px; padding-top: 18px; }
+.season { display: grid; gap: 10px; }
+.season-h { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; border-bottom: 2px solid var(--ink-3); padding-bottom: 6px; }
+.season-h h2 { font-size: 21px; } .season-h p { font-size: 13.5px; color: var(--ink-2); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 9px; }
+.tile { display: flex; gap: 11px; background: var(--surface); border: 1.5px solid var(--line); border-radius: 13px; padding: 11px 12px; text-decoration: none; color: var(--ink); }
+.tile.play { border-color: var(--brand); background: var(--brand-soft); }
+.tile-ic { width: 34px; height: 34px; border-radius: 10px; background: var(--surface-2); display: grid; place-items: center; flex: none; color: var(--brand); }
+.tile-b { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.tile-b b { font: 700 14.5px/1.25 var(--display); }
+.tile-b span { font-size: 13px; line-height: 1.4; }
+.tile-b small { font: 500 11px/1.4 var(--mono); color: var(--ink-2); }
+
+/* ---------- narrow screens ---------- */
+@media (max-width: 900px) {
+  .ep-grid { grid-template-columns: minmax(0, 1fr); }
+  .main-col, .side { display: contents; }
+  .talk { order: 1; } .stage { order: 2; min-height: 0; } .ctl { order: 3; } .goals { order: 4; } .acts { order: 5; position: sticky; bottom: env(safe-area-inset-bottom, 0px); background: var(--bg); padding-block: 8px; z-index: 5; }
+  /* where the answers drive the picture, put them above it */
+  .ph-choice .ctl, .ep2.ph-play .ctl, .ep3.ph-play .ctl { order: 2; }
+  .ph-choice .stage, .ep2.ph-play .stage, .ep3.ph-play .stage { order: 3; }
+}
+@media (max-width: 620px) {
+  #bar { position: static; }
+  .hud { order: 4; margin-left: 0; width: 100%; }
+  .hud-i { flex: 1; justify-content: center; font-size: 12.5px; }
+  .bar-r { margin-left: auto; }
+  .maplink { font-size: 13px; }
+  .room { height: 250px; }
+  .sample, .ep1 .linkbtn, .ep-meta span.chip { display: none; }
+  .ep-head { padding-block: 8px 4px; }
+  .ph-play .bubble .face { width: 40px; height: 40px; }
+  .css .prop { padding-bottom: 2px; }
+  .furn { --k: .66; }
+  .stage { padding: 10px; }
+  .pool, .slots { grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); }
+  .phases button { padding: 5px 7px; font-size: 12px; }
+  .chart .tick, .chart .axis, .chart .note, .chart .end { font-size: 17px; }
+}
+
+/* Season 2 and the finale. */
+.eps a { width: 28px; height: 28px; font-size: 12px; }
+.eps .gap { width: 8px; }
+.season-row { display: grid; gap: 10px; margin-top: 18px; }
+.season-row h2 { font-size: 20px; }
+.season-row .cards { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.ava-hr .ava-shirt { fill: #33507f; }
+
+
+/* ---------- 5: priorities ---------- */
+.cap-bar { display: flex; height: 14px; border-radius: 8px; background: var(--surface-2); outline: 1.5px solid var(--line); overflow: hidden; flex: none; }
+.cap-bar.big { height: 26px; }
+.cap-bar i { display: block; height: 100%; transition: width .45s cubic-bezier(.3, 1.3, .5, 1); }
+.cap-bar .m { background: var(--brand); }
+.cap-bar .s { background: repeating-linear-gradient(45deg, var(--brand) 0 5px, var(--brand-soft) 5px 10px); }
+.cap-bar.over { outline: 3px solid var(--bad); } .cap-bar.over i { background: var(--bad); }
+.pool5 { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.bins { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.bin { border: 2px dashed var(--line); border-radius: 13px; padding: 7px; display: flex; flex-direction: column; gap: 7px; min-height: 96px; }
+.bin h3 { font-size: 14px; } .bin-must { border-color: var(--brand); } .bin-later { opacity: .85; }
+.bin-b { display: grid; gap: 6px; }
+.fcard { position: relative; display: flex; flex-direction: column; gap: 6px; background: var(--surface-2); border: 1.5px solid var(--line); border-radius: 11px; padding: 7px 8px; }
+.ftop { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; font-size: 12.5px; line-height: 1.3; font-weight: 600; }
+.pts { font: 700 11px/1 var(--mono); background: var(--surface); border-radius: 6px; padding: 4px 5px; white-space: nowrap; }
+.fbtns { display: flex; flex-wrap: wrap; gap: 4px; }
+.fbtns button { flex: 1 1 auto; background: var(--surface); border: 1.5px solid var(--line); border-radius: 7px; padding: 2px 5px; font-size: 11.5px; white-space: nowrap; }
+.fbtns button[aria-checked="true"] { background: var(--accent-soft); border-color: var(--accent); font-weight: 700; }
+.fcard .stamp { font: 700 11.5px/1.2 var(--mono); } .fcard .stamp:empty { display: none; }
+.fcard.built { border-color: var(--ok); background: var(--ok-soft); } .fcard.built .stamp { color: var(--ok); }
+.fcard.missed { border-color: var(--bad); background: var(--bad-soft); } .fcard.missed .stamp { color: var(--bad); }
+.events { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.events:empty { display: none; }
+.events li { display: flex; gap: 10px; align-items: center; border-radius: 10px; padding: 7px 11px; font-size: 14px; }
+.events li i { flex: none; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font: 700 11px/1 var(--mono); font-style: normal; color: var(--surface); }
+.events li.good { background: var(--ok-soft); } .events li.good i { background: var(--ok); }
+.events li.bad { background: var(--bad-soft); } .events li.bad i { background: var(--bad); }
+.scope { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.sc-item { display: inline-flex; gap: 8px; align-items: center; border: 1.5px solid var(--brand); background: var(--brand-soft); border-radius: 10px; padding: 8px 11px; font-size: 13.5px; }
+.sc-item.new { border-color: var(--accent); background: var(--accent-soft); }
+.cap-label { font: 600 13px/1.5 var(--mono); margin-bottom: auto; }
+
+/* ---------- 6: network ---------- */
+.netw svg { display: block; width: 100%; height: auto; max-height: 440px; }
+.node .hit { fill: transparent; stroke: transparent; stroke-width: 3; }
+.node[role="button"] { cursor: pointer; }
+.node.sel .hit { stroke: var(--accent); fill: var(--accent-soft); }
+.node.good .hit { stroke: var(--ok); fill: var(--ok-soft); }
+.node.bad .hit { stroke: var(--bad); fill: var(--bad-soft); }
+.node .art { fill: var(--surface); stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.nname { text-anchor: middle; fill: var(--ink); font: 700 13px var(--body); paint-order: stroke; stroke: var(--surface); stroke-width: 4px; }
+.nip { text-anchor: middle; fill: var(--ink-2); font: 600 12px var(--mono); paint-order: stroke; stroke: var(--surface); stroke-width: 4px; }
+.nip.bad { fill: var(--bad); }
+.cable line { stroke: var(--brand); stroke-width: 6; stroke-linecap: round; }
+.packet.good { fill: var(--accent); stroke: var(--surface); stroke-width: 3; } .packet.bad { fill: var(--bad); stroke: var(--surface); stroke-width: 3; }
+.netw .cross { fill: var(--bad); font: 800 26px var(--display); text-anchor: middle; }
+.netw .air { stroke: var(--ink-3); stroke-width: 3; stroke-dasharray: 4 6; fill: none; }
+.netw .spy { stroke: var(--bad); stroke-width: 3; stroke-dasharray: 9 6; fill: none; }
+.netw .zone { fill: var(--ok-soft); stroke: var(--ok); stroke-width: 2; stroke-dasharray: 6 5; }
+.ports { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+.ports li { display: flex; justify-content: space-between; gap: 8px; background: var(--surface); border: 1.5px solid var(--line); border-radius: 9px; padding: 5px 10px; font-size: 13px; }
+.ports li.full { border-color: var(--brand); } .ports b { font-family: var(--mono); font-size: 12px; }
+.ipf { display: grid; gap: 4px; font-size: 13.5px; font-weight: 600; }
+.ipf select, .code7 select { background: var(--surface-2); border: 1.5px solid var(--line); border-radius: 8px; padding: 6px 8px; font: 600 13px/1.3 var(--mono); max-width: 100%; }
+
+/* ---------- 7: search ---------- */
+.deck { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 6px; }
+.card7 { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 56px; border-radius: 10px; border: 2px solid var(--brand); background: var(--brand-soft); padding: 3px 1px; transition: opacity .3s ease; }
+.card7 small { font: 500 10px/1 var(--mono); color: var(--ink-2); }
+.card7 b { font: 800 14px/1.1 var(--mono); }
+.card7.open { background: var(--surface); border-color: var(--ink); }
+.card7.out { opacity: .28; border-style: dashed; }
+.card7.out.open { opacity: .6; }
+.card7.hit { opacity: 1; background: var(--ok-soft); border-color: var(--ok); border-style: solid; box-shadow: 0 0 0 4px var(--ok-soft); }
+.peeks { margin: 0; padding: 0; list-style: none; display: grid; gap: 3px; font-size: 13px; }
+.peeks li { display: flex; gap: 8px; } .peeks li span { margin-left: auto; color: var(--ink-2); font-family: var(--mono); font-size: 12px; }
+.css.code7 { overflow-x: auto; }
+.code7 .cl { white-space: pre; display: flex; align-items: center; min-height: 28px; }
+.code7 select { background: #ff9a5f; border-color: #ff9a5f; color: #1d0e05; padding: 2px 6px; }
+.big-n { min-height: 34px; font: 800 26px/1.3 var(--display); }
+.big-n.good { color: var(--ok); } .big-n.bad { color: var(--bad); }
+.funnel { display: grid; gap: 2px; }
+.fr { display: grid; grid-template-columns: 22px 1fr 58px; gap: 8px; align-items: center; font: 500 10.5px/1 var(--mono); color: var(--ink-2); }
+.ft { position: relative; height: 10px; border-radius: 5px; background: var(--surface-2); }
+.ft i, .ft em, .ft u { position: absolute; top: 0; bottom: 0; }
+.ft i { background: var(--brand); border-radius: 5px; opacity: .55; }
+.ft em { width: 3px; margin-left: -1.5px; background: var(--ink); }
+.ft u { width: 7px; height: 7px; top: 1.5px; margin-left: -3.5px; border-radius: 50%; background: var(--accent); }
+.demo7 { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: auto; }
+.demo7 + .phone-badge { margin: 14px auto auto; text-align: center; }
+.c7 { width: 46px; height: 58px; display: grid; place-items: center; border-radius: 10px; border: 2px solid var(--brand); background: var(--brand-soft); font: 800 17px/1 var(--mono); }
+.c7.probe { border-color: var(--accent); background: var(--accent-soft); box-shadow: 0 0 0 4px var(--accent-soft); }
+.c7.lost { border-color: var(--bad); background: var(--bad-soft); box-shadow: 0 0 0 4px var(--bad-soft); }
+
+/* ---------- 8: injection ---------- */
+.orderform { display: grid; gap: 8px; background: var(--surface-2); border: 1.5px solid var(--line); border-radius: 14px; padding: 12px; }
+.orderform label { font-weight: 600; font-size: 14px; }
+.orderform input { flex: 1 1 220px; min-width: 0; background: var(--surface); border: 1.5px solid var(--ink-3); border-radius: 10px; padding: 9px 11px; font: 500 14px/1.3 var(--mono); }
+.orderform .chip { cursor: pointer; font-family: var(--mono); font-size: 12px; }
+.sql8 { white-space: pre-wrap; word-break: break-word; min-height: 58px; }
+.sql8 .data { background: rgb(92 199 175 / .28); border-radius: 3px; }
+.sql8 .cmd { background: #ff9a5f; color: #1d0e05; border-radius: 3px; }
+.sql8 .com { opacity: .45; font-style: italic; }
+.receipt { min-height: 54px; }
+.rc { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; border-radius: 12px; padding: 9px 14px; font-size: 13.5px; }
+.rc strong { margin-left: auto; font: 800 22px/1.2 var(--display); }
+.rc.ok { background: var(--ok-soft); } .rc.err { background: var(--bad-soft); } .rc.hack { background: var(--accent-soft); outline: 3px solid var(--accent); }
+.hints { margin: 0; padding-left: 20px; display: grid; gap: 7px; font-size: 13.5px; }
+.hints:empty { display: none; }
+.tests code { white-space: pre; }
+
+/* ---------- 9: alarm ---------- */
+.alarm svg { cursor: default; }
+.pt .ring { fill: none; stroke: var(--ink); stroke-width: 2.5; opacity: 0; }
+.pt.on .ring { opacity: 1; }
+.pt.staff .dot { fill: var(--s-one); stroke: var(--surface); stroke-width: 2; } .pt.att .dot { fill: var(--s-guess); stroke: var(--surface); stroke-width: 2; }
+.alarm .zone1, .alarm .zone2 { fill: var(--accent); opacity: .09; }
+.alarm .th { stroke: var(--accent); stroke-width: 2.5; stroke-dasharray: 8 5; }
+.key.staff i { width: 11px; height: 11px; border: 0; border-radius: 50%; background: var(--s-one); }
+.key.att i { width: 10px; height: 10px; border: 0; background: var(--s-guess); transform: rotate(45deg); }
+.key.ringk i { width: 13px; height: 13px; border: 2.5px solid var(--ink); border-radius: 50%; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; min-height: 66px; }
+.stat { background: var(--surface-2); border-radius: 12px; padding: 7px 12px; display: flex; flex-direction: column; }
+.stat small { font-size: 12px; color: var(--ink-2); } .stat b { font: 800 24px/1.25 var(--display); }
+.stat.good { background: var(--ok-soft); } .stat.good b { color: var(--ok); } .stat.bad { background: var(--bad-soft); } .stat.bad b { color: var(--bad); }
+@media (max-width: 420px) { .stat { padding: 6px 7px; min-width: 0; } .stat small { font-size: 11px; line-height: 1.3; } .stat b { font-size: 17px; overflow-wrap: anywhere; } }
+.hint9 { grid-column: 1 / -1; align-self: center; font-size: 13.5px; color: var(--ink-2); }
+.slider.stacked { grid-template-columns: 1fr auto; }
+.slider.stacked span { grid-column: 1 / -1; font-weight: 600; }
+
+/* ---------- 10: interview ---------- */
+.scene-mini.wide { max-width: 380px; width: 100%; margin-inline: auto; }
+.meters { display: grid; gap: 5px; }
+.meter { display: grid; grid-template-columns: 96px 1fr 18px; gap: 10px; align-items: center; font-size: 13px; }
+.mbar { height: 10px; border-radius: 6px; background: var(--surface-2); outline: 1.5px solid var(--line); overflow: hidden; }
+.mbar i { display: block; height: 100%; background: var(--brand); transition: width .6s cubic-bezier(.3, 1.3, .5, 1); }
+.meter b { font: 700 13px/1 var(--mono); }
+.star { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.star span { display: flex; flex-direction: column; align-items: center; text-align: center; border: 2px dashed var(--line); border-radius: 11px; padding: 5px 3px; font-size: 11.5px; line-height: 1.3; color: var(--ink-2); }
+.star b { font: 800 18px/1.2 var(--display); }
+.star span.on { border-style: solid; border-color: var(--accent); background: var(--accent-soft); color: var(--ink); }
+.said:empty { display: none; }
+.option:disabled { opacity: .5; cursor: default; } .option.good:disabled, .option.meh:disabled { opacity: 1; }
+
+@media (max-width: 900px) {
+  .ep7.ph-play .ctl, .ep8.ph-play .ctl, .ep9.ph-play .ctl { order: 3; }
+  .ep10.ph-play .ctl { order: 2; } .ep10.ph-play .stage { order: 3; }
+  .ep5.ph-play .stage, .ep6.ph-play .stage, .ep7.ph-play .stage, .ep8.ph-play .stage, .ep9.ph-play .stage { order: 2; }
+}
+@media (max-width: 620px) {
+  .eps { order: 3; width: 100%; gap: 5px; }
+  .eps a { width: auto; flex: 1; height: 28px; border-radius: 9px; }
+  .eps .gap { width: 2px; }
+  .bins { grid-template-columns: minmax(0, 1fr); }
+  .pool5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .deck { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 5px; }
+  .card7 b { font-size: 12px; }
+  .nname { font-size: 20px; } .nip { font-size: 17px; }
+  .ports li { padding: 4px 8px; font-size: 12px; }
+  .code7 { font-size: 11.5px; }
+  .code7 .cl { flex-wrap: wrap; white-space: pre-wrap; }
+  .code7 select { font-size: 11.5px; }
+}
+
+/* ---------- on the site: way out, continuing context, subject links ---------- */
+.exit { display: inline-flex; align-items: center; min-height: 36px; color: var(--ink-2); font-weight: 600; font-size: 14px; text-decoration: none; white-space: nowrap; }
+.context { display: flex; gap: 10px; align-items: baseline; margin: 0 0 12px; padding: 9px 14px; border-radius: 12px; background: var(--accent-soft); font-size: 14.5px; }
+.context b { flex: none; font: 700 11.5px/1.3 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--accent-ink); }
+.context code { background: var(--surface); }
+div.tile { cursor: default; }
+.feedback-line { margin-top: 18px; font-size: 13.5px; }
+.feedback-line a { display: inline-flex; align-items: center; min-height: 44px; color: var(--brand); font-weight: 600; }
+
+@media (hover: hover) and (pointer: fine) {
+  a.chip:hover { border-color: var(--accent); }
+  .btn:hover { border-color: var(--ink-3); }
+  .option:hover { border-color: var(--accent); }
+  .cards a:hover { transform: translateY(-3px); border-color: var(--accent); }
+  .tile:hover { border-color: var(--accent); }
+  .node[role="button"]:hover .hit { stroke: var(--line); }
+  .maplink:hover { border-color: var(--accent); }
+}
+
+/* ---------- touch screens: finger-sized targets, no zoom on focus ---------- */
+@media (pointer: coarse) {
+  .btn, .option, .seg button, .phases button, .val, .fbtns button, .linkbtn, .accuse, .mechs .chip, .orderform .chip, a.chip, .exit, .maplink, a.lesson, .lang { min-height: 44px; }
+  .lang { align-items: center; }
+  .maplink, a.lesson { display: inline-flex; align-items: center; }
+  .eps a { min-height: 40px; }
+  select, input[type="text"] { font-size: 16px !important; min-height: 44px; }
+  .slider input { min-height: 44px; }
+}
+
+/* ================= the notebook look: ink edges, hard shadows, a faint isometric grid ================= */
+body { background-image: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--ink) 9%, transparent) 1px, transparent 0); background-size: 22px 22px; }
+.btn { border-color: var(--edge); box-shadow: 2px 3px 0 var(--drop); }
+.btn.primary { box-shadow: 2px 3px 0 var(--drop); }
+.btn.ghost { box-shadow: none; border-color: var(--line); }
+.btn:active { transform: translate(2px, 3px); box-shadow: 0 0 0 var(--drop); }
+.stage { border-color: var(--edge); box-shadow: 3px 4px 0 color-mix(in srgb, var(--drop) 22%, transparent); }
+.bubble .say, .option, .hud-i, .phases, .chip { border-color: color-mix(in srgb, var(--edge) 45%, var(--line)); }
+.option[aria-checked="true"] { border-color: var(--edge); background: var(--accent-soft); box-shadow: 2px 3px 0 var(--drop); }
+.stage.passed { border-color: var(--ok); }
+
+/* ---------- isometric drawing (iso.js) ---------- */
+.scene.iso { --iso-ink: #2b241d; --iso-paper: #fffaf1; --iso-grid: color-mix(in srgb, var(--ink) 14%, transparent); overflow: hidden; }
+.iso-ink { stroke: var(--iso-ink); stroke-width: 1.5; stroke-linejoin: round; }
+.iso-line, .iso-seam { fill: none; stroke: var(--iso-ink); stroke-width: 1; }
+.iso-seam { opacity: .16; }
+.iso-grid .iso-line { stroke: var(--iso-grid); stroke-width: 1; }
+.iso-shine { fill: none; stroke: #fff; stroke-width: 1.6; stroke-linecap: round; opacity: .65; }
+.iso-shadow { fill: #3a2a14; opacity: .14; }
+.iso-leg { fill: none; stroke: var(--iso-ink); stroke-width: 3; stroke-linecap: round; }
+.iso-eye { fill: var(--iso-ink); } .iso-face { fill: none; stroke: var(--iso-ink); stroke-width: 1.3; stroke-linecap: round; }
+.iso-drop { fill: var(--iso-ink); }
+.iso-chip { fill: var(--iso-paper); stroke: var(--iso-ink); stroke-width: 1.5; }
+.iso-pill text { fill: var(--iso-ink); font: 700 13px var(--body); }
+.iso-pill.tone-bad .iso-chip { fill: #ffd0c9; } .iso-pill.tone-warm .iso-chip { fill: #ffe0b8; } .iso-pill.tone-good .iso-chip { fill: #d5ecb9; }
+.iso-sign { fill: #1d6f5c; stroke: var(--iso-ink); stroke-width: 1.5; }
+.iso-signt { fill: #fff; font: 800 24px var(--display); letter-spacing: 2px; }
+.iso-glass { fill: #bfe0ee; stroke: var(--iso-ink); stroke-width: 1.5; }
+.iso-frame { stroke: #fffaf1; stroke-width: 4; fill: none; }
+.iso-steam { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; opacity: .85; }
+.iso-wifi path { fill: none; stroke: #1d8f72; stroke-width: 3.5; stroke-linecap: round; } .iso-wifi.off path { stroke: #9b9286; }
+.iso-led { fill: #5ee08a; }
+.iso-check { fill: none; stroke: #fff; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.iso-night { fill: #0a1230; opacity: .42; pointer-events: none; } .iso-moon { fill: #fdf0c2; }
+@media (prefers-reduced-motion: no-preference) {
+  .iso-steam { stroke-dasharray: 8 10; animation: steam 1.8s linear infinite; }
+  .iso-led { animation: blink 1.6s steps(2, start) infinite; }
+  .sway { animation: sway 4s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+}
+@keyframes steam { to { stroke-dashoffset: -36; } }
+@keyframes blink { to { opacity: .35; } }
+@keyframes sway { 50% { transform: rotate(3deg); } }
+
+/* ---------- the shop map ---------- */
+.hub-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 10px 24px; padding-block: 16px 12px; }
+.hub-head h1 { font-size: clamp(24px, 3vw, 36px); }
+.tally { display: flex; gap: 10px; }
+.tally span { display: flex; flex-direction: column; align-items: center; min-width: 74px; background: var(--surface); border: 1.5px solid var(--edge); border-radius: 12px; box-shadow: 2px 3px 0 var(--drop); padding: 5px 12px; font-size: 12px; color: var(--ink-2); }
+.tally b { font: 800 19px/1.25 var(--display); color: var(--ink); }
+.hub { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 16px; align-items: start; }
+.hub-map { background: var(--surface); border: 1.5px solid var(--edge); border-radius: 20px; box-shadow: 3px 4px 0 color-mix(in srgb, var(--drop) 22%, transparent); padding: 10px 10px 12px; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 62px); }
+.map-svg { display: block; width: 100%; height: auto; }
+.spot { cursor: pointer; outline: none; }
+.spot .lab-num { display: none; }
+.spot .num { fill: var(--iso-paper); stroke: var(--iso-ink); stroke-width: 2; } .spot .num-drop { fill: var(--iso-ink); }
+.spot .lab-num text { fill: var(--iso-ink); font: 800 27px var(--display); }
+.spot.open .iso-chip, .spot.open .num { fill: #ffe0b8; } .spot.case .num { fill: #ffd0c9; } .spot.done .num { fill: #d5ecb9; }
+.spot.later { opacity: .62; }
+.spot:focus-visible .iso-chip, .spot:focus-visible .num { stroke: var(--accent); stroke-width: 4; }
+.map-legend { margin-top: 8px; justify-content: center; }
+.key-dot { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ink-2); }
+.key-dot::before { content: ""; width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--edge); background: var(--surface); }
+.key-dot.open::before { background: #ffe0b8; } .key-dot.done::before { background: #d5ecb9; } .key-dot.case::before { background: #ffd0c9; }
+.hub-side { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.panel { background: var(--surface); border: 1.5px solid color-mix(in srgb, var(--edge) 55%, var(--line)); border-radius: 16px; padding: 12px; display: grid; gap: 8px; }
+.panel h2 { font-size: 17px; } .panel p, .panel li { font-size: 13.5px; color: var(--ink-2); } .panel ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.job, .case-card { display: flex; gap: 10px; align-items: center; text-decoration: none; color: var(--ink); border: 1.5px solid var(--edge); border-radius: 12px; padding: 8px 10px; background: var(--surface); box-shadow: 2px 3px 0 var(--drop); min-height: 52px; }
+.job > span:last-child, .case-card > span:last-child { display: flex; flex-direction: column; min-width: 0; }
+.job b, .case-card b { font: 700 14.5px/1.3 var(--display); } .job small, .case-card small { font-size: 12px; color: var(--ink-2); line-height: 1.35; }
+.job-n { flex: none; width: 30px; height: 30px; border-radius: 9px; background: var(--accent-soft); color: var(--accent-ink); display: grid; place-items: center; font: 800 15px/1 var(--display); }
+.case-card .job-n { background: var(--bad-soft); color: var(--bad); }
+.case-card.done .job-n { background: var(--ok-soft); color: var(--ok); }
+.case-card.locked { box-shadow: none; border-style: dashed; border-color: var(--ink-3); }
+.needs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; }
+.need { font: 600 11px/1 var(--mono); border: 1px solid var(--line); border-radius: 6px; padding: 3px 5px; } .need.ok { background: var(--ok-soft); border-color: var(--ok); }
+details.why summary { cursor: pointer; font: 700 18px var(--display); min-height: 44px; display: flex; align-items: center; gap: 8px; }
+details.why summary::before { content: "▸"; } details.why[open] summary::before { content: "▾"; }
+.eps a.case { border-radius: 8px; border-color: var(--bad); }
+.eps a.case.done { border-color: var(--ok); }
+
+/* ---------- guess, matching, stars ---------- */
+.guess { display: grid; gap: 3px; border-radius: 12px; padding: 10px 12px; background: var(--surface-2); border: 1.5px solid var(--line); font-size: 14.5px; }
+.guess.ok { background: var(--ok-soft); border-color: var(--ok); } .guess.no { background: var(--accent-soft); border-color: var(--accent); }
+.match { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.match-col { display: flex; flex-direction: column; gap: 10px; }
+.match-card { min-height: 64px; text-align: left; background: var(--surface); border: 1.5px solid var(--edge); border-radius: 13px; padding: 10px 12px; box-shadow: 2px 3px 0 var(--drop); font-size: 14.5px; }
+.match-card.on { background: var(--accent-soft); outline: 3px solid var(--accent); }
+.match-card.done { background: var(--ok-soft); border-color: var(--ok); box-shadow: none; cursor: default; }
+.stars { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; } .stars b { font-size: 24px; color: var(--accent); letter-spacing: 2px; } .stars span { font-size: 12.5px; color: var(--ink-2); }
+
+/* ---------- cases ---------- */
+.case-track { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0 0 10px; padding: 0; }
+.case-track li { display: flex; gap: 7px; align-items: center; border: 1.5px solid var(--line); background: var(--surface); border-radius: 99px; padding: 4px 12px 4px 5px; font-size: 13px; color: var(--ink-2); }
+.case-track i { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); font: 700 11px/1 var(--mono); font-style: normal; }
+.case-track li.on { border-color: var(--edge); background: var(--accent-soft); color: var(--ink); font-weight: 700; box-shadow: 2px 3px 0 var(--drop); }
+.case-track li.ok i { background: var(--ok); color: var(--surface); }
+.case-plan { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; counter-reset: plan; }
+.case-plan li { counter-increment: plan; display: flex; flex-direction: column; border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 10px; }
+.case-plan b::before { content: counter(plan) ". "; } .case-plan span { font-size: 12.5px; color: var(--ink-2); }
+.consequences { border: 1.5px solid var(--accent); background: var(--accent-soft); border-radius: 12px; padding: 10px 12px; font-size: 14px; }
+.consequences ul { margin: 6px 0 0; padding-left: 18px; }
+.hint-box:empty { display: none; }
+.locked-case { min-height: 0; }
+.clue-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.clue { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; border: 1.5px solid var(--edge); border-radius: 14px; background: var(--surface-2); padding: 10px 12px; min-height: 130px; }
+.clue.seen { background: var(--surface); box-shadow: 2px 3px 0 var(--drop); } .clue.on { background: var(--accent-soft); }
+.clue p { font-size: 14px; flex: 1; }
+.pin, .move, .brush, .cell, .ver, .toggle, .logline, .task { border: 1.5px solid var(--line); background: var(--surface); border-radius: 9px; }
+.pin { padding: 5px 12px; font-weight: 600; font-size: 13px; } .pin[aria-pressed="true"] { border-color: var(--edge); background: var(--accent); color: var(--surface); }
+.sortable { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.sortable li { display: flex; align-items: center; gap: 10px; border: 1.5px solid var(--edge); border-radius: 12px; background: var(--surface); padding: 7px 8px 7px 10px; font-size: 14px; }
+.sortable .pos { flex: none; font: 800 13px/1 var(--mono); width: 18px; } .sortable .item { flex: 1; min-width: 0; }
+.sortable .moves { display: flex; gap: 4px; } .move { width: 38px; height: 38px; font-weight: 700; } .move:disabled { opacity: .3; }
+.sortable em { color: var(--bad); font-style: normal; font-weight: 700; }
+.rule { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+.toggle { min-width: 38px; min-height: 34px; font: 700 13px var(--mono); } .toggle[aria-checked="true"] { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+.toggle.wide { min-width: 82px; } .toggle.wide[aria-checked="false"] { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
+table.perm th, table.perm td { text-align: center; } table.perm tbody th { text-align: left; }
+.rules-list { margin: 0; padding-left: 18px; font-size: 13.5px; display: grid; gap: 4px; }
+.bisect { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 5px; }
+.ver { min-height: 42px; font: 700 13px var(--mono); } .ver.good { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); } .ver.bad { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
+.ver.out:not(.good):not(.bad) { border-style: dashed; color: var(--ink-3); }
+.ver:disabled { cursor: default; }
+input[type="number"] { width: 5.5em; background: var(--surface); border: 1.5px solid var(--ink-3); border-radius: 9px; padding: 7px 8px; font: 600 16px/1.2 var(--mono); }
+.hands { display: flex; flex-wrap: wrap; gap: 18px; }
+.paint { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
+.cell { min-height: 46px; font: 600 11.5px var(--mono); color: var(--ink-2); overflow: hidden; }
+.brushes { display: flex; flex-wrap: wrap; gap: 6px; } .brush { padding: 7px 12px; font-weight: 600; font-size: 13px; } .brush[aria-checked="true"] { outline: 3px solid var(--accent); border-color: var(--edge); }
+.m-coral { background: #ffcaa8; color: #33180a; } .m-blue { background: #c3daf4; color: #10243c; } .m-green { background: #cfe8ad; color: #1c2f0c; } .m-yellow { background: #ffe29a; color: #33270a; } .m-steel { background: #cfd8dc; color: #1b252a; } .m-cream { background: var(--surface); }
+.cell.m-coral, .cell.m-blue, .cell.m-green, .cell.m-yellow, .cell.m-steel { border-color: var(--edge); }
+.preview { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(4, 38px); gap: 5px; }
+.preview > div { border: 1.5px solid var(--edge); border-radius: 9px; display: grid; place-items: center; font: 700 12.5px var(--body); box-shadow: 2px 3px 0 var(--drop); }
+.preview.invalid { display: block; }
+.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; font-size: 13.5px; }
+.checks li::before { content: "○"; margin-right: 8px; } .checks li.ok { color: var(--ok); font-weight: 600; } .checks li.ok::before { content: "✓"; }
+.histo { display: flex; align-items: flex-end; gap: 3px; height: 150px; padding-bottom: 18px; border-bottom: 1.5px solid var(--edge); }
+.histo i { position: relative; flex: 1; min-height: 2px; background: var(--brand); border-radius: 4px 4px 0 0; } .histo i.over { background: var(--accent); }
+.histo small { position: absolute; left: 0; bottom: -17px; font: 500 10px/1 var(--mono); color: var(--ink-2); font-style: normal; }
+.backlog { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; }
+.task { display: flex; flex-direction: column; text-align: left; gap: 3px; padding: 10px; } .task b { font-size: 13.5px; } .task small { font-size: 12px; color: var(--ink-2); }
+.task[aria-pressed="true"] { border-color: var(--edge); background: var(--accent-soft); box-shadow: 2px 3px 0 var(--drop); }
+.ipbar { position: relative; height: 38px; border: 1.5px solid var(--edge); border-radius: 10px; background: var(--surface-2); overflow: hidden; }
+.ipbar i { position: absolute; top: 0; bottom: 0; display: grid; place-items: center; overflow: hidden; border-right: 1.5px solid var(--edge); opacity: .92; }
+.ipbar small { font: 700 11px/1 var(--mono); color: #1d170f; font-style: normal; }
+.seg-guest { background: #c3daf4; } .seg-camera { background: #ffcaa8; } .seg-staff { background: #cfe8ad; } .seg-till { background: #ffe29a; }
+table.nets input { width: 5em; } table.nets td.bad { color: var(--bad); } table.nets td.good { color: var(--ok); font-weight: 700; }
+.log { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
+.logline { display: grid; grid-template-columns: 48px 112px 1fr; gap: 10px; width: 100%; text-align: left; padding: 7px 10px; font: 500 12.5px/1.4 var(--mono); }
+.logline[aria-pressed="true"] { background: var(--bad-soft); border-color: var(--bad); }
+.logline span { overflow-wrap: anywhere; }
+.legend-list { margin: 0; padding-left: 18px; font-size: 12.5px; color: var(--ink-2); }
+
+@media (max-width: 1000px) {
+  .hub { grid-template-columns: minmax(0, 1fr); }
+  .hub-map { position: static; }
+}
+@media (max-width: 900px) {
+  .ep-grid.case .stage { order: 3; } .ep-grid.case .ctl { order: 4; } .ep-grid.case .talk { order: 1; }
+  .ep-grid.case .acts { order: 5; } .ep-grid.case .hint-box { order: 6; }
+}
+@media (max-width: 700px) {
+  .spot .lab-full { display: none; } .spot .lab-num { display: inline; }
+  .match { gap: 8px; } .match-card { font-size: 13px; padding: 8px; overflow-wrap: anywhere; }
+  .tally span { min-width: 0; }
+  .bisect { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .case-track span { display: none; } .case-track li.on span { display: inline; } .case-track li { padding-right: 5px; } .case-track li.on { padding-right: 12px; }
+  .logline { grid-template-columns: 42px 1fr; gap: 6px; } .logline span { grid-column: 1 / -1; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .job:hover, a.case-card:hover, .match-card:not(.done):hover { transform: translate(-1px, -2px); box-shadow: 3px 5px 0 var(--drop); }
+  .spot:hover .iso-chip, .spot:hover .num { fill: #ffd9a8; }
+  .logline:hover, .ver:not(:disabled):hover, .task:hover { border-color: var(--accent); }
+}
+@media (pointer: coarse) {
+  .pin, .move, .brush, .cell, .ver, .toggle, .logline, .task, .match-card, input[type="number"] { min-height: 44px; }
+  .move { width: 44px; height: 44px; }
+}
+
+/* Phần thêm cho bản thử, nạp sau quan-may.css. Màu, chữ, nút, bong bóng thoại lấy từ Quán Mây. */
+.chon-bai { display: flex; flex-wrap: wrap; gap: 6px; }
+.chon-bai .chip, .so-nut { min-height: 44px; }
+.chon-bai .chip { gap: 0; white-space: pre; }
+.chon-bai .chip[aria-pressed="true"] { border-color: var(--edge); background: var(--accent-soft); font-weight: 700; }
+.so-nut { margin-left: auto; }
+.so-quan-hop { margin-top: 12px; border: 1.5px solid var(--edge); border-radius: 16px; background: var(--surface); padding: 12px 16px; box-shadow: 3px 4px 0 color-mix(in srgb, var(--drop) 22%, transparent); display: grid; gap: 8px; }
+.so-quan-hop h2 { font-size: 20px; }
+.so-quan-hop ol { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
+
+/* Máy tính: cảnh bên trái, lời và việc bên phải. Điện thoại: lời, việc, cảnh; thanh nút dính đáy. */
+.ca-luoi { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(330px, 1fr); gap: 14px; align-items: start; }
+.ca-phai { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.o-viec { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.o-canh { min-height: 0; position: sticky; top: 70px; }
+.o-canh .trong { margin: auto; max-width: 30ch; text-align: center; color: var(--ink-2); padding: 40px 0; }
+@media (max-width: 900px) {
+  .ca-luoi { display: flex; flex-direction: column; align-items: stretch; }
+  .ca-phai { display: contents; }
+  .o-noi { order: 1; } .o-viec { order: 2; } .o-canh { order: 3; position: static; }
+  .o-nut { order: 4; position: sticky; bottom: env(safe-area-inset-bottom, 0px); background: var(--bg); padding-block: 8px; z-index: 5; }
+  .o-nut .btn.primary { flex: 1 1 140px; }
+}
+.nguon { margin-top: 14px; font-size: 12.5px; }
+.ghi { font-size: 13.5px; color: var(--ink-2); }
+.ghi.loi { color: var(--bad); font-family: var(--mono); }
+.phases { flex-wrap: wrap; }
+.phases button { min-height: 44px; }
+.phases li.on button { background: var(--accent-soft); color: var(--accent-ink); font-weight: 700; }
+
+.cuon { overflow-x: auto; border: 1.5px solid var(--line); border-radius: 12px; background: var(--surface); }
+table.kq { width: 100%; border-collapse: collapse; font: 600 13px var(--mono); font-variant-numeric: tabular-nums; }
+table.kq th, table.kq td { padding: 7px 9px; text-align: left; border-bottom: 1px solid var(--line); }
+table.kq th { color: var(--ink-2); background: var(--surface-2); font-size: 12px; }
+table.kq tr:last-child td { border-bottom: 0; }
+table.dien td { vertical-align: middle; }
+input[type="text"] { min-width: 0; width: 100%; min-height: 44px; font: 700 16px var(--mono); border: 1.5px solid var(--line); border-radius: 10px; padding: 5px 10px; background: var(--surface); }
+input.o-bang { min-width: 64px; }
+input.dung, .hoi.dung input { border-color: var(--ok); background: var(--ok-soft); }
+input.sai, .hoi.sai input { border-color: var(--bad); background: var(--bad-soft); }
+.hoi { display: grid; gap: 5px; font-size: 14px; font-weight: 600; }
+.hoi.ngang { grid-template-columns: minmax(0, 1.4fr) minmax(90px, 1fr); align-items: center; }
+.hoi small, .de small { font: 700 12.5px var(--mono); }
+.hoi.dung small, .de.dung small { color: var(--ok); }
+.hoi.sai small, .de.sai small { color: var(--bad); }
+.de { border: 1.5px solid var(--line); border-radius: 13px; padding: 8px 12px 10px; margin: 0; display: grid; gap: 7px; min-width: 0; }
+.de legend { font: 700 13px var(--display); padding: 0 4px; }
+.de.dung { border-color: var(--ok); } .de.sai { border-color: var(--bad); }
+.ma-de { font: 600 13px var(--mono); overflow-wrap: anywhere; }
+.hang-o { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }
+input[type="range"] { min-height: 44px; }
+.vua { margin: 0; padding: 8px 12px; border-radius: 12px; border: 1.5px solid var(--edge); background: var(--accent-soft); font-size: 14px; }
+textarea.code { display: block; width: 100%; resize: vertical; font-size: 16px; line-height: 1.5; border: 0; tab-size: 4; white-space: pre; }
+textarea.code:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.hint { background: var(--accent-soft); border: 1.5px solid color-mix(in srgb, var(--edge) 45%, var(--line)); border-radius: 12px; padding: 8px 12px; font-size: 14px; }
+.ketqua { display: grid; gap: 8px; }
+
+/* Cảnh */
+.canh-bang { display: grid; gap: 8px; }
+.canh-quay svg { display: block; width: 100%; height: auto; max-width: 420px; margin-inline: auto; }
+.canh-quay.rong svg { max-width: 720px; }
+.chu-giai { margin-top: 6px; text-align: center; font-size: 14px; font-weight: 600; }
+.bieu-do { display: block; width: 100%; height: auto; }
+.bd-luoi { stroke: var(--line); stroke-width: 1; } .bd-luoi.goc { stroke: var(--ink-3); }
+.bd-so, .bd-truc { fill: var(--ink-2); font: 600 11px var(--mono); }
+.bd-nhan { fill: var(--ink); font: 700 12px var(--mono); paint-order: stroke; stroke: var(--surface); stroke-width: 4px; }
+.bd-duong { stroke: var(--accent); stroke-width: 3.5; stroke-linecap: round; }
+.bd-cu { stroke: var(--ink-3); stroke-width: 2; stroke-dasharray: 6 5; }
+.bd-vet { stroke: var(--accent); stroke-width: 1.4; opacity: .28; }
+.bd-du { stroke: var(--bad); stroke-width: 3; stroke-dasharray: 4 3; } .bd-du.vua { stroke: var(--ok); }
+.bd-diem { fill: var(--brand); stroke: var(--surface); stroke-width: 2.5; }
+@media (max-width: 620px) { .chon-bai .dai { display: none; } }
+.btn { min-height: 44px; }
+
+</style>
+</head>
+<body>
+<div id="app"><header id="bar"></header><main id="view"></main></div>
+<script>
+/* Quán Mây: a small isometric drawing kit and the shop drawn with it.
+   Everything is inline SVG, so it stays sharp at any size and on any screen.
+   Coordinates are floor units: x runs down-right, y down-left, z up. */
+(() => {
+'use strict';
+const C = Math.cos(Math.PI / 6);
+/* top, left and right faces of one material */
+const PAL = {
+  wood: ['#efcf9f', '#d9a96f', '#bd8751'], cream: ['#fffaf0', '#f2e5cd', '#dfccaa'], floor: ['#f3e6cd', '#dcc49c', '#c5a97c'],
+  wall: ['#fbf3e2', '#ecdcbd', '#dbc7a1'], teal: ['#a6ddcd', '#57b39c', '#33907b'], coral: ['#ffcaa8', '#f4915c', '#d86c33'],
+  blue: ['#d6e7f9', '#abcaee', '#86abd9'], violet: ['#eadff9', '#ccb9ed', '#ab95d7'], yellow: ['#ffecb5', '#f8d06e', '#dcab42'],
+  green: ['#dcefc3', '#b1d788', '#88b55f'], steel: ['#eef2f3', '#c0cbd0', '#95a4ab'], dark: ['#776e66', '#524a43', '#37302b'],
+  red: ['#ffd0c9', '#f28e81', '#d15f52'], card: ['#e8c796', '#cfa36a', '#b38750'],
+};
+const SKIN = '#f6d2b0';
+
+function kit(u) {
+  const P = (x, y, z = 0) => [(x - y) * C * u, (x + y) * 0.5 * u - z * u];
+  const pts = (list) => list.map((p) => P(...p).map((v) => v.toFixed(1)).join(' '));
+  const poly = (list, fill, cls = 'iso-ink') => `<path d="M${pts(list).join('L')}Z" fill="${fill}" class="${cls}"/>`;
+  const line = (list, cls = 'iso-line') => `<path d="M${pts(list).join('L')}" class="${cls}"/>`;
+  function box(x, y, z, w, d, ht, mat) {
+    const m = PAL[mat] || PAL.cream, t = z + ht;
+    return poly([[x, y + d, t], [x + w, y + d, t], [x + w, y + d, z], [x, y + d, z]], m[1])
+      + poly([[x + w, y, t], [x + w, y + d, t], [x + w, y + d, z], [x + w, y, z]], m[2])
+      + poly([[x, y, t], [x + w, y, t], [x + w, y + d, t], [x, y + d, t]], m[0])
+      + line([[x + 0.06, y + d - 0.06, t], [x + w - 0.06, y + d - 0.06, t], [x + w - 0.06, y + 0.06, t]], 'iso-shine');
+  }
+  function cyl(x, y, z, r, ht, mat) {
+    const m = PAL[mat] || PAL.cream, [cx, cy] = P(x, y, z), rx = r * u * 1.22, ry = r * u * 0.71, h = ht * u;
+    return `<path d="M${cx - rx} ${cy - h}v${h}a${rx} ${ry} 0 0 0 ${2 * rx} 0v${-h}Z" fill="${m[1]}" class="iso-ink"/>`
+      + `<ellipse cx="${cx}" cy="${cy - h}" rx="${rx}" ry="${ry}" fill="${m[0]}" class="iso-ink"/>`;
+  }
+  const shadow = (x, y, r) => { const [cx, cy] = P(x, y, 0); return `<ellipse cx="${cx}" cy="${cy}" rx="${r * u * 1.3}" ry="${r * u * 0.7}" class="iso-shadow"/>`; };
+  function pawn(x, y, z = 0, mat = 'blue', delay = 0, opts = {}) {
+    const [cx, cy] = P(x, y, z), k = u / 46, m = PAL[mat] || PAL.blue;
+    const hair = opts.hair ? `<path d="M-9 -40c-1-9 5-12 9-12s11 2 9 12c-5-5-13-5-18 0Z" fill="#3a2a22" class="iso-ink"/>` : '';
+    const mood = opts.mood === 'cross' ? '<path d="M-4 -33q4-4 8 0" class="iso-face"/>' : '<path d="M-4 -34q4 4 8 0" class="iso-face"/>';
+    return `<g transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)}) scale(${k})"><ellipse rx="15" ry="7" class="iso-shadow"/><g class="bob" style="animation-delay:${delay}s">`
+      + `<path d="M-11 -2v-17a11 11 0 0 1 22 0v17a11 5 0 0 1-22 0Z" fill="${m[1]}" class="iso-ink"/><path d="M-7 -18a7 8 0 0 1 7-7" class="iso-shine"/>`
+      + `<circle cy="-37" r="10" fill="${SKIN}" class="iso-ink"/>${hair}<circle cx="-3.5" cy="-38" r="1.3" class="iso-eye"/><circle cx="3.5" cy="-38" r="1.3" class="iso-eye"/>${mood}</g></g>`;
+  }
+  /* a floating tag with a hard shadow; w follows the text */
+  function pill(x, y, z, text, tone = 'plain', extra = '') {
+    const [cx, cy] = P(x, y, z), w = Math.max(30, String(text).length * 7.6 + 22);
+    return `<g class="iso-pill tone-${tone}" transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)})">${extra}<rect x="${-w / 2 + 2}" y="-10" width="${w}" height="25" rx="12.5" class="iso-drop"/>`
+      + `<rect x="${-w / 2}" y="-13" width="${w}" height="25" rx="12.5" class="iso-chip"/><text y="4" text-anchor="middle">${String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;')}</text></g>`;
+  }
+  /* draw on a wall plane: local (a, b) runs along the wall and down */
+  const onBackWall = (x, z, inner) => { const [px, py] = P(x, 0, z); return `<g transform="matrix(${C} 0.5 0 1 ${px.toFixed(1)} ${py.toFixed(1)})">${inner}</g>`; };
+  const onSideWall = (y, z, inner) => { const [px, py] = P(0, y, z); return `<g transform="matrix(${C} -0.5 0 1 ${px.toFixed(1)} ${py.toFixed(1)})">${inner}</g>`; };
+
+  function room(w, d, wallH = 2.7) {
+    let s = '<g class="iso-grid">';
+    for (let i = -4; i <= w + 4; i++) s += line([[i, -1, -0.35], [i, d + 4, -0.35]]);
+    for (let j = -1; j <= d + 4; j++) s += line([[-4, j, -0.35], [w + 4, j, -0.35]]);
+    s += '</g>' + box(0, 0, -0.35, w, d, 0.35, 'floor');
+    for (let i = 1; i < w; i++) s += line([[i, 0.05, 0], [i, d - 0.05, 0]], 'iso-seam');
+    for (let j = 1; j < d; j++) s += line([[0.05, j, 0], [w - 0.05, j, 0]], 'iso-seam');
+    s += box(-0.25, -0.25, 0, 0.25, d + 0.25, wallH, 'wall') + box(0, -0.25, 0, w, 0.25, wallH, 'wall');
+    return s;
+  }
+
+  const parts = {
+    counter: (x, y, len = 4) => box(x, y, 0, len, 0.85, 0.95, 'wood') + box(x - 0.08, y - 0.08, 0.95, len + 0.16, 1.01, 0.13, 'cream')
+      + Array.from({ length: Math.floor(len) }, (_, i) => line([[x + i + 0.5, y + 0.85, 0.15], [x + i + 0.5, y + 0.85, 0.8]], 'iso-seam')).join(''),
+    cup: (x, y, z, mat = 'cream') => cyl(x, y, z, 0.1, 0.22, mat),
+    espresso(x, y, z) {
+      const [sx, sy] = P(x + 0.45, y + 0.4, z + 0.75);
+      return box(x, y, z, 0.9, 0.6, 0.55, 'steel') + box(x + 0.08, y + 0.08, z + 0.55, 0.74, 0.44, 0.1, 'dark') + this.cup(x + 0.25, y + 0.72, z) + this.cup(x + 0.65, y + 0.72, z, 'coral')
+        + `<path d="M${sx} ${sy}c-8-8 8-14 0-24M${sx + 12} ${sy + 4}c-8-8 8-14 0-24" class="iso-steam"/>`;
+    },
+    register: (x, y, z) => box(x, y, z, 0.75, 0.55, 0.2, 'dark') + box(x + 0.08, y + 0.06, z + 0.2, 0.6, 0.12, 0.45, 'blue') + box(x + 0.15, y + 0.3, z + 0.2, 0.45, 0.18, 0.06, 'cream'),
+    table(x, y) { return shadow(x, y, 0.75) + cyl(x, y, 0, 0.12, 0.65, 'dark') + cyl(x, y, 0.65, 0.62, 0.12, 'wood') + this.cup(x - 0.18, y + 0.05, 0.77) + this.cup(x + 0.22, y - 0.18, 0.77, 'coral'); },
+    stool: (x, y, mat = 'teal') => shadow(x, y, 0.3) + cyl(x, y, 0, 0.08, 0.38, 'dark') + cyl(x, y, 0.38, 0.27, 0.12, mat),
+    plant(x, y) {
+      const [cx, cy] = P(x, y, 0.55), k = u / 46;
+      return shadow(x, y, 0.35) + cyl(x, y, 0, 0.27, 0.55, 'coral') + `<g transform="translate(${cx} ${cy}) scale(${k})"><g class="sway"><path d="M0 0C-26-6-30-30-20-42C-6-34 2-18 0 0ZM0 0C24-10 30-32 24-44C8-38-2-20 0 0ZM0 0C-6-22 2-40 8-52C18-36 12-16 0 0Z" fill="${PAL.green[1]}" class="iso-ink"/></g></g>`;
+    },
+    boxes: (x, y) => shadow(x + 0.7, y + 0.6, 0.9) + box(x, y, 0, 0.95, 0.8, 0.65, 'card') + box(x + 0.9, y + 0.35, 0, 0.75, 0.75, 0.5, 'card') + box(x + 0.2, y + 0.1, 0.65, 0.6, 0.55, 0.45, 'card') + line([[x + 0.47, y + 0.8, 0.65], [x + 0.47, y + 0.8, 0.2]], 'iso-seam'),
+    easel(x, y, text, mat = 'coral') {
+      return shadow(x + 0.5, y, 0.5) + line([[x + 0.12, y, 0], [x + 0.35, y, 1.5]], 'iso-leg') + line([[x + 0.95, y, 0], [x + 0.72, y, 1.5]], 'iso-leg')
+        + box(x, y - 0.04, 0.55, 1.1, 0.12, 0.95, mat) + (text ? pill(x + 0.55, y + 0.1, 1.05, text, 'plain') : '');
+    },
+    kiosk: (x, y) => shadow(x + 0.25, y + 0.2, 0.4) + box(x + 0.18, y + 0.1, 0, 0.18, 0.18, 0.95, 'steel') + box(x, y, 0.95, 0.55, 0.14, 0.8, 'dark') + box(x + 0.06, y + 0.14, 1.02, 0.43, 0.03, 0.66, 'blue'),
+    router(x, y, z, on = true) {
+      const [cx, cy] = P(x + 0.25, y + 0.3, z + 0.75);
+      return box(x, y, z, 0.35, 0.8, 0.22, 'dark') + line([[x + 0.18, y + 0.1, z + 0.22], [x + 0.18, y + 0.1, z + 0.72]], 'iso-leg') + line([[x + 0.18, y + 0.7, z + 0.22], [x + 0.18, y + 0.7, z + 0.72]], 'iso-leg')
+        + `<g class="iso-wifi${on ? '' : ' off'}" transform="translate(${cx} ${cy - 10})"><path d="M-22-6q22-22 44 0M-14 3q14-13 28 0M-6 11q6-5 12 0"/></g>`;
+    },
+    shelf(x, y) {
+      let s = shadow(x + 0.4, y + 0.9, 0.9) + box(x, y, 0, 0.55, 1.7, 1.85, 'wood');
+      const mats = ['coral', 'teal', 'yellow', 'violet', 'blue', 'green'];
+      for (let r = 0; r < 3; r++) for (let i = 0; i < 4; i++) s += box(x + 0.5, y + 0.12 + i * 0.39, 0.18 + r * 0.56, 0.12, 0.28, 0.38, mats[(i + r * 2) % mats.length]);
+      return s;
+    },
+    rack(x, y) {
+      let s = shadow(x + 0.45, y + 0.4, 0.7) + box(x, y, 0, 0.8, 0.75, 1.55, 'dark');
+      for (let r = 0; r < 4; r++) { s += line([[x + 0.8, y + 0.1, 0.28 + r * 0.33], [x + 0.8, y + 0.65, 0.28 + r * 0.33]], 'iso-seam'); const [a, b] = P(x + 0.8, y + 0.58, 0.4 + r * 0.33); s += `<circle cx="${a}" cy="${b}" r="2.8" class="iso-led" style="animation-delay:${r * 0.37}s"/>`; }
+      return s;
+    },
+    camera(x, y, z) { const [a, b] = P(x + 0.42, y + 0.2, z + 0.18); return box(x, y, z, 0.42, 0.4, 0.32, 'steel') + `<circle cx="${a}" cy="${b}" r="${u / 9}" fill="${PAL.dark[2]}" class="iso-ink"/><circle cx="${a}" cy="${b}" r="${u / 24}" class="iso-led"/>`; },
+    desk: (x, y) => shadow(x + 0.9, y + 0.5, 1) + box(x + 0.1, y + 0.1, 0, 0.14, 0.14, 0.75, 'dark') + box(x + 1.65, y + 0.1, 0, 0.14, 0.14, 0.75, 'dark') + box(x + 1.65, y + 0.75, 0, 0.14, 0.14, 0.75, 'dark') + box(x, y, 0.75, 1.9, 1, 0.12, 'wood')
+      + box(x + 0.6, y + 0.35, 0.87, 0.65, 0.45, 0.05, 'steel') + box(x + 0.6, y + 0.3, 0.92, 0.65, 0.05, 0.42, 'blue'),
+    pad: (x, y) => shadow(x + 0.35, y + 0.35, 0.5) + cyl(x + 0.35, y + 0.35, 0, 0.1, 0.8, 'steel') + box(x, y + 0.05, 0.8, 0.75, 0.6, 0.1, 'dark') + box(x + 0.08, y + 0.12, 0.9, 0.59, 0.46, 0.03, 'violet'),
+    shield(x, y, z) { const [a, b] = P(x, y, z); return `<g transform="translate(${a} ${b})"><g class="bob"><path d="M0-30l26 9v18c0 18-12 27-26 32-14-5-26-14-26-32v-18Z" fill="${PAL.teal[1]}" class="iso-ink"/><path d="M-11 0l8 9 16-18" class="iso-check"/></g></g>`; },
+  };
+  return { u, P, box, cyl, poly, line, shadow, pawn, pill, onBackWall, onSideWall, room, parts };
+}
+
+const wrap = (viewBox, inner, label, cls = '') => `<svg class="scene iso ${cls}" viewBox="${viewBox}" role="img" aria-label="${label.replace(/"/g, '&quot;')}">${inner}</svg>`;
+const sign = (k, x, z) => k.onBackWall(x, z, '<rect width="176" height="46" rx="12" class="iso-sign"/><text x="88" y="31" text-anchor="middle" class="iso-signt">QUÁN MÂY</text>');
+const windowAt = (draw, at, z, w = 86) => draw(at, z, `<rect width="${w}" height="62" rx="6" class="iso-glass"/><path d="M${w / 2} 0v62M0 31h${w}" class="iso-frame"/>`);
+
+/* The shop as one episode sees it. o: {tidy, queue, baristas, banner, money, phone, wifi, badge, shield, night, office, offer} */
+function shop(o = {}, label = 'Quán Mây') {
+  const k = kit(52);
+  if (o.office) return office(k, o, label);
+  const p = k.parts;
+  let s = k.room(8, 6) + sign(k, 1.2, 2.35) + windowAt(k.onBackWall, 5.6, 1.9) + windowAt(k.onSideWall, 4.9, 1.8, 70);
+  if (o.wifi) s += p.router(0, 1.2, 1.35, o.wifi !== 'off');
+  const baristas = o.baristas || 1;
+  for (let i = 0; i < baristas; i++) s += k.pawn(baristas === 1 ? 2.9 : 2 + i * 1.5, 0.85, 0, 'coral', i * 0.4, { hair: true });
+  s += p.counter(1.2, 1.4, 4) + p.espresso(1.45, 1.5, 1.08) + p.register(4.15, 1.55, 1.08) + p.cup(3.1, 2.0, 1.08, 'teal');
+  s += p.kiosk(6.4, 1.0);
+  s += o.banner ? p.easel(6.2, 2.9, '−20%') : '';
+  if (o.tidy) s += p.stool(4.9, 4.2) + p.table(5.8, 4.0) + p.stool(6.7, 4.3, 'yellow') + p.table(2.0, 4.8) + p.stool(1.1, 4.6, 'yellow') + p.plant(0.55, 3.2) + p.plant(7.4, 0.6);
+  else s += p.boxes(4.6, 3.4) + p.boxes(1.4, 4.2) + p.boxes(6.1, 4.4) + p.plant(0.55, 3.2);
+  const queue = Math.min(o.queue || 0, 7), mats = ['blue', 'violet', 'green', 'yellow'];
+  for (let i = 0; i < queue; i++) s += k.pawn(2.2 + i * 0.66, 2.95 + (i % 2) * 0.3, 0, mats[i % 4], i * 0.23, { mood: queue >= 4 && i > 1 ? 'cross' : '' });
+  if (queue >= 4) s += `<g class="pulse">${k.pill(5.9, 5.3, 1.5, '!', 'bad')}</g>`;
+  if (o.shield) s += p.shield(7.0, 3.6, 1.2);
+  if (o.money) s += `<g class="pulse">${k.pill(4.5, 1.8, 2.25, '−120k', 'bad')}</g>`;
+  if (o.phone) s += `<g class="pulse">${k.pill(6.7, 1.1, 2.15, `✉ ${o.phone}`, 'warm')}</g>`;
+  if (o.wifi === 'off') s += `<g class="pulse">${k.pill(0.4, 1.7, 2.6, '✕ offline', 'bad')}</g>`;
+  if (o.badge) s += `<g class="pulse">${k.pill(2.0, 2.0, 2.2, o.badge, 'bad')}</g>`;
+  if (o.night) s += '<rect x="-420" y="-260" width="840" height="620" class="iso-night"/><circle cx="300" cy="-110" r="22" class="iso-moon"/>';
+  return wrap('-340 -178 760 570', s, label);
+}
+
+function office(k, o, label) {
+  const p = k.parts;
+  let s = k.room(6, 5) + windowAt(k.onBackWall, 1.4, 2.2, 150) + p.plant(0.6, 4.0) + p.shelf(0.05, 0.4);
+  s += k.pawn(2.0, 1.9, 0, 'blue', 0.2, { hair: true }) + p.desk(2.0, 2.2) + p.cup(2.3, 2.5, 0.87) + k.pawn(3.4, 3.7, 0, 'coral', 0.6, { hair: true }) + p.stool(3.4, 3.7, 'steel');
+  if (o.offer) s += `<g class="pulse">${k.pill(4.4, 1.2, 2.3, 'OFFER ✓', 'good')}</g>`;
+  return wrap('-290 -170 580 500', s, label);
+}
+
+window.QuanMayIso = { kit, shop, wrap, sign, windowAt, PAL };
+})();
+
+</script>
+<script>
+/* Hai kiểu cảnh dùng lại được. Mỗi hàm nhận MỘT trạng thái (số liệu và kết quả của người học) và trả một phần tử DOM.
+ * Luật: không vẽ gì không tính từ trạng thái đó. Hình là hậu quả của con số, không phải trang trí.
+ * Vẽ khối isometric bằng window.QuanMayIso (iso.js của Quán Mây). */
+'use strict';
+(() => {
+const ISO = window.QuanMayIso;
+const so = (n) => (Math.round(n * 100) / 100).toLocaleString('vi-VN');
+const khoi = (html, cls) => { const d = document.createElement('div'); d.className = cls; d.innerHTML = html; return d; };
+const coChuGiai = (el, chu) => { const p = document.createElement('p'); p.className = 'chu-giai'; p.textContent = chu; el.append(p); return el; };
+
+/* Khung nhìn vừa khít một căn phòng W×D, tường cao H, chừa lề cho nhãn nổi. */
+function khung(k, W, D, H) {
+  const diem = [[0, 0, 0], [W, 0, 0], [0, D, 0], [W, D, 0], [0, 0, H], [W, 0, H], [0, D, H]].map((p) => k.P(...p));
+  const xs = diem.map((p) => p[0]), ys = diem.map((p) => p[1]);
+  const x0 = Math.min(...xs) - 40, y0 = Math.min(...ys) - 30;
+  return `${x0} ${y0} ${Math.max(...xs) - x0 + 40} ${Math.max(...ys) - y0 + 30}`;
+}
+
+/* ---------- ML: bảng dự báo (điểm, đường, phần dư) và hậu quả ở quầy ---------- */
+function bieuDo(s) {
+  /* Điện thoại: khung vẽ hẹp hơn, để chữ trong đồ thị không bị thu còn 7–8px. */
+  const hep = window.matchMedia('(max-width: 620px)').matches;
+  const W = hep ? 370 : 520, H = hep ? 250 : 260, L = 44, R = 14, T = 14, B = 36;
+  const yh = (x, wb) => wb[0] * x + wb[1];
+  const duong = [...(s.vet || []), [s.w, s.b], ...(s.cu ? [s.cu] : [])];
+  const xmin = Math.min(...s.x, 0) - 1, xmax = Math.max(...s.x, 0) + 1;
+  const ys = [...s.y, 0, ...duong.flatMap((d) => s.x.map((x) => yh(x, d)))];
+  /* `mien` do bước đưa vào để trục đứng yên khi đường đổi; không có thì tự co theo số liệu. */
+  const [ymin, ymax] = s.mien || [Math.floor(Math.min(...ys)) - 1, Math.ceil(Math.max(...ys)) + 1];
+  const X = (x) => L + ((x - xmin) / (xmax - xmin)) * (W - L - R);
+  const Y = (y) => T + ((ymax - y) / (ymax - ymin)) * (H - T - B);
+  const buoc = (a, b) => Math.max(1, Math.ceil((b - a) / 8));
+  let o = '';
+  for (let x = Math.ceil(xmin); x <= xmax; x += buoc(xmin, xmax)) o += `<line class="bd-luoi" x1="${X(x)}" y1="${T}" x2="${X(x)}" y2="${H - B}"/><text class="bd-so" x="${X(x)}" y="${H - B + 14}" text-anchor="middle">${so(x)}</text>`;
+  for (let y = Math.ceil(ymin); y <= ymax; y += buoc(ymin, ymax)) o += `<line class="bd-luoi${y === 0 ? ' goc' : ''}" x1="${L}" y1="${Y(y)}" x2="${W - R}" y2="${Y(y)}"/><text class="bd-so" x="${L - 6}" y="${Y(y) + 4}" text-anchor="end">${so(y)}</text>`;
+  const ve = (d, cls) => `<line class="${cls}" x1="${X(xmin)}" y1="${Y(yh(xmin, d))}" x2="${X(xmax)}" y2="${Y(yh(xmax, d))}"/>`;
+  o += `<g class="bd-kep">`;
+  (s.vet || []).forEach((d) => { o += ve(d, 'bd-vet'); });
+  if (s.cu) o += ve(s.cu, 'bd-cu');
+  o += ve([s.w, s.b], 'bd-duong');
+  o += '</g>';
+  s.x.forEach((x, i) => {
+    if (s.du[i]) {
+      const r = yh(x, [s.w, s.b]) - s.y[i];
+      o += `<line class="bd-du${Math.abs(r) < 0.05 ? ' vua' : ''}" x1="${X(x)}" y1="${Y(s.y[i])}" x2="${X(x)}" y2="${Y(yh(x, [s.w, s.b]))}"/>`;
+      const tren = Y(s.y[i]), duoi = Y(yh(x, [s.w, s.b]));
+      /* Đoạn quá ngắn thì nhãn nằm dưới, không đè lên chấm dữ liệu. */
+      o += `<text class="bd-nhan" x="${X(x) + 7}" y="${Math.abs(tren - duoi) < 28 ? Math.max(tren, duoi) + 17 : (tren + duoi) / 2 + 4}">r = ${so(r)}</text>`;
+    }
+    o += `<circle class="bd-diem" cx="${X(x)}" cy="${Y(s.y[i])}" r="7"/><text class="bd-nhan" x="${X(x) - 10}" y="${Y(s.y[i]) - 10}" text-anchor="end">ngày ${i + 1}</text>`;
+  });
+  o += `<text class="bd-truc" x="${(L + W - R) / 2}" y="${H - 4}" text-anchor="middle">x: nóng hơn ngày thường</text>`;
+  const mo = `Đường dự báo y = ${so(s.w)}·x + ${so(s.b)}; ` + s.x.map((x, i) => `ngày ${i + 1} thật ${so(s.y[i])}`).join(', ');
+  return `<svg class="bieu-do" viewBox="0 0 ${W} ${H}" role="img" aria-label="${mo}"><defs><clipPath id="kep"><rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}"/></clipPath></defs>${o.replace('<g class="bd-kep">', '<g class="bd-kep" clip-path="url(#kep)">')}</svg>`;
+}
+
+function quayDuBao(s) {
+  const k = ISO.kit(44), p = k.parts, n = s.x.length, W = n * 3 + 0.4, D = 4;
+  let o = k.room(W, D);
+  let nhan = '';
+  const chu = [];
+  s.x.forEach((x, i) => {
+    const goc = 0.4 + i * 3;
+    const r = s.w * x + s.b - s.y[i];
+    o += p.counter(goc, 1.0, 2.2);
+    if (!s.du[i]) { nhan += k.pill(goc + 1.1, 1.5, i % 2 ? 2.5 : 1.8, `Ngày ${i + 1}: chưa tính`, 'plain'); chu.push(`ngày ${i + 1} chưa tính`); return; }
+    const sl = Math.abs(r) < 0.05 ? 0 : Math.min(6, Math.max(1, Math.round(Math.abs(r))));
+    if (r > 0) for (let j = 0; j < sl; j++) o += p.cup(goc + 0.3 + (j % 3) * 0.65, 1.28 + Math.floor(j / 3) * 0.38, 1.08, 'coral');
+    if (r < 0) for (let j = 0; j < sl; j++) o += k.pawn(goc + 0.35 + (j % 3) * 0.7, 2.55 + Math.floor(j / 3) * 0.75, 0, ['blue', 'violet', 'green'][j % 3], j * 0.2, { mood: sl > 1 ? 'cross' : '' });
+    const loi = sl === 0 ? 'vừa đủ ✓' : `${r > 0 ? 'thừa' : 'thiếu'} ${so(Math.abs(r))}`;
+    chu.push(`ngày ${i + 1} ${loi}`);
+    nhan += k.pill(goc + 1.1, 1.5, i % 2 ? 2.5 : 1.8, `Ngày ${i + 1}: ${loi}`, sl === 0 ? 'good' : r > 0 ? 'warm' : 'bad');
+  });
+  return { svg: ISO.wrap(khung(k, W, D, 3), o + nhan, `Quầy của Linh: ${chu.join(', ')} (đơn vị chục ly)`), chu };
+}
+
+function bangDuBao(s) {
+  const d = khoi(bieuDo(s), 'canh-bang');
+  const q = quayDuBao(s);
+  d.append(coChuGiai(khoi(q.svg, 'canh-quay'), q.chu.map((t) => t.charAt(0).toUpperCase() + t.slice(1)).join(' · ') + ' (chục ly)'));
+  const c = document.createElement('p');
+  c.className = 'ghi';
+  c.textContent = 'Ly cam trên quầy là pha thừa, người đứng chờ là pha thiếu (mỗi hình khoảng một chục ly).';
+  d.append(c);
+  return d;
+}
+
+/* ---------- Python: đơn trên quầy và hũ quỹ tích điểm ---------- */
+function quayTichDiem(s) {
+  const k = ISO.kit(52), p = k.parts, n = s.don.length, W = Math.max(5, n * 1.15 + 2.4), D = 3.6;
+  let o = k.room(W, D);
+  o += p.counter(0.4, 1.2, n * 1.15 + 1.6);
+  let nhan = '';
+  const chu = [];
+  s.don.forEach((v, i) => {
+    const goc = 0.7 + i * 1.15, tinh = s.tinh[i];
+    for (let j = 0; j < Math.min(6, v); j++) o += p.cup(goc + (j % 2) * 0.34, 1.42 + Math.floor(j / 2) * 0.24, 1.08, tinh === true ? 'coral' : tinh === false ? 'steel' : 'cream');
+    const ten = tinh === true ? '✓' : tinh === false ? '✕' : '';
+    nhan += k.pill(goc + 0.2, 1.7, i % 2 ? 3.35 : 1.8, `Đơn ${i + 1}: ${v} ly ${ten}`.trim(), tinh === true ? 'good' : tinh === false ? 'bad' : 'plain');
+    chu.push(`đơn ${i + 1} có ${v} ly${tinh === true ? ', được tính' : tinh === false ? ', bị loại' : ''}`);
+  });
+  const hx = n * 1.15 + 1.35;
+  o += k.cyl(hx, 1.65, 1.08, 0.42, 0.7, 'yellow');
+  nhan += k.pill(hx + 0.2, 2.7, 1.5, s.hu == null ? 'Quỹ: ?' : `Quỹ: ${s.hu}`, s.hu == null ? 'plain' : s.huSai ? 'bad' : 'good');
+  chu.push(s.hu == null ? 'quỹ chưa tính' : `quỹ ${s.hu}`);
+  if (!n) nhan += k.pill(1.6, 1.7, 1.8, 'Hôm nay không có đơn', 'plain');
+  const el = khoi(ISO.wrap(khung(k, W, D, 4), o + nhan, `Quầy của Linh: ${chu.join('; ')}`), 'canh-quay rong');
+  return coChuGiai(el, chu.map((t) => t.charAt(0).toUpperCase() + t.slice(1)).join(' · '));
+}
+
+window.CANH = { 'bang-du-bao': bangDuBao, 'quay-tich-diem': quayTichDiem };
+})();
+
+</script>
+<script>
+window.__BAI__ = {"ML05": {"schema": "ca-quan-may/v0", "ma": "ML05", "ten": "Bảng dự báo ngày mai", "canh": "bang-du-bao", "nguon": "Số liệu, đề và ca kiểm giữ nguyên phiếu ML05 ở nhánh test-ML-nam (commit aa127b8, PE_Machine_Learning/source/primm.json). Phần thêm: câu chuyện, cảnh, bước tự dựng bảng và bước vặn tốc độ học.", "bo": {"B": [[0, 2], [1, 5], 0, 0, 0.1], "D2": [[0, 2], [1, 5], 1, 0.5, 0.1], "E1": [[1, 3], [3, 7], 0, 0, 0.1], "E2": [[-1, 2], [0, 5], 1, 1, 0.2], "E3": [[-2, 1], [-5, 1], 2, -1, 0.3], "E4": [[-2, 2], [1, -1], 0, 0, 0.2], "R1": [[0, 3], [2, 8], 0, 0, 0.2], "R2": [[1, 3], [0, 5], 1, 0, 0.25], "R3": [[-1, 2], [-1, 5], 2, 1, 0.3], "R4": [[-3, 3], [2, -2], 0, 0, 0.1], "S": [[-1, 3], [0, 6], 1, 1, 0.1]}, "buoc": [{"loai": "giao-ca", "ten": "Giao ca", "loi": "Tối nào mình cũng phải đoán mai bán **hơn hay kém ngày thường** bao nhiêu để pha sẵn. Mình đoán bằng đường thẳng `ŷ = w·x + b`. Đang để `w = 0`, `b = 0` nên ngày nào mình cũng đoán như thường. Bạn chỉnh giúp mình nhé.", "bang": {"cot": ["Ngày", "x: nóng hơn thường (×5°C)", "y: bán hơn thường (chục ly)"], "hang": [["1", "0", "1"], ["2", "2", "5"]]}, "ghiChu": "Phần dư r = ŷ − y. r dương là pha thừa, r âm là khách phải đợi.", "canh": {"bo": "B", "du": false}}, {"loai": "doan", "ten": "Đoán", "phieu": "A", "loi": "Chưa chạy gì cả. Với `w = 0`, `b = 0`, tốc độ học `lr = 0.1`: hai phần dư là bao nhiêu, và sau **một** bước cập nhật thì `w`, `b` mới là bao nhiêu?", "o": [{"nhan": "Phần dư ngày 1", "dapAn": -1.0}, {"nhan": "Phần dư ngày 2", "dapAn": -5.0}, {"nhan": "w mới", "dapAn": 0.5}, {"nhan": "b mới", "dapAn": 0.3}], "sauKhiLat": {"bo": "B", "du": true, "buocMoi": true}, "giaiThich": "Hai phần dư −1 và −5 cho gradient theo w là −5, theo b là −3. Bước 0,1 đưa đường về `w = 0,5`, `b = 0,3`: cả hai ngày bớt thiếu."}, {"loai": "bang", "ten": "Tự dựng bảng", "loi": "Giờ tự tính bằng tay một bước từ `w = 1`, `b = 0.5`, `lr = 0.1`. **Mỗi ô đúng** thì cảnh vẽ thêm một mảnh: bạn đang tự dựng nên hình.", "bo": "D2", "cot": ["x", "y", "ŷ = w·x + b", "r = ŷ − y", "r·x"], "hang": [["0", "1", {"dapAn": 0.5}, {"dapAn": -0.5}, {"dapAn": 0.0}], ["2", "5", {"dapAn": 2.5}, {"dapAn": -2.5}, {"dapAn": -5.0}]], "cuoi": [{"nhan": "gradient theo w = trung bình r·x", "dapAn": -2.5}, {"nhan": "gradient theo b = trung bình r", "dapAn": -1.5}, {"nhan": "w mới", "dapAn": 1.25}, {"nhan": "b mới", "dapAn": 0.65}]}, {"loai": "van", "ten": "Vặn tốc độ học", "loi": "Từ `w = 0`, `b = 0`, vặn tốc độ học rồi xem đường nhảy tới đâu sau **một** bước. Sai số `J` là trung bình của r² chia 2.", "bo": "B", "num": {"ten": "Tốc độ học lr", "min": 0, "max": 1, "step": 0.05, "dau": 0.1}, "nhiemVu": [{"ten": "Một bước đưa J xuống dưới 0,1", "kieu": "duoi", "moc": 0.1}, {"ten": "Tìm một lr làm J tệ hơn cả lúc chưa sửa", "kieu": "hon-dau"}]}, {"loai": "viet", "ten": "Viết hàm", "loi": "Viết `gd_step`. Chạy đạt thì quán dùng **chính hàm của bạn** để chỉnh đường 12 bước liền, bắt đầu từ `w = 0`, `b = 0`.", "kieu": "ham", "goi": ["numpy"], "khung": "import numpy as np\n\ndef gd_step(x, y, w, b, lr):\n    # Trả (w_moi, b_moi). Cả hai gradient dùng phần dư của w, b CŨ.\n    # Báo ValueError nếu kích thước sai hoặc lr không hợp lệ.\n    pass\n", "ca": [{"goi": "gd_step([1, 3], [2, 4], 0, 0, 0.1)", "can": [0.7, 0.3]}, {"goi": "gd_step([1, 2], [3, 5], 2, 1, 0.5)", "can": [2, 1]}, {"goi": "gd_step([1], [2], 3, 4, 0)", "can": [3, 4]}, {"goi": "gd_step([1], [1], 0, 0, -1)", "loi": "ValueError"}], "loiThuongGap": [{"ca": 0, "ra": [0.7, 0.16], "noi": "Bạn đã cập nhật `w` trước rồi dùng `w` mới để tính gradient của `b`. Tính **cả hai** gradient từ phần dư cũ rồi mới đổi tham số."}], "duong": {"bo": "B", "buoc": 12, "lr": 0.2}, "canh": {"bo": "B", "du": false}}, {"loai": "khong-canh", "ten": "Đề không cảnh", "phieu": "E", "loi": "Hết cảnh. Đóng mã lại, tự tính `w` và `b` mới cho bốn đề rồi **nộp cả bốn** mới thấy đáp án. Đạt khi đúng ít nhất 3 đề, trong đó **đề 2 bắt buộc đúng**.", "de": ["E1", "E2", "E3", "E4"], "lamLai": ["R1", "R2", "R3", "R4"], "dat": {"toiThieu": 3, "batBuoc": [2]}, "oNhap": ["w mới", "b mới"]}, {"loai": "ca-sau", "ten": "Ca ngày mai", "phieu": "S", "loi": "Một ngày sau, không mở lại ca cũ: tính `w` và `b` mới cho đề này.", "de": ["S"], "dat": {"toiThieu": 1, "batBuoc": []}, "oNhap": ["w mới", "b mới"]}], "moi": {"B": [0.5, 0.3], "D2": [1.25, 0.65], "E1": [1.2, 0.5], "E2": [1.4, 1.2], "E3": [2.0, -1.0], "E4": [-0.4, 0.0], "R1": [2.4, 1.0], "R2": [1.625, 0.125], "R3": [2.0, 1.0], "R4": [-0.6, 0.0], "S": [1.3, 1.1]}, "dapAn": {"B": [0.5, 0.3], "D2": [1.25, 0.65], "E1": [1.2, 0.5], "E2": [1.4, 1.2], "E3": [2.0, -1.0], "E4": [-0.4, 0.0], "R1": [2.4, 1.0], "R2": [1.625, 0.125], "R3": [2.0, 1.0], "R4": [-0.6, 0.0], "S": [1.3, 1.1]}, "moTa": {"B": "x = [0, 2]   y = [1, 5]   w = 0   b = 0   lr = 0.1", "D2": "x = [0, 2]   y = [1, 5]   w = 1   b = 0.5   lr = 0.1", "E1": "x = [1, 3]   y = [3, 7]   w = 0   b = 0   lr = 0.1", "E2": "x = [-1, 2]   y = [0, 5]   w = 1   b = 1   lr = 0.2", "E3": "x = [-2, 1]   y = [-5, 1]   w = 2   b = -1   lr = 0.3", "E4": "x = [-2, 2]   y = [1, -1]   w = 0   b = 0   lr = 0.2", "R1": "x = [0, 3]   y = [2, 8]   w = 0   b = 0   lr = 0.2", "R2": "x = [1, 3]   y = [0, 5]   w = 1   b = 0   lr = 0.25", "R3": "x = [-1, 2]   y = [-1, 5]   w = 2   b = 1   lr = 0.3", "R4": "x = [-3, 3]   y = [2, -2]   w = 0   b = 0   lr = 0.1", "S": "x = [-1, 3]   y = [0, 6]   w = 1   b = 1   lr = 0.1"}}, "PY14": {"schema": "ca-quan-may/v0", "ma": "PY14", "ten": "Quỹ tích điểm của quán", "canh": "quay-tich-diem", "nguon": "Đề lõi, bộ ca và đề tự giải giữ nguyên thí điểm PY14 (PR #3, thư mục de-xuat/2026-11-30-sau-thuyet-trinh-thu/pilot-PY14). Bài gốc: PY14 của PE_Python_DA.", "bo": {"doan": [[2, 3, 4], 3], "bang": [[2, 5, 1, 3], 3], "E1": [[12, 9, 10], 10], "E2": [[7, 8, 2], 7], "E3": [[1, 2, 3], 2], "S": [[6, 5, 7], 6]}, "buoc": [{"loai": "giao-ca", "ten": "Giao ca", "loi": "Mình lập **quỹ tích điểm**: chỉ đơn từ **3 ly trở lên** mới được cộng số ly vào quỹ. Cuối ngày mình cần tổng đó, đừng để mình cộng tay.", "bang": {"cot": ["Đơn", "Số ly"], "hang": [["1", "2"], ["2", "3"], ["3", "4"]]}, "ghiChu": "Không có đơn nào thì quỹ là 0.", "canh": {"bo": "doan", "tinh": false}}, {"loai": "doan", "ten": "Đoán", "loi": "Chưa chạy gì. Đoạn mã dưới in ra số nào?", "ma": "cups = [2, 3, 4]\ntotal = 0\nfor cup in cups:\n    if cup >= 3:\n        total += cup\nprint(total)", "o": [{"nhan": "Số in ra", "dapAn": 7}], "sauKhiLat": {"bo": "doan", "tinh": true}, "giaiThich": "Đơn 2 ly không đạt. 3 + 4 = 7 vào quỹ."}, {"loai": "bang", "ten": "Tự dựng bảng", "loi": "Đơn hôm nay là `[2, 5, 1, 3]`. Ghi giá trị `total` **sau từng lượt lặp**. Mỗi ô đúng thì quầy đánh dấu đơn đó.", "bo": "bang", "cot": ["Lượt", "cup", "total sau lượt"], "hang": [["1", "2", {"dapAn": 0}], ["2", "5", {"dapAn": 5}], ["3", "1", {"dapAn": 5}], ["4", "3", {"dapAn": 8}]], "cuoi": []}, {"loai": "viet", "ten": "Viết mã", "loi": "Giờ viết mã. Quán sẽ bỏ vào quỹ **đúng con số mã của bạn tính ra** cho đơn hôm nay.", "kieu": "script", "goi": [], "bien": "cups", "ketQua": "total", "khung": "# Hệ thống cung cấp cups (số ly của từng đơn).\n# Gán kết quả vào total.\n", "ca": [{"vao": [2, 3, 4], "can": 7}, {"vao": [3], "can": 3}, {"vao": [], "can": 0}, {"vao": [0, 3], "can": 3}], "loiThuongGap": [{"ca": 0, "ra": 9, "noi": "Mã đang cộng cả đơn 2 ly. Chỉ cộng khi `cup >= 3`."}, {"ca": 0, "ra": 4, "noi": "Quỹ chỉ còn đơn cuối: dùng `+=` để cộng dồn, không gán đè."}, {"ca": 1, "ra": 0, "noi": "Đơn đúng 3 ly phải được tính: dùng `>=`, không phải `>`."}], "duong": {"bo": "doan"}, "canh": {"bo": "doan", "tinh": false}}, {"loai": "khong-canh", "ten": "Đề không cảnh", "loi": "Hết cảnh. Tự tính `total` cho ba đề rồi **nộp cả ba**. Đạt khi đúng ít nhất 2 đề, trong đó **đề 2 bắt buộc đúng**.", "de": ["E1", "E2", "E3"], "dat": {"toiThieu": 2, "batBuoc": [2]}, "oNhap": ["total"]}, {"loai": "ca-sau", "ten": "Ca ngày mai", "loi": "Một ngày sau, không mở lại ca cũ: tính `total` cho đề này.", "de": ["S"], "dat": {"toiThieu": 1, "batBuoc": []}, "oNhap": ["total"]}], "dapAn": {"E1": [22], "E2": [8], "E3": [3], "S": [13]}, "moTa": {"E1": "cups = [12, 9, 10]   ·   chỉ cộng đơn từ 10 trở lên", "E2": "cups = [7, 8, 2]   ·   chỉ cộng đơn lớn hơn 7", "E3": "cups = [1, 2, 3]   ·   chỉ cộng đơn không quá 2", "S": "cups = [6, 5, 7]   ·   chỉ cộng đơn từ 6 trở lên"}}};
+</script>
+<script>
+/* Bộ máy "ca làm ở Quán Mây": đọc kịch bản khai báo của một bài (bai-*.json, đã được dung.py tính sẵn đáp án)
+ * và chạy từng bước. Thêm một bài = thêm một tệp JSON; chỉ thêm kiểu cảnh mới mới phải viết mã.
+ * Python của người học chạy trong worker (Pyodide từ jsDelivr), quá 8 giây thì dừng. */
+'use strict';
+(() => {
+const BAI = window.__BAI__;
+const THU_TU = Object.keys(BAI);
+const KHOA = 'qm-bai-hoc.v0';
+const PYODIDE = 'https://cdn.jsdelivr.net/pyodide/v314.0.7/full/pyodide.mjs';
+const bar = document.getElementById('bar');
+const view = document.getElementById('view');
+
+let S = { bai: THU_TU[0], ca: {}, so: [] };
+try { Object.assign(S, JSON.parse(localStorage.getItem(KHOA) || '{}')); } catch (_) { /* cửa sổ riêng tư */ }
+if (!BAI[S.bai]) S.bai = THU_TU[0];
+const luu = () => { try { localStorage.setItem(KHOA, JSON.stringify(S)); } catch (_) { /* bỏ qua */ } };
+const ca = () => (S.ca[S.bai] = S.ca[S.bai] || { i: 0, mo: 0, d: {} });
+
+/* ---------- trợ giúp ---------- */
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const dam = (s) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
+function h(tag, props, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (v == null || v === false) continue;
+    if (k === 'class') el.className = v;
+    else if (k === 'html') el.innerHTML = v;
+    else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+    else el.setAttribute(k, v === true ? '' : v);
+  }
+  for (const c of kids.flat(3)) if (c != null && c !== false) el.append(c.nodeType ? c : document.createTextNode(c));
+  return el;
+}
+const nut = (nhan, f, cls = '', them = {}) => h('button', { type: 'button', class: ('btn ' + cls).trim(), onclick: f, ...them }, nhan);
+const so = (n) => (Math.round(n * 10000) / 10000).toLocaleString('vi-VN', { maximumFractionDigits: 4 });
+/* Nhận cả "1,25" lẫn "1.25". Chuỗi lạ cho NaN, không đoán hộ. */
+const doc = (s) => { const t = String(s).trim().replace(/−/g, '-').replace(',', '.'); return /^-?(\d+(\.\d*)?|\.\d+)$/.test(t) ? Number(t) : NaN; };
+const gan = (a, b, eps = 1e-9) => Number.isFinite(a) && Math.abs(a - b) <= eps;
+/* In kết quả của mã người học: bỏ đuôi dấu phẩy động (0.7000000000000001) cho dễ so. */
+const gonJSON = (v) => JSON.stringify(v, (_, x) => (typeof x === 'number' ? Math.round(x * 1e6) / 1e6 : x));
+
+function mat(tam) {
+  const mieng = { vui: '<path d="M25 39q7 7 14 0"/>', lo: '<path d="M26 43q6-6 12 0"/>', nghi: '<path d="M27 42h10"/>' }[tam] || '';
+  return `<svg class="ava ava-linh" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" class="ava-bg"/><path d="M12 61c2-11 10-14 20-14s18 3 20 14a31 31 0 0 1-40 0Z" class="ava-shirt"/><circle cx="32" cy="31" r="18" fill="#F1C7A1"/><circle cx="32" cy="10" r="7" fill="#2B1D18"/><path d="M13 35C10 15 23 11 32 11s22 5 19 24c-3-10-9-12-15-17-6 7-15 9-23 17Z" fill="#2B1D18"/><circle cx="25" cy="31" r="2.3" fill="#23170F"/><circle cx="39" cy="31" r="2.3" fill="#23170F"/><g fill="none" stroke="#5A3522" stroke-width="2.2" stroke-linecap="round">${mieng}</g></svg>`;
+}
+const loiThoai = (chu, tam = 'nghi') => h('div', { class: 'bubble who-linh' }, h('span', { class: 'face', html: mat(tam) }),
+  h('div', { class: 'say' }, h('b', { class: 'name' }, 'Linh'), h('p', { html: dam(chu) })));
+
+function bang(cot, hang) {
+  return h('div', { class: 'cuon', role: 'region', tabindex: '0', 'aria-label': 'Bảng số liệu' }, h('table', { class: 'kq' },
+    h('thead', null, h('tr', null, cot.map((c) => h('th', { html: dam(c) })))),
+    h('tbody', null, hang.map((r) => h('tr', null, r.map((v) => h('td', null, v)))))));
+}
+
+/* ---------- Python ---------- */
+let tho = null, dem = 0;
+const cho = new Map();
+function taoTho() {
+  const ma = `import { loadPyodide } from '${PYODIDE}';
+let py = null;
+const san = loadPyodide().then((p) => { py = p; });
+self.onmessage = async (e) => {
+  const { id, goi, harness, vao } = e.data;
+  try {
+    await san;
+    if (goi.length) await py.loadPackage(goi);
+    self.postMessage({ id, batDau: true });
+    py.globals.set('VAO', JSON.stringify(vao));
+    self.postMessage({ id, ok: true, ra: JSON.parse(py.runPython(harness)) });
+  } catch (err) { self.postMessage({ id, ok: false, loi: String((err && err.message) || err) }); }
+};`;
+  /* URL `data:` chứ không phải `blob:`: mở trang thẳng từ tệp (file://) thì Chromium không nạp được worker module
+   * từ blob. Khi đưa lên nền tảng thì dùng worker Python sẵn có ở đó (chính sách CSP của nó không cho `data:`). */
+  tho = new Worker('data:text/javascript;charset=utf-8,' + encodeURIComponent(ma), { type: 'module' });
+  tho.onmessage = (e) => {
+    const m = e.data, c = cho.get(m.id);
+    if (!c) return;
+    if (m.batDau) { clearTimeout(c.hen); c.hen = setTimeout(() => dung(m.id, 'Mã chạy quá 8 giây nên bị dừng (vòng lặp không dừng?).'), 8000); return; }
+    cho.delete(m.id); clearTimeout(c.hen); m.ok ? c.ok(m.ra) : c.no(new Error(m.loi));
+  };
+  tho.onerror = () => { for (const id of [...cho.keys()]) dung(id, 'Không nạp được Python. Kiểm tra mạng rồi chạy lại.'); };
+}
+function dung(id, loi) {
+  const c = cho.get(id);
+  if (!c) return;
+  cho.delete(id); clearTimeout(c.hen);
+  if (tho) { tho.terminate(); tho = null; }
+  c.no(new Error(loi));
+}
+function chayPython(goi, harness, vao) {
+  if (!tho) taoTho();
+  const id = ++dem;
+  return new Promise((ok, no) => {
+    cho.set(id, { ok, no, hen: setTimeout(() => dung(id, 'Nạp Python quá 90 giây. Kiểm tra mạng rồi chạy lại.'), 90000) });
+    tho.postMessage({ id, goi, harness, vao });
+  });
+}
+
+const HARNESS_HAM = `
+import json
+import numpy as np
+V = json.loads(VAO)
+env = {"np": np}
+ra = {"loi": None, "ca": [], "vet": None}
+try:
+    exec(V["ma"], env)
+except Exception as e:
+    ra["loi"] = f"{type(e).__name__}: {e}"
+def thuong(v):
+    return np.asarray(v, dtype=float).tolist()
+if ra["loi"] is None:
+    for c in V["ca"]:
+        kq = {"dat": False, "ra": None, "loi": None}
+        try:
+            v = eval(c["goi"], env)
+            if "loi" in c:
+                kq["ra"] = "không báo lỗi"
+            else:
+                a, b = np.asarray(v, dtype=float), np.asarray(c["can"], dtype=float)
+                kq["ra"] = thuong(v)
+                kq["dat"] = bool(a.shape == b.shape and np.allclose(a, b, rtol=1e-7, atol=1e-9))
+        except Exception as e:
+            kq["dat"] = c.get("loi") == type(e).__name__
+            kq["loi"] = f"{type(e).__name__}: {e}"
+        ra["ca"].append(kq)
+    d = V["duong"]
+    x, y = d["x"], d["y"]
+    w, b, vet = 0.0, 0.0, []
+    try:
+        for _ in range(d["buoc"]):
+            w, b = env["gd_step"](x, y, w, b, d["lr"])
+            w, b = float(w), float(b)
+            if not (np.isfinite(w) and np.isfinite(b) and abs(w) < 1e6 and abs(b) < 1e6):
+                break
+            vet.append([w, b])
+    except Exception:
+        pass
+    ra["vet"] = vet
+json.dumps(ra)
+`;
+const HARNESS_SCRIPT = `
+import json
+V = json.loads(VAO)
+ra = {"loi": None, "ca": [], "homNay": None}
+def chay(vao):
+    env = {V["bien"]: list(vao)}
+    exec(V["ma"], env)
+    return env.get(V["ketQua"])
+def sach(v):
+    return v if isinstance(v, (int, float, str, bool, list, type(None))) else repr(v)
+for c in V["ca"]:
+    try:
+        v = chay(c["vao"])
+        ra["ca"].append({"dat": v == c["can"], "ra": sach(v), "loi": None})
+    except Exception as e:
+        ra["ca"].append({"dat": False, "ra": None, "loi": f"{type(e).__name__}: {e}"})
+try:
+    ra["homNay"] = sach(chay(V["homNay"]))
+except Exception:
+    pass
+json.dumps(ra)
+`;
+
+/* ---------- cảnh theo trạng thái ---------- */
+function canhGoc(bai, mo) {
+  const bo = bai.bo[mo.bo];
+  if (bai.canh === 'bang-du-bao') {
+    const [x, y, w, b] = bo;
+    return { x, y, w, b, du: x.map(() => !!mo.du) };
+  }
+  const [don, nguong] = bo;
+  const tinh = don.map((v) => (mo.tinh ? v >= nguong : null));
+  return { don, nguong, tinh, hu: mo.tinh ? don.filter((v) => v >= nguong).reduce((a, v) => a + v, 0) : null };
+}
+const veCanh = (bai, s) => window.CANH[bai.canh](s);
+/* Miền trục đứng chứa dữ liệu và mọi đường sẽ xuất hiện trong bước, để trục không nhảy khi đường đổi. */
+function mienCho(x, y, cacDuong) {
+  const ys = [0, ...y, ...cacDuong.flatMap(([w, b]) => x.map((v) => w * v + b))];
+  return [Math.floor(Math.min(...ys)) - 1, Math.ceil(Math.max(...ys)) + 1];
+}
+
+/* ---------- khung màn ---------- */
+function veThanh() {
+  bar.replaceChildren(
+    h('span', { class: 'brand', html: '<svg viewBox="0 0 40 32" aria-hidden="true"><path d="M9 16a7 7 0 0 1 3-13 9 9 0 0 1 16 0 7 7 0 0 1 3 13Z" class="c1"/><path d="M12 18h16l-2 10a4 4 0 0 1-4 3h-4a4 4 0 0 1-4-3Z" class="c2"/></svg><span>Quán Mây</span>' }),
+    h('nav', { class: 'chon-bai', 'aria-label': 'Chọn bài' }, THU_TU.map((m) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(m === S.bai), 'aria-label': `${m}: ${BAI[m].ten}`, onclick: () => { S.bai = m; luu(); ve(); } }, m, h('span', { class: 'dai' }, ` · ${BAI[m].ten}`)))),
+    h('button', { type: 'button', class: 'chip so-nut', onclick: moSo }, `Sổ quán (${S.so.length})`));
+}
+function moSo() {
+  const cu = document.getElementById('so');
+  if (cu) { cu.remove(); return; }
+  const hop = h('section', { id: 'so', class: 'so-quan-hop', role: 'dialog', 'aria-label': 'Sổ quán' },
+    h('h2', null, 'Sổ quán'),
+    S.so.length ? h('ol', null, S.so.map((d) => h('li', { html: dam(d.chu) }))) : h('p', { class: 'ghi' }, 'Chưa có dòng nào. Mỗi bước làm xong ghi một dòng, chung cho mọi bài.'),
+    h('div', { class: 'acts' }, nut('Đóng', () => hop.remove()), nut('Xoá tiến độ bản thử', () => { S = { bai: S.bai, ca: {}, so: [] }; luu(); hop.remove(); ve(); }, 'ghost')));
+  view.prepend(hop);
+}
+
+function ve() {
+  veThanh();
+  const bai = BAI[S.bai], st = ca();
+  st.i = Math.min(st.i, bai.buoc.length - 1);
+  const b = bai.buoc[st.i];
+  const o = { noi: h('div', { class: 'o-noi' }), viec: h('div', { class: 'o-viec' }), canh: h('div', { class: 'o-canh stage' }), nut: h('div', { class: 'o-nut acts' }) };
+  const d = (st.d[st.i] = st.d[st.i] || {});
+  const c = {
+    bai, b, d, o,
+    noi: (chu, tam) => o.noi.replaceChildren(loiThoai(chu, tam)),
+    canh: (s) => { o.canh.hidden = false; o.canh.replaceChildren(veCanh(bai, s)); },
+    khongCanh: (chu) => { o.canh.hidden = false; o.canh.replaceChildren(h('p', { class: 'trong' }, chu)); },
+    nut: (...n) => o.nut.replaceChildren(...n.filter(Boolean)),
+    /* Đánh dấu bước xong, ghi sổ quán MỘT lần, mở bước kế. */
+    xong: (ghi) => {
+      if (!d.xong) { d.xong = true; S.so.push({ bai: S.bai, chu: `**${bai.ma} · ${b.ten}.** ${ghi}` }); }
+      st.mo = Math.max(st.mo, Math.min(st.i + 1, bai.buoc.length - 1));
+      luu(); veThanh(); veBuocNut();
+    },
+    tiep: () => (st.i < bai.buoc.length - 1 ? nut('Bước tiếp →', () => { st.i += 1; st.mo = Math.max(st.mo, st.i); luu(); ve(); }, 'primary') : null),
+    luu,
+  };
+  const buocs = h('ol', { class: 'phases' });
+  function veBuocNut() {
+    buocs.replaceChildren(...bai.buoc.map((x, i) => h('li', { class: i === st.i ? 'on' : st.d[i] && st.d[i].xong ? 'past' : '' },
+      h('button', { type: 'button', disabled: i > st.mo, 'aria-current': i === st.i ? 'step' : null, onclick: () => { st.i = i; luu(); ve(); } }, x.ten))));
+  }
+  veBuocNut();
+  view.replaceChildren(
+    h('div', { class: 'ep-head' }, h('div', null, h('span', { class: 'eyebrow' }, `Ca ${bai.ma}${b.phieu ? ' · phần ' + b.phieu + ' của phiếu' : ''} · bản thử`), h('h1', null, bai.ten)), buocs),
+    h('div', { class: 'ca-luoi' }, o.canh, h('div', { class: 'ca-phai' }, o.noi, o.viec, o.nut)),
+    h('p', { class: 'ghi nguon' }, bai.nguon));
+  c.noi(b.loi, 'nghi');
+  BUOC[b.loai](c);
+  window.scrollTo(0, 0);
+}
+
+/* ---------- các loại bước ---------- */
+const BUOC = {
+  'giao-ca'(c) {
+    c.o.viec.replaceChildren(bang(c.b.bang.cot, c.b.bang.hang), h('p', { class: 'ghi', html: dam(c.b.ghiChu) }));
+    c.canh(canhGoc(c.bai, c.b.canh));
+    c.nut(nut('Vào ca →', () => { c.xong('Đã xem số liệu của ca.'); const s = ca(); s.i += 1; s.mo = Math.max(s.mo, s.i); luu(); ve(); }, 'primary'));
+  },
+
+  doan(c) {
+    const { b, d } = c;
+    d.o = d.o || b.o.map(() => '');
+    const giu = b.o.map((q, i) => h('input', { type: 'text', inputmode: 'text', autocomplete: 'off', value: d.o[i], disabled: d.lat, id: `d${i}` }));
+    const chot = nut('Chốt rồi lật bài', () => { d.lat = true; luu(); ve(); }, 'primary', { disabled: d.o.some((v) => !String(v).trim()) });
+    giu.forEach((x, i) => x.addEventListener('input', () => { d.o[i] = x.value; luu(); chot.disabled = d.o.some((v) => !String(v).trim()); }));
+    c.o.viec.replaceChildren(...[b.ma ? h('pre', { class: 'code' }, b.ma) : null,
+      ...b.o.map((q, i) => {
+        const dung = d.lat && gan(doc(d.o[i]), q.dapAn);
+        return h('label', { class: 'hoi' + (d.lat ? (dung ? ' dung' : ' sai') : ''), for: `d${i}` }, h('span', null, q.nhan), giu[i],
+          d.lat ? h('small', null, dung ? '✓ Đúng' : `✗ Đáp án: ${so(q.dapAn)}`) : null);
+      })].filter(Boolean));
+    let mien = null;
+    if (b.sauKhiLat.buocMoi) {
+      const [x, y, w, bb] = c.bai.bo[b.sauKhiLat.bo];
+      mien = mienCho(x, y, [[w, bb], c.bai.moi[b.sauKhiLat.bo]]);
+    }
+    if (!d.lat) { c.canh(Object.assign(canhGoc(c.bai, { bo: b.sauKhiLat.bo }), { mien })); c.nut(chot); return; }
+    const sau = Object.assign(canhGoc(c.bai, b.sauKhiLat), { mien });
+    if (b.sauKhiLat.buocMoi) {
+      const [, , w, bb] = c.bai.bo[b.sauKhiLat.bo];
+      Object.assign(sau, { cu: [w, bb], w: c.bai.moi[b.sauKhiLat.bo][0], b: c.bai.moi[b.sauKhiLat.bo][1] });
+    }
+    c.canh(sau);
+    const dungN = b.o.filter((q, i) => gan(doc(d.o[i]), q.dapAn)).length;
+    c.noi(b.giaiThich, dungN === b.o.length ? 'vui' : 'nghi');
+    c.xong(`Đoán trước đúng ${dungN}/${b.o.length}.`);
+    c.nut(c.tiep());
+  },
+
+  bang(c) {
+    const { b, d } = c;
+    d.o = d.o || {};
+    const o = [];  // mọi ô nhập, theo thứ tự đọc
+    const nhap = (khoa, q, nhan) => {
+      const x = h('input', { type: 'text', autocomplete: 'off', value: d.o[khoa] || '', 'aria-label': nhan, class: 'o-bang' });
+      o.push({ x, khoa, q });
+      x.addEventListener('input', () => { d.o[khoa] = x.value; luu(); cham(); });
+      return x;
+    };
+    const tbl = h('div', { class: 'cuon' }, h('table', { class: 'kq dien' },
+      h('thead', null, h('tr', null, b.cot.map((t) => h('th', null, t)))),
+      h('tbody', null, b.hang.map((r, i) => h('tr', null, r.map((v, j) => h('td', null, typeof v === 'string' ? v : nhap(`${i}:${j}`, v, `Hàng ${i + 1}, ${b.cot[j]}`))))))));
+    const cuoi = (b.cuoi || []).map((q, i) => h('label', { class: 'hoi ngang' }, h('span', null, q.nhan), nhap(`c${i}`, q, q.nhan)));
+    const con = h('p', { class: 'ghi', 'aria-live': 'polite' });
+    c.o.viec.replaceChildren(tbl, ...cuoi, con);
+    function cham() {
+      o.forEach(({ x, q }) => {
+        const v = x.value.trim();
+        x.classList.toggle('dung', !!v && gan(doc(v), q.dapAn));
+        x.classList.toggle('sai', !!v && !gan(doc(v), q.dapAn) && !Number.isNaN(doc(v)));
+      });
+      const dungO = (k) => { const m = o.find((y) => y.khoa === k); return !!m && gan(doc(m.x.value), m.q.dapAn); };
+      if (c.bai.canh === 'bang-du-bao') {
+        const [x, y, w, bb] = c.bai.bo[b.bo];
+        const moi = c.bai.moi[b.bo];
+        const s = { x, y, w, b: bb, du: x.map((_, i) => dungO(`${i}:3`)), mien: mienCho(x, y, [[w, bb], moi]) };
+        if (o.filter((m) => m.khoa[0] === 'c').every((m) => dungO(m.khoa))) Object.assign(s, { cu: [w, bb], w: moi[0], b: moi[1] });
+        c.canh(s);
+      } else {
+        const [don, nguong] = c.bai.bo[b.bo];
+        const tinh = don.map((v, i) => (dungO(`${i}:2`) ? v >= nguong : null));
+        const cuoiDung = [...don.keys()].reverse().find((i) => dungO(`${i}:2`));
+        const dungLienTuc = don.every((_, i) => i > cuoiDung || dungO(`${i}:2`));
+        c.canh({ don, nguong, tinh, hu: cuoiDung !== undefined && dungLienTuc ? b.hang[cuoiDung][2].dapAn : null });
+      }
+      const conLai = o.filter((m) => !dungO(m.khoa)).length;
+      /* Số ô còn lại nằm trong phần việc, không nằm ở thanh nút dính đáy: trên điện thoại nó che ô đang gõ. */
+      con.textContent = conLai ? `Còn ${conLai} ô chưa đúng.` : '';
+      if (!conLai) { c.noi('Bạn vừa tự dựng cả một bước bằng tay. Giờ thì mình tin con số trên cảnh.', 'vui'); c.xong(`Điền đúng ${o.length}/${o.length} ô.`); }
+      c.nut(!conLai || d.xong ? c.tiep() : null);
+    }
+    cham();
+  },
+
+  van(c) {
+    const { b, d } = c;
+    const [x, y, w0, b0] = c.bai.bo[b.bo];
+    const J = (w, bb) => x.reduce((a, xi, i) => a + (w * xi + bb - y[i]) ** 2, 0) / x.length / 2;
+    const r = x.map((xi, i) => w0 * xi + b0 - y[i]);
+    const gw = r.reduce((a, ri, i) => a + ri * x[i], 0) / x.length, gb = r.reduce((a, ri) => a + ri, 0) / x.length;
+    const J0 = J(w0, b0);
+    d.lr = d.lr ?? b.num.dau; d.dat = d.dat || b.nhiemVu.map(() => false);
+    const num = h('input', { type: 'range', min: b.num.min, max: b.num.max, step: b.num.step, value: d.lr, 'aria-label': b.num.ten });
+    const ra = h('output', null, so(d.lr));
+    const sai = h('p', { class: 'vua co', 'aria-live': 'polite' });
+    const muc = h('ul', { class: 'goals' });
+    const veSo = () => {
+      const lr = Number(num.value), w = w0 - lr * gw, bb = b0 - lr * gb, j = J(w, bb);
+      d.lr = lr; ra.textContent = so(lr);
+      b.nhiemVu.forEach((n, i) => { if (n.kieu === 'duoi' ? j < n.moc : j > J0) d.dat[i] = true; });
+      sai.innerHTML = dam(`Sau một bước: \`w = ${so(w)}\`, \`b = ${so(bb)}\`. Sai số J từ **${so(J0)}** thành **${so(j)}**.${j > J0 ? ' Bước quá dài: đường **vượt đà** qua bên kia.' : ''}`);
+      muc.replaceChildren(h('li', { class: 'g-h' }, `Nhiệm vụ ${d.dat.filter(Boolean).length}/${d.dat.length}`),
+        ...b.nhiemVu.map((n, i) => h('li', { class: d.dat[i] ? 'ok' : '' }, h('i', { 'aria-hidden': 'true' }, d.dat[i] ? '✓' : ''), h('span', null, n.ten))));
+      const xa = [b.num.min, b.num.max].map((l) => [w0 - l * gw, b0 - l * gb]);
+      c.canh({ x, y, w, b: bb, cu: [w0, b0], du: x.map(() => true), mien: mienCho(x, y, [[w0, b0], ...xa]) });
+      luu();
+      if (d.dat.every(Boolean)) { c.xong('Tìm được cả bước học tốt và bước vượt đà.'); c.nut(c.tiep()); }
+    };
+    num.addEventListener('input', veSo);
+    c.o.viec.replaceChildren(h('div', { class: 'slider' }, h('span', null, b.num.ten), num, ra), muc, sai);
+    veSo();
+  },
+
+  viet(c) {
+    const { b, d, bai } = c;
+    const o = h('textarea', { class: 'code', spellcheck: 'false', autocapitalize: 'off', autocomplete: 'off', rows: '11', 'aria-label': 'Mã Python của bạn' });
+    o.value = d.ma ?? b.khung;
+    o.addEventListener('input', () => { d.ma = o.value; luu(); });
+    o.addEventListener('keydown', (e) => { if (e.key === 'Tab' && !e.shiftKey) { e.preventDefault(); o.setRangeText('    ', o.selectionStart, o.selectionEnd, 'end'); d.ma = o.value; } });
+    const ra = h('div', { class: 'ketqua', 'aria-live': 'polite' });
+    const goc = () => c.canh(canhGoc(bai, b.canh));
+    let hen = null;
+    const chay = nut('Chạy và kiểm', async () => {
+      chay.disabled = true; clearInterval(hen);
+      ra.replaceChildren(h('p', { class: 'ghi' }, 'Đang chạy… Lần đầu phải tải Python (khoảng vài giây đến một phút tuỳ mạng).'));
+      try {
+        let r;
+        if (b.kieu === 'ham') {
+          const [x, y] = bai.bo[b.duong.bo];
+          r = await chayPython(b.goi, HARNESS_HAM, { ma: o.value, ca: b.ca, duong: { x, y, buoc: b.duong.buoc, lr: b.duong.lr } });
+        } else {
+          r = await chayPython(b.goi, HARNESS_SCRIPT, { ma: o.value, ca: b.ca, bien: b.bien, ketQua: b.ketQua, homNay: bai.bo[b.duong.bo][0] });
+        }
+        if (r.loi) { ra.replaceChildren(h('p', { class: 'ghi loi' }, r.loi)); return; }
+        const dat = r.ca.filter((k) => k.dat).length;
+        /* So với sai số nhỏ: Python trả 0.16000000000000003 cho phép tính mà kịch bản ghi 0.16. */
+        const giong = (a, k) => (Array.isArray(k) ? Array.isArray(a) && a.length === k.length && k.every((v, i) => giong(a[i], v)) : gan(a, k));
+        const goiY = (b.loiThuongGap || []).find((g) => r.ca[g.ca] && !r.ca[g.ca].dat && giong(r.ca[g.ca].ra, g.ra));
+        ra.replaceChildren(...[
+          h('p', { class: 'ghi' }, `Đạt ${dat}/${r.ca.length} ca.`),
+          goiY ? h('p', { class: 'hint', html: dam(goiY.noi) }) : null,
+          bang(['Ca', 'Cần', 'Mã của bạn', ''], b.ca.map((k, i) => [
+            b.kieu === 'ham' ? k.goi : `${b.bien} = ${gonJSON(k.vao)}`,
+            k.loi ? k.loi : gonJSON(k.can),
+            r.ca[i].loi ? r.ca[i].loi : gonJSON(r.ca[i].ra),
+            r.ca[i].dat ? '✓' : '✗']))].filter(Boolean));
+        if (b.kieu === 'ham') veDuong(r.vet);
+        else {
+          const [don, nguong] = bai.bo[b.duong.bo];
+          const can = don.filter((v) => v >= nguong).reduce((a, v) => a + v, 0);
+          c.canh({ don, nguong, tinh: don.map(() => null), hu: r.homNay === null ? null : r.homNay, huSai: r.homNay !== can });
+        }
+        if (dat === r.ca.length) { c.noi('Đạt hết ca. Quán đang chạy bằng mã của bạn.', 'vui'); c.xong(`Viết mã đạt ${dat}/${r.ca.length} ca.`); chay.classList.remove('primary'); c.nut(chay, c.tiep()); }
+      } catch (e) { ra.replaceChildren(h('p', { class: 'ghi loi' }, e.message)); }
+      finally { chay.disabled = false; }
+    }, d.xong ? '' : 'primary');
+    /* Vẽ lần lượt các đường do CHÍNH HÀM CỦA NGƯỜI HỌC sinh ra. */
+    function veDuong(vet) {
+      const [x, y] = bai.bo[b.duong.bo];
+      if (!vet || !vet.length) { goc(); return; }
+      const J = ([w, bb]) => x.reduce((a, xi, i) => a + (w * xi + bb - y[i]) ** 2, 0) / x.length / 2;
+      const ghi = h('p', { class: 'vua co' });
+      ra.prepend(ghi);
+      const mot = (n) => {
+        const [w, bb] = vet[n - 1];
+        c.canh({ x, y, w, b: bb, vet: vet.slice(0, n - 1), du: x.map(() => true), mien: mienCho(x, y, vet) });
+        ghi.innerHTML = dam(`Bước ${n}/${vet.length} bằng hàm của bạn: \`w = ${so(w)}\`, \`b = ${so(bb)}\`, J = **${so(J(vet[n - 1]))}**.`);
+      };
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) { mot(vet.length); return; }
+      let n = 1; mot(n);
+      hen = setInterval(() => { n += 1; if (n > vet.length || !ghi.isConnected) { clearInterval(hen); return; } mot(n); }, 350);
+    }
+    c.o.viec.replaceChildren(o, ra);
+    goc();
+    c.nut(chay, d.xong ? c.tiep() : null);
+  },
+
+  'khong-canh'(c) {
+    c.khongCanh('Bước này cố ý không có cảnh: làm bằng số, như lúc đi thi hay đi làm.');
+    deRieng(c, c.b.de);
+  },
+
+  'ca-sau'(c) {
+    const { d } = c;
+    const truoc = Object.entries(ca().d).find(([i]) => c.bai.buoc[i].loai === 'khong-canh');
+    const xongLuc = truoc && truoc[1].luc;
+    if (!d.mo && !(xongLuc && Date.now() - xongLuc >= 86400000)) {
+      c.khongCanh('Ca này chỉ mở sau ca không cảnh ít nhất một ngày.');
+      c.nut(nut('Giả lập sang ngày mai (chỉ có ở bản thử)', () => { d.mo = true; luu(); ve(); }, 'ghost'));
+      return;
+    }
+    c.khongCanh('Ca ngày mai: không cảnh, không mã mẫu.');
+    deRieng(c, c.b.de);
+  },
+};
+
+/* Các đề tự giải: nộp CẢ BỘ rồi mới thấy đáp án; trượt thì làm lại đúng vị trí sai bằng bộ khác (nếu bài có). */
+function deRieng(c, ten) {
+  const { b, d, bai } = c;
+  d.de = d.de || ten.slice();
+  d.o = d.o || {};
+  const giaTri = (t) => b.oNhap.map((_, j) => d.o[`${t}:${j}`] || '');
+  const dung = (t) => giaTri(t).every((v, j) => gan(doc(v), bai.dapAn[t][j]));
+  const moTa = (t) => bai.moTa[t];
+  const nop = nut(d.de.length > 1 ? 'Nộp cả bộ' : 'Nộp', () => { d.nop = true; luu(); ve(); }, 'primary');
+  const capNhat = () => { nop.disabled = d.de.some((t) => giaTri(t).some((v) => !v.trim())); };
+  c.o.viec.replaceChildren(...d.de.map((t, i) => h('fieldset', { class: 'de' + (d.nop ? (dung(t) ? ' dung' : ' sai') : '') },
+    h('legend', null, `Đề ${i + 1} (${t})`), h('p', { class: 'ma-de' }, moTa(t)),
+    h('div', { class: 'hang-o' }, b.oNhap.map((nhan, j) => {
+      const x = h('input', { type: 'text', autocomplete: 'off', value: d.o[`${t}:${j}`] || '', disabled: d.nop, 'aria-label': `Đề ${i + 1}: ${nhan}` });
+      x.addEventListener('input', () => { d.o[`${t}:${j}`] = x.value; luu(); capNhat(); });
+      return h('label', { class: 'hoi' }, h('span', null, nhan), x);
+    })),
+    d.nop ? h('small', null, dung(t) ? '✓ Đúng' : `✗ Đáp án: ${bai.dapAn[t].map(so).join('  ;  ')}`) : null)));
+  if (!d.nop) { capNhat(); c.nut(nop); return; }
+  const soDung = d.de.filter(dung).length;
+  const dat = soDung >= b.dat.toiThieu && b.dat.batBuoc.every((v) => dung(d.de[v - 1]));
+  if (dat) {
+    d.luc = d.luc || Date.now();
+    c.noi(`Đúng ${soDung}/${d.de.length} khi không có cảnh nào đỡ. Đây mới là phần mang được ra ngoài quán.`, 'vui');
+    c.xong(`Tự giải không cảnh đúng ${soDung}/${d.de.length}.`);
+    c.nut(c.tiep());
+    return;
+  }
+  c.noi(`Đúng ${soDung}/${d.de.length}, chưa đạt. Xem lại đáp án, rồi làm lại đúng những vị trí sai.`, 'lo');
+  c.nut(nut(b.lamLai ? 'Làm lại vị trí sai bằng bộ khác' : 'Làm lại vị trí sai', () => {
+    d.de = d.de.map((t, i) => {
+      if (dung(t)) return t;
+      const moi = b.lamLai ? b.lamLai[i] : t;
+      b.oNhap.forEach((_, j) => { delete d.o[`${moi}:${j}`]; });
+      return moi;
+    });
+    d.nop = false; luu(); ve();
+  }, 'primary'));
+}
+
+ve();
+})();
+
+</script>
+</body>
+</html>
