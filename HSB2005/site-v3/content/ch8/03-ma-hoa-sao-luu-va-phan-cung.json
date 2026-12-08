@@ -1,0 +1,231 @@
+{
+  "id": "ch8/03-ma-hoa-sao-luu-va-phan-cung",
+  "chapter": "ch8",
+  "chapterTitle": "Chương 8: Bảo mật và Đạo đức số",
+  "lessonNumber": 3,
+  "title": "Mã hóa, sao lưu và an ninh phần cứng",
+  "subtitle": "Encryption, chữ ký số, backup, UPS, RTLS, AUP và pháp y số",
+  "estimatedMinutes": 6,
+  "coveredStts": [
+    33,
+    34,
+    61,
+    119,
+    165,
+    208,
+    219,
+    246,
+    261,
+    272,
+    305,
+    316
+  ],
+  "questionsSource": "content/questions-ch8.json",
+  "nextLessonId": "ch8/04-quyen-rieng-tu-va-ban-quyen",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 8 · BÀI 3/4",
+      "title": "Mất điện đột ngột, mất laptop hay bị nghe lén",
+      "body": "Mật khẩu mới là lớp khóa đầu tiên. Dữ liệu gửi đi cần khóa mã, bản gốc cần bản sao dự phòng, còn thiết bị vật lý cần chống trộm và chống sập nguồn."
+    },
+    {
+      "id": "concept-crypto",
+      "type": "concept",
+      "badge": "MÔ HÌNH TƯƠNG TÁC",
+      "title": "Mã hóa, chữ ký số và chứng chỉ số",
+      "rigId": "ch8-crypto-vault",
+      "body": "Mã hóa (encryption) biến dữ liệu thành dạng không đọc được. Chữ ký số xác minh người gửi, còn chứng chỉ số xác thực danh tính trang web.",
+      "termReveal": {
+        "label": "Phân biệt nhanh cặp dễ nhầm",
+        "term": "Digital signature vs Digital certificate",
+        "note": "Chữ ký số xác minh người gửi một thông điệp; chứng chỉ số bảo chứng tính hợp pháp của người dùng hoặc trang web."
+      }
+    },
+    {
+      "id": "sort-safeguards",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI BẢO VỆ",
+      "title": "Chia công cụ bảo vệ dữ liệu và phần cứng",
+      "instruction": "Xếp mỗi biện pháp vào đúng nhóm bảo vệ của nó.",
+      "columns": [
+        {
+          "id": "data-policy",
+          "label": "Dữ liệu & Chính sách"
+        },
+        {
+          "id": "hardware-power",
+          "label": "Phần cứng & Điện năng"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Backup (bản sao dự phòng khôi phục khi bản gốc hỏng)",
+          "colId": "data-policy",
+          "feedback": "Đúng. Sao lưu giúp khôi phục dữ liệu khi bản gốc bị mất, hỏng hoặc phá hủy."
+        },
+        {
+          "id": "i2",
+          "label": "AUP (quy định hoạt động máy tính được phép và bị cấm)",
+          "colId": "data-policy",
+          "feedback": "Đúng. Acceptable Use Policy nêu rõ ranh giới sử dụng máy tính trong tổ chức."
+        },
+        {
+          "id": "i3",
+          "label": "UPS (thiết bị chứa pin cấp điện khi mất điện lưới)",
+          "colId": "hardware-power",
+          "feedback": "Đúng. Uninterruptible power supply giữ máy chạy tiếp khi cúp điện."
+        },
+        {
+          "id": "i4",
+          "label": "RTLS (theo dõi vị trí thiết bị giá trị cao theo thời gian thực)",
+          "colId": "hardware-power",
+          "feedback": "Đúng. Real-Time Location System định vị tài sản dễ mất cắp trong tổ chức."
+        }
+      ]
+    },
+    {
+      "id": "flip-physical",
+      "type": "flip-cards",
+      "badge": "AN NINH VẬT LÝ & ĐIỀU TRA",
+      "title": "Phân biệt trộm cắp, phá hoại và pháp y số",
+      "instruction": "Chạm từng thẻ để xem định nghĩa chính xác.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Hardware theft (Trộm cắp phần cứng)",
+          "back": "Hành vi lấy trộm thiết bị máy tính như laptop, máy chủ hoặc linh kiện."
+        },
+        {
+          "id": "c2",
+          "front": "Hardware vandalism (Phá hoại phần cứng)",
+          "back": "Hành vi cố ý đập phá, cắt dây hoặc làm biến dạng thiết bị máy tính."
+        },
+        {
+          "id": "c3",
+          "front": "Digital forensics (Pháp y kỹ thuật số)",
+          "back": "Tìm kiếm, thu thập và phân tích bằng chứng số trên máy tính và mạng."
+        },
+        {
+          "id": "c4",
+          "front": "Backup (Sao lưu)",
+          "back": "Tạo bản sao tệp, chương trình hoặc ổ đĩa để khôi phục khi bản gốc gặp sự cố."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TÓM TẮT BÀI 3",
+      "title": "Bảo vệ trọn vòng từ bit dữ liệu tới vỏ máy",
+      "keyIdea": "Mã hóa giữ bí mật, sao lưu cứu dữ liệu, còn UPS và RTLS bảo vệ thiết bị vật lý.",
+      "mantra": "Encryption khóa chữ, Backup cứu gốc, UPS giữ điện, RTLS định vị.",
+      "points": [
+        "Encryption chuyển dữ liệu thành dạng không đọc được; chữ ký số xác minh người gửi; chứng chỉ số bảo chứng trang web hợp pháp.",
+        "Backup tạo bản sao khôi phục; AUP nêu việc được và không được làm; Digital forensics thu thập bằng chứng số.",
+        "UPS cấp điện bằng pin khi mất điện; RTLS định vị thiết bị giá trị cao chống trộm cắp và phá hoại phần cứng."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · 12 CÂU CHƯƠNG 8",
+      "title": "Chốt kiến thức mã hóa, sao lưu và phần cứng",
+      "questionStts": [
+        33,
+        34,
+        61,
+        119,
+        165,
+        208,
+        219,
+        246,
+        261,
+        272,
+        305,
+        316
+      ],
+      "customExplanations": {
+        "33": {
+          "whyRight": "Mã hóa biến dữ liệu đọc được thành ký tự không đọc được để chặn truy cập trái phép.",
+          "distractors": "Giải mã làm chiều ngược lại; nén giảm dung lượng; xác thực kiểm tra danh tính."
+        },
+        "34": {
+          "whyRight": "Sao lưu là bản sao tệp, chương trình hoặc đĩa dùng khi bản gốc mất hoặc hỏng.",
+          "distractors": "Khôi phục là bước lấy lại; lưu trữ và nhân bản không thay định nghĩa này."
+        },
+        "61": {
+          "whyRight": "Sao lưu giúp khôi phục dữ liệu nếu bản gốc bị mất, hỏng hoặc phá hủy.",
+          "distractors": "Backup không làm tăng tốc đọc ghi, giải phóng ổ đĩa hay giúp chia sẻ dễ hơn."
+        },
+        "119": {
+          "whyRight": "UPS chứa pin dự phòng để cấp điện cho máy tính trong thời gian mất điện.",
+          "distractors": "Bộ chống sét lan truyền, ổn áp và ổ cắm kéo dài không có pin cấp điện."
+        },
+        "165": {
+          "whyRight": "Chữ ký số là mã mã hóa đính kèm thông điệp điện tử để xác minh người gửi.",
+          "distractors": "Chứng chỉ số bảo chứng trang web; mật khẩu và khóa mã hóa có vai trò khác."
+        },
+        "208": {
+          "whyRight": "Digital forensics thu thập và phân tích bằng chứng lưu trên máy tính và mạng.",
+          "distractors": "An ninh mạng, mật mã học và sinh trắc học là các lĩnh vực bảo vệ khác."
+        },
+        "219": {
+          "whyRight": "AUP vạch rõ các hoạt động máy tính nào được phép và không được phép thực hiện.",
+          "distractors": "AUP là văn bản quy định, không phải công cụ xác thực, mã hóa hay sao lưu."
+        },
+        "246": {
+          "whyRight": "Chứng chỉ số là thông báo bảo đảm một người dùng hoặc trang web là hợp pháp.",
+          "distractors": "Chữ ký số đính kèm thông điệp; mã hóa che nội dung; tường lửa lọc mạng."
+        },
+        "261": {
+          "whyRight": "Hardware theft là hành vi trộm cắp các thiết bị phần cứng máy tính.",
+          "distractors": "Vandalism là đập phá; hai nhóm còn lại nhắm vào phần mềm và thông tin."
+        },
+        "272": {
+          "whyRight": "RTLS theo dõi và xác định vị trí theo thời gian thực các thiết bị giá trị cao.",
+          "distractors": "RTLS không khóa dây vào bàn, không mã hóa dữ liệu hay tạo còi báo di chuyển."
+        },
+        "305": {
+          "whyRight": "Chứng chỉ số bảo đảm tính hợp pháp của một người dùng hoặc một trang web.",
+          "distractors": "Xác minh người gửi thông điệp là việc của chữ ký số, không phải chứng chỉ số."
+        },
+        "316": {
+          "whyRight": "Hardware vandalism là hành vi phá hoại hoặc làm biến dạng thiết bị máy tính.",
+          "distractors": "Hardware theft là lấy trộm; software piracy và cyberterrorism không phá vỏ máy."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Nối đúng 4 lá chắn bảo mật",
+      "instruction": "Chạm thuật ngữ bên trái rồi chọn vai trò đúng bên phải.",
+      "pairs": [
+        {
+          "id": "p1",
+          "term": "Encryption",
+          "meaning": "Đổi dữ liệu sang ký tự không đọc được"
+        },
+        {
+          "id": "p2",
+          "term": "Digital signature",
+          "meaning": "Mã đính kèm xác minh danh tính người gửi"
+        },
+        {
+          "id": "p3",
+          "term": "Digital certificate",
+          "meaning": "Đảm bảo người dùng hoặc trang web hợp pháp"
+        },
+        {
+          "id": "p4",
+          "term": "UPS",
+          "meaning": "Thiết bị chứa pin cấp điện khi mất điện"
+        }
+      ]
+    }
+  ]
+}

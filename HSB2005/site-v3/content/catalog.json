@@ -1,0 +1,513 @@
+{
+  "meta": {
+    "course": "Tổng quan CNTT (HSB2005)",
+    "version": "3.0",
+    "totalChapters": 12,
+    "totalLessons": 41,
+    "totalQuestions": 416,
+    "generatedAt": "2026-12-08"
+  },
+  "chapters": [
+    {
+      "key": "ch1",
+      "num": 1,
+      "title": "Chương 1: Nhập môn máy tính",
+      "subtitle": "Chu trình IPO, phần cứng, mạng, phần mềm và phân loại máy tính",
+      "questionCount": 31,
+      "rigPack": "assets/rigs/ch1.js",
+      "questionsFile": "content/questions-ch1.json",
+      "lessons": [
+        {
+          "id": "ch1/01-may-tinh-va-ipo",
+          "num": 1,
+          "title": "Máy tính và chu trình IPO",
+          "subtitle": "Data, information, phần cứng và thiết bị nhập xuất",
+          "minutes": 5,
+          "coveredStts": [1, 2, 3, 4, 45, 140, 179, 212, 254, 287],
+          "rigIds": ["ch1-ipo-rig"]
+        },
+        {
+          "id": "ch1/02-mang-va-internet",
+          "num": 2,
+          "title": "Mạng máy tính và Internet",
+          "subtitle": "Online, chia sẻ tài nguyên, Internet và World Wide Web",
+          "minutes": 5,
+          "coveredStts": [5, 46, 141, 201, 223, 265, 320],
+          "rigIds": ["ch1-net-rig"]
+        },
+        {
+          "id": "ch1/03-phan-mem-va-lap-trinh",
+          "num": 3,
+          "title": "Phần mềm và lập trình viên",
+          "subtitle": "System software, application software, cài đặt và phát triển",
+          "minutes": 5,
+          "coveredStts": [6, 142, 190, 276, 309, 331, 342, 353],
+          "rigIds": []
+        },
+        {
+          "id": "ch1/04-phan-loai-may-tinh",
+          "num": 4,
+          "title": "Phân loại máy tính và người dùng",
+          "subtitle": "Server, mainframe, supercomputer, máy tính nhúng",
+          "minutes": 5,
+          "coveredStts": [81, 82, 224, 298, 364, 375],
+          "rigIds": ["ch1-scale-rig"]
+        }
+      ]
+    },
+    {
+      "key": "ch2",
+      "num": 2,
+      "title": "Chương 2: Đơn vị hệ thống",
+      "subtitle": "Thùng máy, CPU, biểu diễn 0-1 và hệ thống bộ nhớ",
+      "questionCount": 36,
+      "rigPack": "assets/rigs/ch2.js",
+      "questionsFile": "content/questions-ch2.json",
+      "lessons": [
+        {
+          "id": "ch2/01-ben-trong-thung-may",
+          "num": 1,
+          "title": "Bên trong thùng máy",
+          "subtitle": "System unit, motherboard, chip, khe mở rộng, bus và port",
+          "minutes": 6,
+          "coveredStts": [7, 83, 86, 87, 332, 354, 376],
+          "rigIds": ["ch2-tower-bench"]
+        },
+        {
+          "id": "ch2/02-cpu-lam-viec",
+          "num": 2,
+          "title": "CPU làm việc",
+          "subtitle": "Control unit, ALU, chu kỳ máy và đồng hồ hệ thống",
+          "minutes": 6,
+          "coveredStts": [8, 47, 68, 202, 225, 310],
+          "rigIds": ["ch2-clock-rig"]
+        },
+        {
+          "id": "ch2/03-bit-byte-ascii",
+          "num": 3,
+          "title": "Máy tính đếm bằng 0 và 1",
+          "subtitle": "Hệ nhị phân, bit, byte, mã hóa ASCII và mã quét phím",
+          "minutes": 6,
+          "coveredStts": [9, 10, 213, 299, 321, 365],
+          "rigIds": ["ch2-voltage-rig"]
+        },
+        {
+          "id": "ch2/04-bo-nho-may-tinh",
+          "num": 4,
+          "title": "Bộ nhớ máy tính",
+          "subtitle": "RAM, ROM, Cache, Flash, CMOS, dung lượng và tốc độ truy cập",
+          "minutes": 7,
+          "coveredStts": [11, 48, 49, 84, 85, 143, 144, 145, 180, 191, 226, 227, 255, 266, 277, 288, 343],
+          "rigIds": ["ch2-memory-cabinet"]
+        }
+      ]
+    },
+    {
+      "key": "ch3",
+      "num": 3,
+      "title": "Chương 3: Đầu vào và Đầu ra",
+      "subtitle": "Thiết bị nhập liệu, đầu đọc quang học, RFID và thiết bị hiển thị",
+      "questionCount": 31,
+      "rigPack": "assets/rigs/ch3.js",
+      "questionsFile": "content/questions-ch3.json",
+      "lessons": [
+        {
+          "id": "ch3/01-ban-phim-tro-am-thanh",
+          "num": 1,
+          "title": "Nhập liệu cơ bản và điều khiển",
+          "subtitle": "Bàn phím, chuột, trackball, touchpad, giọng nói và tay cầm",
+          "minutes": 6,
+          "coveredStts": [12, 13, 50, 88, 146, 147, 181, 203, 228, 229, 256, 267],
+          "rigIds": ["ch3-input-console"]
+        },
+        {
+          "id": "ch3/02-quet-quang-hoc-rfid",
+          "num": 2,
+          "title": "Đầu đọc quang học, thẻ từ và RFID",
+          "subtitle": "Scanner vs reader, mã vạch laser, MICR, RFID và sinh trắc học",
+          "minutes": 6,
+          "coveredStts": [89, 90, 192, 214, 289, 300, 322, 344, 366, 377],
+          "rigIds": ["ch3-scanner-rig"]
+        },
+        {
+          "id": "ch3/03-hien-thi-in-va-am-thanh",
+          "num": 3,
+          "title": "Thiết bị đầu ra",
+          "subtitle": "Màn hình LCD, máy in ảnh, loa, máy chiếu và bảng tương tác",
+          "minutes": 5,
+          "coveredStts": [14, 15, 148, 149, 230, 278, 311, 333, 355],
+          "rigIds": ["ch3-output-rig"]
+        }
+      ]
+    },
+    {
+      "key": "ch4",
+      "num": 4,
+      "title": "Chương 4: Phần mềm ứng dụng",
+      "subtitle": "Giấy phép phần mềm, bộ công cụ văn phòng, đồ họa và truyền thông",
+      "questionCount": 27,
+      "rigPack": "assets/rigs/ch4.js",
+      "questionsFile": "content/questions-ch4.json",
+      "lessons": [
+        {
+          "id": "ch4/01-ban-quyen-va-hinh-thuc",
+          "num": 1,
+          "title": "Hình thức phân phối và bản quyền",
+          "subtitle": "Freeware, shareware, phần mềm tùy chỉnh, ứng dụng web và tiện ích",
+          "minutes": 5,
+          "coveredStts": [16, 51, 93, 151, 193, 312, 345, 356],
+          "rigIds": ["ch4-license-lock"]
+        },
+        {
+          "id": "ch4/02-van-phong-va-do-hoa",
+          "num": 2,
+          "title": "Phần mềm doanh nghiệp và đồ họa",
+          "subtitle": "Software suite, kế toán, quản lý dự án, CAD, DTP và đa phương tiện",
+          "minutes": 6,
+          "coveredStts": [17, 91, 92, 150, 204, 215, 231, 268, 290, 323, 334, 367],
+          "rigIds": ["ch4-suite-stack"]
+        },
+        {
+          "id": "ch4/03-giao-duc-va-truyen-thong",
+          "num": 3,
+          "title": "Học tập và công cụ truyền thông",
+          "subtitle": "Tham khảo vs giáo dục, WBT, VoIP, FTP, blog và RSS",
+          "minutes": 5,
+          "coveredStts": [152, 182, 232, 257, 279, 301, 378],
+          "rigIds": ["ch4-comm-rig"]
+        }
+      ]
+    },
+    {
+      "key": "ch5",
+      "num": 5,
+      "title": "Chương 5: Truyền thông và Mạng",
+      "subtitle": "Mô hình truyền thông, LAN/MAN/WAN, cấu trúc mạng, giao thức và đường truyền",
+      "questionCount": 39,
+      "rigPack": "assets/rigs/ch5.js",
+      "questionsFile": "content/questions-ch5.json",
+      "lessons": [
+        {
+          "id": "ch5/01-truyen-thong-va-dich-vu",
+          "num": 1,
+          "title": "Truyền thông số và dịch vụ cộng tác",
+          "subtitle": "5 thành phần truyền thông, SMS/MMS, groupware, hội nghị truyền hình",
+          "minutes": 6,
+          "coveredStts": [18, 94, 97, 153, 183, 216, 233, 269, 302, 324],
+          "rigIds": ["ch5-comm-chain"]
+        },
+        {
+          "id": "ch5/02-kien-truc-va-to-po-mang",
+          "num": 2,
+          "title": "Phân loại mạng và cấu trúc liên kết",
+          "subtitle": "LAN, MAN, WAN, Intranet, Client/Server, P2P và Star/Ring/Bus",
+          "minutes": 6,
+          "coveredStts": [19, 52, 98, 99, 100, 101, 154, 205, 258, 346, 357, 368],
+          "rigIds": ["ch5-switch-gantry"]
+        },
+        {
+          "id": "ch5/03-giao-thuc-mang",
+          "num": 3,
+          "title": "Tiêu chuẩn và giao thức truyền tin",
+          "subtitle": "TCP/IP, Ethernet, Token Ring, Wi-Fi, WiMAX, IrDA và WAP",
+          "minutes": 6,
+          "coveredStts": [53, 102, 155, 194, 236, 237, 291, 335],
+          "rigIds": ["ch5-packet-rig"]
+        },
+        {
+          "id": "ch5/04-truy-cap-va-duong-truyen",
+          "num": 4,
+          "title": "Điểm truy cập không dây và đường truyền",
+          "subtitle": "Hot spot, GPS, DSL, cáp quang FTTP, đường chuyên dụng và ATM",
+          "minutes": 5,
+          "coveredStts": [95, 96, 103, 156, 234, 235, 280, 313, 379],
+          "rigIds": []
+        }
+      ]
+    },
+    {
+      "key": "ch6",
+      "num": 6,
+      "title": "Chương 6: Hệ điều hành",
+      "subtitle": "Khởi động, điều phối tác vụ, phân loại HĐH và chương trình tiện ích",
+      "questionCount": 37,
+      "rigPack": "assets/rigs/ch6.js",
+      "questionsFile": "content/questions-ch6.json",
+      "lessons": [
+        {
+          "id": "ch6/01-khoi-dong-va-dieu-phoi",
+          "num": 1,
+          "title": "Khởi động và điều phối tài nguyên",
+          "subtitle": "Booting, Sleep/Hibernate, GUI/CLI, RAM ảo, đa nhiệm và driver",
+          "minutes": 6,
+          "coveredStts": [20, 21, 22, 23, 54, 55, 104, 105, 106, 107, 157, 195, 270, 347],
+          "rigIds": ["ch6-scheduler-rig"]
+        },
+        {
+          "id": "ch6/02-phan-loai-hdh-va-tai-khoan",
+          "num": 2,
+          "title": "Phân loại hệ điều hành và tài khoản",
+          "subtitle": "Stand-alone, Server, Embedded OS, Windows, UNIX và quyền Admin",
+          "minutes": 6,
+          "coveredStts": [108, 109, 158, 159, 217, 238, 239, 281, 325, 336, 369],
+          "rigIds": ["ch6-boot-rig"]
+        },
+        {
+          "id": "ch6/03-chuong-trinh-tien-ich",
+          "num": 3,
+          "title": "Chương trình tiện ích hệ thống",
+          "subtitle": "Quản lý tệp, gỡ cài đặt, chống phân mảnh, tường lửa và bộ lọc",
+          "minutes": 6,
+          "coveredStts": [24, 56, 110, 111, 184, 206, 259, 292, 303, 314, 358, 380],
+          "rigIds": ["ch6-defrag-rig"]
+        }
+      ]
+    },
+    {
+      "key": "ch7",
+      "num": 7,
+      "title": "Chương 7: Lưu trữ số",
+      "subtitle": "Ổ cứng HDD, SSD, đĩa quang, băng từ, thẻ thông minh và lưu trữ đám mây",
+      "questionCount": 27,
+      "rigPack": "assets/rigs/ch7.js",
+      "questionsFile": "content/questions-ch7.json",
+      "lessons": [
+        {
+          "id": "ch7/01-o-cung-hdd-va-ssd",
+          "num": 1,
+          "title": "Ổ cứng HDD, SSD và bộ nhớ Flash",
+          "subtitle": "Đĩa từ cơ khí vs Flash, ổ ngoài, ổ tháo rời, USB và thẻ nhớ",
+          "minutes": 6,
+          "coveredStts": [25, 26, 57, 112, 160, 260, 315, 337, 359, 381],
+          "rigIds": ["ch7-storage-rig"]
+        },
+        {
+          "id": "ch7/02-dia-quang-bang-tu-va-the",
+          "num": 2,
+          "title": "Đĩa quang, băng từ và thẻ lưu trữ",
+          "subtitle": "DVD pits/lands, truy cập tuần tự trên băng từ, thẻ từ, smart card và RFID",
+          "minutes": 6,
+          "coveredStts": [113, 114, 161, 185, 196, 218, 240, 282, 348, 370],
+          "rigIds": ["ch7-optical-tape-rig"]
+        },
+        {
+          "id": "ch7/03-dam-may-va-doanh-nghiep",
+          "num": 3,
+          "title": "Lưu trữ đám mây và doanh nghiệp",
+          "subtitle": "Cloud storage, Enterprise storage và microfilm lưu trữ dài hạn",
+          "minutes": 5,
+          "coveredStts": [27, 207, 241, 271, 293, 304, 326],
+          "rigIds": ["ch7-cloud-vault"]
+        }
+      ]
+    },
+    {
+      "key": "ch8",
+      "num": 8,
+      "title": "Chương 8: Bảo mật và Đạo đức số",
+      "subtitle": "Mã độc, tấn công mạng, tường lửa, mã hóa, sao lưu và quyền riêng tư",
+      "questionCount": 49,
+      "rigPack": "assets/rigs/ch8.js",
+      "questionsFile": "content/questions-ch8.json",
+      "lessons": [
+        {
+          "id": "ch8/01-ma-doc-va-toi-pham-mang",
+          "num": 1,
+          "title": "Mã độc và tội phạm mạng",
+          "subtitle": "Virus, worm, rootkit, back door, adware, cracker và antivirus",
+          "minutes": 6,
+          "coveredStts": [28, 29, 30, 58, 70, 115, 162, 186, 197, 242, 243, 294, 360],
+          "rigIds": ["ch8-malware-rig"]
+        },
+        {
+          "id": "ch8/02-tan-cong-mang-va-tuong-lua",
+          "num": 2,
+          "title": "Tấn công mạng và kiểm soát truy cập",
+          "subtitle": "Botnet, DoS, spoofing, tường lửa, WPA2 và xác thực 2 yếu tố",
+          "minutes": 6,
+          "coveredStts": [31, 32, 59, 60, 116, 117, 163, 164, 166, 244, 245, 283, 338],
+          "rigIds": ["ch8-firewall-lock"]
+        },
+        {
+          "id": "ch8/03-ma-hoa-sao-luu-va-phan-cung",
+          "num": 3,
+          "title": "Mã hóa, sao lưu và an ninh phần cứng",
+          "subtitle": "Encryption, chữ ký số, backup, UPS, RTLS, AUP và pháp y số",
+          "minutes": 6,
+          "coveredStts": [33, 34, 61, 119, 165, 208, 219, 246, 261, 272, 305, 316],
+          "rigIds": ["ch8-crypto-vault"]
+        },
+        {
+          "id": "ch8/04-quyen-rieng-tu-va-ban-quyen",
+          "num": 4,
+          "title": "Quyền riêng tư, lừa đảo và bản quyền",
+          "subtitle": "Cookie, spam, phishing, pharming, sở hữu trí tuệ và điện toán xanh",
+          "minutes": 5,
+          "coveredStts": [35, 118, 120, 121, 122, 167, 247, 327, 349, 371, 382],
+          "rigIds": []
+        }
+      ]
+    },
+    {
+      "key": "ch9",
+      "num": 9,
+      "title": "Chương 9: Cơ sở dữ liệu",
+      "subtitle": "Phân cấp dữ liệu, quy tắc xác thực, DBMS và quản trị cơ sở dữ liệu",
+      "questionCount": 31,
+      "rigPack": "assets/rigs/ch9.js",
+      "questionsFile": "content/questions-ch9.json",
+      "lessons": [
+        {
+          "id": "ch9/01-phan-cap-va-chat-luong-du-lieu",
+          "num": 1,
+          "title": "Phân cấp và chất lượng dữ liệu",
+          "subtitle": "Bit, byte, field, record, bảng, toàn vẹn và phẩm chất thông tin",
+          "minutes": 6,
+          "coveredStts": [36, 37, 62, 123, 187, 220, 248, 295, 317, 350, 361],
+          "rigIds": ["ch9-db-cabinet"]
+        },
+        {
+          "id": "ch9/02-xac-thuc-du-lieu",
+          "num": 2,
+          "title": "Khóa chính và xác thực dữ liệu",
+          "subtitle": "Primary key và các phép kiểm tra alphabetic, range, completeness, consistency",
+          "minutes": 6,
+          "coveredStts": [38, 39, 63, 71, 169, 198, 262, 273, 339, 383],
+          "rigIds": ["ch9-validation-gate"]
+        },
+        {
+          "id": "ch9/03-dbms-va-quan-tri-csdl",
+          "num": 3,
+          "title": "DBMS, truy vấn và vai trò DBA",
+          "subtitle": "File processing vs Database, QBE, báo cáo, khôi phục và DA vs DBA",
+          "minutes": 6,
+          "coveredStts": [124, 125, 168, 170, 209, 249, 284, 306, 328, 372],
+          "rigIds": ["ch9-query-rig"]
+        }
+      ]
+    },
+    {
+      "key": "ch10",
+      "num": 10,
+      "title": "Chương 10: Điện toán doanh nghiệp",
+      "subtitle": "Hệ thống thông tin, sản xuất, ERP, kho dữ liệu, ảo hóa và đám mây",
+      "questionCount": 38,
+      "rigPack": "assets/rigs/ch10.js",
+      "questionsFile": "content/questions-ch10.json",
+      "lessons": [
+        {
+          "id": "ch10/01-he-thong-chuc-nang",
+          "num": 1,
+          "title": "Hệ thống thông tin theo phòng ban",
+          "subtitle": "Enterprise vs SMB, HRIS, Marketing, SFA, phân phối, CIM, OIS và BPM",
+          "minutes": 6,
+          "coveredStts": [40, 127, 171, 173, 221, 250, 263, 296, 329, 340],
+          "rigIds": ["ch10-erp-hub"]
+        },
+        {
+          "id": "ch10/02-he-thong-san-xuat",
+          "num": 2,
+          "title": "Hệ thống sản xuất và quy trình",
+          "subtitle": "CAE, CAM, CIM, MRP, kiểm soát chất lượng và workflow",
+          "minutes": 5,
+          "coveredStts": [128, 172, 188, 199, 210, 318, 362, 373],
+          "rigIds": []
+        },
+        {
+          "id": "ch10/03-tps-mis-dss-va-erp",
+          "num": 3,
+          "title": "TPS, MIS, DSS, hệ chuyên gia và ERP",
+          "subtitle": "Phân tầng ra quyết định, BI, tích hợp ERP, CMS và cổng thông tin",
+          "minutes": 6,
+          "coveredStts": [41, 64, 65, 72, 126, 129, 130, 174, 285, 307],
+          "rigIds": ["ch10-decision-rig"]
+        },
+        {
+          "id": "ch10/04-kho-du-lieu-ao-hoa-va-cloud",
+          "num": 4,
+          "title": "Kho dữ liệu, ảo hóa và đám mây",
+          "subtitle": "Data warehouse, Extranet, VPN, Virtualization, Cloud IaaS và Grid",
+          "minutes": 6,
+          "coveredStts": [42, 43, 44, 66, 69, 73, 251, 274, 351, 384],
+          "rigIds": ["ch10-cloud-rack"]
+        }
+      ]
+    },
+    {
+      "key": "ch11",
+      "num": 11,
+      "title": "Chương 11: Đổi cơ số",
+      "subtitle": "Chuyển đổi giữa thập phân, nhị phân, bát phân và thập lục phân",
+      "questionCount": 31,
+      "rigPack": "assets/rigs/ch11.js",
+      "questionsFile": "content/questions-ch11.json",
+      "lessons": [
+        {
+          "id": "ch11/01-thap-phan-va-nhi-phan",
+          "num": 1,
+          "title": "Thập phân và Nhị phân",
+          "subtitle": "Trọng số lũy thừa của 2, phạm vi n bit và đổi qua lại DEC ↔ BIN",
+          "minutes": 6,
+          "coveredStts": [386, 387, 397, 398, 399, 404, 406, 412, 413, 414],
+          "rigIds": ["ch11-base-drum"]
+        },
+        {
+          "id": "ch11/02-he-bat-phan-octal",
+          "num": 2,
+          "title": "Hệ bát phân (Cơ số 8)",
+          "subtitle": "Gom nhóm 3 bit, giá trị vị trí cơ số 8 và đổi DEC ↔ OCT ↔ BIN",
+          "minutes": 6,
+          "coveredStts": [388, 389, 393, 394, 400, 401, 409, 410, 416],
+          "rigIds": ["ch11-group-rig"]
+        },
+        {
+          "id": "ch11/03-he-thap-luc-phan-hex",
+          "num": 3,
+          "title": "Hệ thập lục phân (Cơ số 16)",
+          "subtitle": "Chữ số 0-9 và A-F, gom 4 bit và đổi nhanh HEX ↔ BIN ↔ OCT",
+          "minutes": 6,
+          "coveredStts": [390, 391, 392, 395, 396, 402, 403, 405, 407, 408, 411, 415],
+          "rigIds": []
+        }
+      ]
+    },
+    {
+      "key": "hot",
+      "num": 12,
+      "title": "Hot Topics: AI, An ninh mạng và 4.0",
+      "subtitle": "Trí tuệ nhân tạo, Zero Trust, CNTT xanh, IoT, Edge và Blockchain",
+      "questionCount": 39,
+      "rigPack": "assets/rigs/hot.js",
+      "questionsFile": "content/questions-hot.json",
+      "lessons": [
+        {
+          "id": "hot/01-tri-tue-nhan-tao-va-ml",
+          "num": 1,
+          "title": "Trí tuệ nhân tạo và Học máy",
+          "subtitle": "AI, ML, Deep Learning, ANI/AGI, NLP, Computer Vision và Robotics",
+          "minutes": 6,
+          "coveredStts": [80, 131, 132, 133, 175, 176, 200, 211, 252, 264, 275, 297, 308, 374],
+          "rigIds": ["hot-ai-stack"]
+        },
+        {
+          "id": "hot/02-an-ninh-mang-hien-dai",
+          "num": 2,
+          "title": "An ninh mạng và Zero Trust",
+          "subtitle": "APT, Zero Trust, DDoS, MITM, Ransomware, SQL Injection, IDS/IPS và GDPR",
+          "minutes": 6,
+          "coveredStts": [75, 76, 78, 134, 135, 136, 177, 178, 253, 286, 341, 352],
+          "rigIds": ["hot-zerotrust-gate"]
+        },
+        {
+          "id": "hot/03-cntt-xanh-va-cong-nghiep-40",
+          "num": 3,
+          "title": "CNTT Xanh và Công nghiệp 4.0",
+          "subtitle": "Green IT, IoT, Edge Computing, Digital Twin, Blockchain và AR/VR",
+          "minutes": 6,
+          "coveredStts": [67, 74, 77, 79, 137, 138, 139, 189, 222, 319, 330, 363, 385],
+          "rigIds": ["hot-iot-edge-rig"]
+        }
+      ]
+    }
+  ]
+}

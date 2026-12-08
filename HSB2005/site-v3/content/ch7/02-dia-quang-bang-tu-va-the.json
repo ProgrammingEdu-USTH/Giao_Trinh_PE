@@ -1,0 +1,162 @@
+{
+  "id": "ch7/02-dia-quang-bang-tu-va-the",
+  "chapter": "ch7",
+  "chapterTitle": "Chương 7: Lưu trữ số",
+  "lessonNumber": 2,
+  "title": "Đĩa quang, băng từ và thẻ lưu trữ",
+  "subtitle": "DVD pits/lands, truy cập tuần tự trên băng từ, thẻ từ, smart card và RFID",
+  "estimatedMinutes": 6,
+  "coveredStts": [113, 114, 161, 185, 196, 218, 240, 282, 348, 370],
+  "questionsSource": "content/questions-ch7.json",
+  "nextLessonId": "ch7/03-dam-may-va-doanh-nghiep",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 7 · BÀI 2/3",
+      "title": "Quẹt thẻ xe buýt, đĩa DVD và cuộn băng sao lưu",
+      "body": "Ngoài ổ cứng, dữ liệu còn nằm trên đĩa DVD, cuộn băng từ sao lưu giá rẻ, thẻ nhựa gắn chip và nhãn sóng radio ở siêu thị."
+    },
+    {
+      "id": "concept-optical-tape",
+      "type": "concept",
+      "badge": "MÔ HÌNH TƯƠNG TÁC",
+      "title": "Đĩa quang đọc bằng laser, băng từ chạy tuần tự",
+      "rigId": "ch7-optical-tape-rig",
+      "body": "Đĩa quang (như DVD) lưu bit bằng các hố nhỏ (pits) và vùng phẳng (lands). Băng từ (tape) là dải nhựa phủ từ giá rẻ chứa khối dữ liệu lớn, nhưng phải tua tuần tự.",
+      "termReveal": {
+        "label": "Truy cập tuần tự",
+        "term": "Sequential access",
+        "note": "Muốn lấy tệp ở cuối cuộn băng từ, đầu đọc phải chạy qua toàn bộ phần trước đó."
+      },
+      "optionalDeepDive": {
+        "title": "Vì sao phải băm nhỏ đĩa quang cũ?",
+        "body": "Xóa tệp thông thường trên đĩa quang không thực sự xóa sạch dấu vết dữ liệu vật lý. Với hồ sơ nhạy cảm, cần phá hủy vật lý đĩa trước khi bỏ."
+      }
+    },
+    {
+      "id": "predict-tape",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Khôi phục một hợp đồng từ cuộn băng từ",
+      "prompt": "Công ty sao lưu 10 TB lên băng từ vì chi phí thấp. Nhược điểm lớn nhất khi cần tìm lại đúng 1 tệp cũ là gì?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Băng từ truy cập tuần tự nên khôi phục một tệp cụ thể rất chậm.",
+          "feedback": "Chính xác. Đầu đọc phải tua dọc theo dải băng cho tới đúng vị trí tệp."
+        },
+        {
+          "id": "b",
+          "label": "Băng từ có dung lượng lưu trữ quá thấp.",
+          "feedback": "Ngược lại, băng từ lưu được lượng dữ liệu rất lớn với chi phí thấp."
+        },
+        {
+          "id": "c",
+          "label": "Băng từ đắt hơn nhiều so với ổ SSD.",
+          "feedback": "Chưa đúng. Chi phí rẻ trên mỗi TB chính là ưu điểm lớn nhất của băng từ."
+        }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "flip-cards-rfid",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT THẺ VÀ NHÃN",
+      "title": "Thẻ từ, thẻ thông minh và RFID khác nhau ra sao?",
+      "instruction": "Chạm từng thẻ để xem khả năng xử lý và cách đọc dữ liệu.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Magnetic stripe card (Thẻ từ)",
+          "back": "Có dải từ chứa thông tin nhận dạng bạn và thẻ. Không có bộ xử lý bên trong."
+        },
+        {
+          "id": "c2",
+          "front": "Smart card (Thẻ thông minh)",
+          "back": "Cỡ thẻ tín dụng nhưng gắn chip xử lý, tự nhập, xử lý, xuất và lưu dữ liệu."
+        },
+        {
+          "id": "c3",
+          "front": "RFID (Nhận dạng tần số vô tuyến)",
+          "back": "Hơn mã vạch ở chỗ không cần đường ngắm trực tiếp và đọc nhiều thẻ cùng lúc."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TÓM TẮT BÀI 2",
+      "title": "3 nhóm phương tiện đặc thù cần nhớ",
+      "keyIdea": "Mỗi phương tiện đánh đổi giữa chi phí, tốc độ tìm tệp và khả năng xử lý tại chỗ.",
+      "mantra": "Quang dùng pits-lands, băng từ rẻ nhưng tuần tự, smart card có chip xử lý.",
+      "points": [
+        "Đĩa quang (DVD) lưu bằng pits/lands; cần hủy vật lý đĩa chứa dữ liệu nhạy cảm.",
+        "Băng từ (tape) rẻ cho sao lưu lớn nhưng truy cập tuần tự nên lấy tệp lẻ rất chậm.",
+        "Smart card có bộ xử lý còn thẻ từ thì không; RFID đọc nhiều thẻ mà không cần ngắm thẳng."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · 10 CÂU CHƯƠNG 7",
+      "title": "Chốt kiến thức đĩa quang, băng từ và thẻ",
+      "questionStts": [113, 114, 161, 185, 196, 218, 240, 282, 348, 370],
+      "customExplanations": {
+        "113": {
+          "whyRight": "Magnetic stripe card mang dải từ chứa thông tin nhận dạng chủ thẻ.",
+          "distractors": "Smart card có chip xử lý; thẻ nhớ dùng Flash; credit card là tên chức năng."
+        },
+        "114": {
+          "whyRight": "Smart card có bộ xử lý riêng, còn thẻ từ chỉ chứa dữ liệu thụ động.",
+          "distractors": "Thẻ từ không an toàn hơn và cũng không lưu nhiều hơn thẻ thông minh."
+        },
+        "161": {
+          "whyRight": "Băng từ (tape) là dải nhựa phủ từ tính lưu lượng lớn dữ liệu giá thấp.",
+          "distractors": "Đĩa cứng dùng đĩa tròn; đĩa quang dùng laser; microfilm lưu ảnh thu nhỏ."
+        },
+        "185": {
+          "whyRight": "DVD là ví dụ tiêu biểu của nhóm đĩa quang (Optical Disc).",
+          "distractors": "Hard disk là đĩa từ; USB và Memory card thuộc nhóm bộ nhớ Flash."
+        },
+        "196": {
+          "whyRight": "RFID đọc qua sóng vô tuyến, không cần ngắm thẳng và đọc nhiều thẻ một lúc.",
+          "distractors": "RFID thường tốn chi phí triển khai hơn mã vạch giấy in truyền thống."
+        },
+        "218": {
+          "whyRight": "Smart card cỡ thẻ tín dụng nhưng có bộ xử lý nhập, xử lý, xuất và lưu trữ.",
+          "distractors": "Thẻ từ không có CPU; thẻ nhớ và gift card không thực hiện đủ chu trình xử lý."
+        },
+        "240": {
+          "whyRight": "Đĩa quang mã hóa bit 0 và 1 bằng hố (pits) và vùng phẳng (lands) siêu nhỏ.",
+          "distractors": "Đĩa cứng và băng từ dùng từ tính; ổ Flash dùng tế bào điện tích."
+        },
+        "282": {
+          "whyRight": "Xóa tệp bình thường không gỡ sạch dữ liệu trên đĩa quang, cần hủy vật lý.",
+          "distractors": "Băm nhỏ không nhằm tái chế, giải phóng dung lượng hay diệt virus."
+        },
+        "348": {
+          "whyRight": "Ưu điểm lớn nhất của băng từ là chi phí thấp cho dung lượng lưu trữ lớn.",
+          "distractors": "Băng từ truy cập chậm và không tiện cho thao tác đọc ghi hằng ngày."
+        },
+        "370": {
+          "whyRight": "Băng từ truy cập tuần tự nên việc tìm và khôi phục một tệp cụ thể bị chậm.",
+          "distractors": "Băng từ có ưu thế về giá rẻ, dung lượng cao và tuổi thọ bảo quản tốt."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Nối phương tiện với đặc trưng riêng",
+      "instruction": "Chạm thuật ngữ rồi chọn đúng đặc điểm nhận diện.",
+      "pairs": [
+        { "id": "p1", "term": "Đĩa quang (DVD)", "meaning": "Lưu dữ liệu bằng hố pits và vùng lands" },
+        { "id": "p2", "term": "Băng từ (Tape)", "meaning": "Chi phí thấp nhưng truy cập tuần tự" },
+        { "id": "p3", "term": "Smart card", "meaning": "Thẻ gắn bộ xử lý có thể tính toán và lưu" },
+        { "id": "p4", "term": "RFID", "meaning": "Đọc nhiều thẻ cùng lúc không cần ngắm thẳng" }
+      ]
+    }
+  ]
+}

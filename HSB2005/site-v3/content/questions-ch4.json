@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "source": "416-cau-hoi-cntt.xlsx",
+    "chapter": "Chương 4",
+    "chapterKey": "ch4",
+    "total": 27,
+    "generatedAt": "2026-12-08"
+  },
+  "questions": [
+    {
+      "stt": 16,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Dễ",
+      "question": "Loại phần mềm nào bao gồm các chương trình được thiết kế để làm cho người dùng làm việc hiệu quả hơn?",
+      "correctAnswer": "Phần mềm ứng dụng (Application software)",
+      "wrongAnswers": [
+        "Phần mềm hệ thống (System software)",
+        "Hệ điều hành (Operating system)",
+        "Tiện ích (Utility)"
+      ],
+      "pinpoint": "Trang 26: Định nghĩa về Application Software."
+    },
+    {
+      "stt": 17,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Dễ",
+      "question": "Loại phần mềm ứng dụng nào cho phép người dùng tạo và thao tác các tài liệu chứa chủ yếu là văn bản?",
+      "correctAnswer": "Xử lý văn bản (Word processing)",
+      "wrongAnswers": [
+        "Bảng tính (Spreadsheet)",
+        "Cơ sở dữ liệu (Database)",
+        "Trình chiếu (Presentation)"
+      ],
+      "pinpoint": "Trang 29: Định nghĩa các loại phần mềm ứng dụng."
+    },
+    {
+      "stt": 51,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Trung bình",
+      "question": "Loại phần mềm nào được phân phối miễn phí trong một khoảng thời gian dùng thử, sau đó yêu cầu thanh toán để tiếp tục sử dụng?",
+      "correctAnswer": "Shareware",
+      "wrongAnswers": [
+        "Freeware",
+        "Open source software",
+        "Adware"
+      ],
+      "pinpoint": "Trang 27: Phân loại phần mềm - Shareware."
+    },
+    {
+      "stt": 91,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Dễ",
+      "question": "Một bộ sưu tập các chương trình riêng lẻ có sẵn cùng nhau như một đơn vị (ví dụ: Microsoft Office) được gọi là gì?",
+      "correctAnswer": "Software suite (Bộ phần mềm)",
+      "wrongAnswers": [
+        "Operating System (Hệ điều hành)",
+        "Utility Program (Chương trình tiện ích)",
+        "Integrated Circuit (Mạch tích hợp)"
+      ],
+      "pinpoint": "Trang 30: Định nghĩa về Software suite."
+    },
+    {
+      "stt": 92,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Trung bình",
+      "question": "Loại phần mềm nào hỗ trợ người dùng chuyên nghiệp trong việc tạo ra các thiết kế kỹ thuật, kiến trúc và khoa học?",
+      "correctAnswer": "Computer-aided design (CAD) software",
+      "wrongAnswers": [
+        "Desktop publishing (DTP) software",
+        "Photo editing software",
+        "Web page authoring software"
+      ],
+      "pinpoint": "Trang 30: Định nghĩa về CAD software."
+    },
+    {
+      "stt": 93,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Dễ",
+      "question": "Một trang web cho phép người dùng truy cập và tương tác với phần mềm từ bất kỳ máy tính nào được kết nối Internet được gọi là gì?",
+      "correctAnswer": "Web application (Ứng dụng web)",
+      "wrongAnswers": [
+        "Packaged software",
+        "Custom software",
+        "Shareware"
+      ],
+      "pinpoint": "Trang 26: Các hình thức của Application software."
+    },
+    {
+      "stt": 150,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Dễ",
+      "question": "Loại phần mềm ứng dụng nào giúp các công ty ghi lại và báo cáo các giao dịch tài chính của họ?",
+      "correctAnswer": "Accounting software (Phần mềm kế toán)",
+      "wrongAnswers": [
+        "Project management software",
+        "Document management software",
+        "Personal finance software"
+      ],
+      "pinpoint": "Trang 30: Định nghĩa về Accounting software."
+    },
+    {
+      "stt": 151,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa 'Web Browser' và 'Web Application' là gì?",
+      "correctAnswer": "Web Browser là phần mềm để xem trang web, trong khi Web Application là một trang web có tính tương tác cao.",
+      "wrongAnswers": [
+        "Chúng là một.",
+        "Web Application là một phần của Web Browser.",
+        "Web Browser chỉ dùng để đọc, Web Application dùng để viết."
+      ],
+      "pinpoint": "Trang 26 & 31: Phân biệt Web Browser và Web Application."
+    },
+    {
+      "stt": 152,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Dễ",
+      "question": "VoIP (Voice over IP) là công nghệ cho phép người dùng làm gì?",
+      "correctAnswer": "Nói chuyện với người dùng khác qua Internet.",
+      "wrongAnswers": [
+        "Gửi tin nhắn văn bản qua Internet.",
+        "Xem video trực tuyến.",
+        "Tải xuống các tệp lớn."
+      ],
+      "pinpoint": "Trang 32: Software for Communications - VoIP."
+    },
+    {
+      "stt": 182,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Trung bình",
+      "question": "Một blog là gì?",
+      "correctAnswer": "Một tạp chí trực tuyến với các bài viết được sắp xếp theo thứ tự thời gian đảo ngược.",
+      "wrongAnswers": [
+        "Một phòng trò chuyện thời gian thực.",
+        "Một phương pháp để tải tệp lên.",
+        "Một loại trình duyệt web."
+      ],
+      "pinpoint": "Trang 32: Software for Communications - Blogging."
+    },
+    {
+      "stt": 193,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Khó",
+      "question": "Một công ty muốn xây dựng một phần mềm với các chức năng hoàn toàn tùy chỉnh cho ngành cụ thể của họ. Họ nên chọn loại phần mềm nào?",
+      "correctAnswer": "Custom software (Phần mềm tùy chỉnh)",
+      "wrongAnswers": [
+        "Packaged software (Phần mềm đóng gói)",
+        "Open source software",
+        "Web application"
+      ],
+      "pinpoint": "Trang 26: Các hình thức của Application software."
+    },
+    {
+      "stt": 204,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Dễ",
+      "question": "Phần mềm nào giúp người dùng gia đình và văn phòng nhỏ cân đối sổ séc, thanh toán hóa đơn và theo dõi thu nhập cá nhân?",
+      "correctAnswer": "Personal finance software",
+      "wrongAnswers": [
+        "Accounting software",
+        "Tax preparation software",
+        "Legal software"
+      ],
+      "pinpoint": "Trang 30: Định nghĩa về Personal finance software."
+    },
+    {
+      "stt": 215,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Dễ",
+      "question": "Phần mềm nào giúp bạn chuẩn bị và nộp các tài liệu thuế liên bang?",
+      "correctAnswer": "Tax preparation software",
+      "wrongAnswers": [
+        "Personal finance software",
+        "Accounting software",
+        "Legal software"
+      ],
+      "pinpoint": "Trang 31: Tax preparation software."
+    },
+    {
+      "stt": 231,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Trung bình",
+      "question": "Loại phần mềm nào cho phép người dùng kết hợp văn bản, đồ họa, âm thanh, video và hoạt ảnh vào một ứng dụng tương tác?",
+      "correctAnswer": "Multimedia authoring software",
+      "wrongAnswers": [
+        "Web page authoring software",
+        "Video editing software",
+        "Presentation software"
+      ],
+      "pinpoint": "Trang 30: Định nghĩa về Multimedia authoring software."
+    },
+    {
+      "stt": 232,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Trung bình",
+      "question": "Loại hình đào tạo dựa trên máy tính (CBT) nào sử dụng công nghệ Internet và bao gồm các phần mềm ứng dụng trên Web?",
+      "correctAnswer": "Web-based training (WBT)",
+      "wrongAnswers": [
+        "Distance learning",
+        "E-learning",
+        "Online collaboration"
+      ],
+      "pinpoint": "Trang 32: Định nghĩa về Web-based training (WBT)."
+    },
+    {
+      "stt": 257,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Khó",
+      "question": "Sự khác biệt giữa phần mềm tham khảo (reference software) và phần mềm giáo dục (educational software) là gì?",
+      "correctAnswer": "Phần mềm tham khảo cung cấp thông tin (từ điển), trong khi phần mềm giáo dục dạy một kỹ năng cụ thể (học gõ phím).",
+      "wrongAnswers": [
+        "Chúng là một.",
+        "Phần mềm giáo dục luôn miễn phí.",
+        "Phần mềm tham khảo chỉ có trực tuyến."
+      ],
+      "pinpoint": "Trang 31: Reference and Educational Software."
+    },
+    {
+      "stt": 268,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Trung bình",
+      "question": "Loại phần mềm nào cung cấp một giao diện dễ sử dụng và các công cụ đơn giản hóa để vẽ tranh, hình dạng và sửa đổi đồ họa hiện có?",
+      "correctAnswer": "Personal paint/image editing software",
+      "wrongAnswers": [
+        "Professional photo editing software",
+        "Computer-aided design (CAD) software",
+        "Desktop publishing (DTP) software"
+      ],
+      "pinpoint": "Trang 31: Personal paint/image editing software."
+    },
+    {
+      "stt": 279,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Trung bình",
+      "question": "FTP (File Transfer Protocol) là một phương pháp để làm gì?",
+      "correctAnswer": "Tải lên và tải xuống các tệp với các máy tính khác trên Internet.",
+      "wrongAnswers": [
+        "Gửi tin nhắn tức thời.",
+        "Duyệt các trang web.",
+        "Thực hiện các cuộc gọi điện thoại qua Internet."
+      ],
+      "pinpoint": "Trang 32: Software for Communications - FTP."
+    },
+    {
+      "stt": 290,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Trung bình",
+      "question": "Một người dùng muốn tạo một bản tin (newsletter) chuyên nghiệp với bố cục phức tạp và nhiều hình ảnh. Anh ta nên sử dụng loại phần mềm nào?",
+      "correctAnswer": "Desktop publishing (DTP) software",
+      "wrongAnswers": [
+        "Word processing software",
+        "Presentation software",
+        "Paint software"
+      ],
+      "pinpoint": "Trang 30: Định nghĩa về DTP software."
+    },
+    {
+      "stt": 301,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Trung bình",
+      "question": "Loại phần mềm nào sau đây KHÔNG phải là một phần mềm truyền thông (communications software)?",
+      "correctAnswer": "Personal finance software (Phần mềm tài chính cá nhân)",
+      "wrongAnswers": [
+        "Web Browser",
+        "E-Mail client",
+        "FTP program"
+      ],
+      "pinpoint": "Trang 32: Hình 18, so sánh với các loại phần mềm khác."
+    },
+    {
+      "stt": 312,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Khó",
+      "question": "Một người dùng tải xuống một phần mềm và được phép sử dụng nó miễn phí mà không có bất kỳ hạn chế nào, nhưng công ty vẫn giữ tất cả bản quyền. Đây là loại phần mềm gì?",
+      "correctAnswer": "Freeware",
+      "wrongAnswers": [
+        "Shareware",
+        "Open source software",
+        "Public-domain software"
+      ],
+      "pinpoint": "Trang 27: Định nghĩa về Freeware."
+    },
+    {
+      "stt": 323,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Dễ",
+      "question": "Phần mềm nào cho phép người dùng lập kế hoạch, lên lịch, theo dõi và phân tích các sự kiện, tài nguyên và chi phí của một dự án?",
+      "correctAnswer": "Project management software",
+      "wrongAnswers": [
+        "Accounting software",
+        "Database software",
+        "Presentation software"
+      ],
+      "pinpoint": "Trang 30: Định nghĩa về Project management software."
+    },
+    {
+      "stt": 334,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Khó",
+      "question": "Đâu là ví dụ về một 'software suite' (bộ phần mềm)?",
+      "correctAnswer": "Microsoft Office",
+      "wrongAnswers": [
+        "Windows 10",
+        "Adobe Photoshop",
+        "Google Chrome"
+      ],
+      "pinpoint": "Trang 30: A software suite is a collection of individual programs available together... such as Microsoft Office."
+    },
+    {
+      "stt": 345,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Khó",
+      "question": "Một công ty phần mềm phát hành một sản phẩm miễn phí, nhưng họ giữ toàn bộ bản quyền và không cho phép ai sửa đổi mã nguồn. Đây là ví dụ về loại phần mềm nào?",
+      "correctAnswer": "Freeware",
+      "wrongAnswers": [
+        "Open source software",
+        "Shareware",
+        "Public-domain software"
+      ],
+      "pinpoint": "Trang 27: Phân biệt các loại phần mềm."
+    },
+    {
+      "stt": 356,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Trung bình",
+      "question": "Một chương trình tiện ích (utility program) thuộc loại phần mềm nào?",
+      "correctAnswer": "System software (Phần mềm hệ thống)",
+      "wrongAnswers": [
+        "Application software",
+        "Freeware",
+        "Shareware"
+      ],
+      "pinpoint": "Trang 28: Utility Programs."
+    },
+    {
+      "stt": 367,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Khó",
+      "question": "Một người dùng muốn tạo một trang web cá nhân đơn giản với hình ảnh và video. Loại phần mềm nào là phù hợp nhất cho người mới bắt đầu?",
+      "correctAnswer": "Web page authoring software",
+      "wrongAnswers": [
+        "Multimedia authoring software",
+        "Professional web development IDE",
+        "Word processing software"
+      ],
+      "pinpoint": "Trang 30: Web page authoring software."
+    },
+    {
+      "stt": 378,
+      "chapter": "Chương 4",
+      "chapterKey": "ch4",
+      "session": "Chương 4",
+      "difficulty": "Dễ",
+      "question": "Một RSS Aggregator được sử dụng để làm gì?",
+      "correctAnswer": "Để theo dõi các thay đổi trên các trang web bằng cách kiểm tra các nguồn cấp RSS.",
+      "wrongAnswers": [
+        "Để gửi tin nhắn tức thời.",
+        "Để chỉnh sửa hình ảnh.",
+        "Để tạo các bài thuyết trình."
+      ],
+      "pinpoint": "Trang 32: Software for Communications - RSS Aggregator."
+    }
+  ]
+}

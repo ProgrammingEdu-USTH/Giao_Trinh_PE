@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Bài học tương tác — Tổng quan CNTT (HSB2005)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F7A4D'/%3E%3Cpolygon points='16,6 26,11.5 16,17 6,11.5' fill='%2338C97E'/%3E%3Cpolygon points='6,11.5 16,17 16,26 6,20.5' fill='%23FFFFFF' fill-opacity='.85'/%3E%3Cpolygon points='26,11.5 16,17 16,26 26,20.5' fill='%23FFFFFF' fill-opacity='.55'/%3E%3C/svg%3E">
+  <script>
+    (function(){try{var t=localStorage.getItem('hsb2005.v3.theme')||'dark';document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark');}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
+  </script>
+  <link rel="stylesheet" href="assets/styles.css?v=3">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-row">
+        <a href="index.html" class="icon-btn" aria-label="Đóng bài học và về trang chủ">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </a>
+        <div class="lesson-bar-wrap">
+          <div class="lesson-bar-meta">
+            <p class="lesson-bar-title" id="lesson-title">Đang tải…</p>
+            <span class="lesson-bar-step" id="lesson-step-label"></span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Tiến độ bài học" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="lesson-progress-bar">
+            <div class="progress-fill" id="lesson-progress-fill"></div>
+          </div>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Chuyển chế độ sáng tối">
+          <span id="theme-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="lesson-main" id="lesson-stage" aria-live="polite">
+      <div class="screen-card"><p class="muted-text">Đang tải bài học…</p></div>
+    </main>
+
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Điều hướng bài học">
+      <div class="bottom-nav-inner">
+        <button type="button" class="btn btn-secondary" id="btn-prev" aria-label="Quay lại màn trước">←</button>
+        <button type="button" class="btn btn-primary" id="btn-next">Tiếp tục</button>
+      </div>
+    </nav>
+  </div>
+
+  <script src="assets/iso-kit.js?v=3" defer></script>
+  <script src="assets/lesson-player.js?v=3" defer></script>
+</body>
+</html>

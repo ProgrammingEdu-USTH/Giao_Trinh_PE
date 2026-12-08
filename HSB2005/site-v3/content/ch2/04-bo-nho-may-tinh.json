@@ -1,0 +1,177 @@
+{
+  "id": "ch2/04-bo-nho-may-tinh",
+  "chapter": "ch2",
+  "chapterTitle": "Chương 2: Đơn vị hệ thống",
+  "lessonNumber": 4,
+  "title": "Bộ nhớ máy tính",
+  "subtitle": "RAM, ROM, Cache, Flash, CMOS, dung lượng và tốc độ truy cập",
+  "estimatedMinutes": 7,
+  "coveredStts": [11, 48, 49, 84, 85, 143, 144, 145, 180, 191, 226, 227, 255, 266, 277, 288, 343],
+  "questionsSource": "content/questions-ch2.json",
+  "nextLessonId": "ch3/01-ban-phim-tro-am-thanh",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 2 · BÀI 4/4",
+      "title": "Cúp điện, dữ liệu nào còn và nào mất?",
+      "body": "Mở thử tủ bộ nhớ bên dưới: bật tắt công tắc nguồn để thấy loại nào giữ nguyên dữ liệu, loại nào xóa trắng ngay lập tức.",
+      "rigId": "ch2-memory-cabinet"
+    },
+    {
+      "id": "concept-ram-cache",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/3",
+      "title": "RAM, các loại RAM và bộ nhớ đệm Cache",
+      "body": "DRAM cần làm mới liên tục; SRAM nhanh hơn, đắt hơn và không cần làm mới thường xuyên; MRAM lưu bằng từ tính. Cache lưu lệnh hay dùng để tăng tốc CPU.",
+      "termReveal": {
+        "label": "Phân cấp Cache",
+        "term": "L1 cache và L2 cache",
+        "note": "L1 tích hợp ngay trong chip CPU, nhỏ và nhanh nhất; L2 lớn hơn nhưng chậm hơn L1 một chút."
+      }
+    },
+    {
+      "id": "concept-nonvolatile",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/3",
+      "title": "ROM, Flash memory và CMOS",
+      "body": "Bộ nhớ volatile (như RAM) mất dữ liệu khi tắt nguồn; nonvolatile giữ lại. ROM lưu vĩnh viễn; Flash xóa và ghi lại bằng điện; CMOS nhanh và ít tốn điện.",
+      "termReveal": {
+        "label": "Công nghệ tiết kiệm điện",
+        "term": "CMOS",
+        "note": "Dùng trong chip nhớ vì cho tốc độ cao và tiêu thụ ít năng lượng."
+      }
+    },
+    {
+      "id": "concept-size-speed",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 3/3",
+      "title": "Thang dung lượng và tốc độ truy cập",
+      "body": "1 MB khoảng 1 triệu byte, 1 GB khoảng 1 tỷ, 1 TB khoảng 1 nghìn tỷ. RAM nhanh hơn HDD vì thuần điện tử, không có cơ học.",
+      "termReveal": {
+        "label": "Thời gian truy cập (Access Time)",
+        "term": "ps < ns < µs < ms",
+        "note": "Picosecond ngắn nhất (nhanh nhất). Access time ảnh hưởng trực tiếp tốc độ xử lý dữ liệu."
+      }
+    },
+    {
+      "id": "sort-volatile",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Tắt nguồn: mất hay giữ dữ liệu?",
+      "instruction": "Chạm từng loại bộ nhớ rồi chọn đúng nhóm.",
+      "columns": [
+        { "id": "vol", "label": "Volatile (Mất khi tắt nguồn)" },
+        { "id": "non", "label": "Nonvolatile (Giữ khi tắt nguồn)" }
+      ],
+      "items": [
+        { "id": "m1", "label": "Dynamic RAM (DRAM)", "colId": "vol", "feedback": "DRAM là bộ nhớ tạm, mất nội dung khi ngắt điện và cần làm mới liên tục." },
+        { "id": "m2", "label": "ROM (Read-Only Memory)", "colId": "non", "feedback": "ROM lưu dữ liệu và chỉ thị vĩnh viễn, không mất khi tắt máy." },
+        { "id": "m3", "label": "Flash memory", "colId": "non", "feedback": "Không mất dữ liệu khi tắt điện, có thể xóa và ghi lại bằng điện." },
+        { "id": "m4", "label": "Static RAM (SRAM)", "colId": "vol", "feedback": "SRAM nhanh hơn DRAM nhưng vẫn là RAM bay hơi khi mất điện." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT CHƯƠNG 2",
+      "title": "Cốt lõi Bài 4",
+      "keyIdea": "Bộ nhớ phân theo tính bay hơi (volatile/nonvolatile), tốc độ (Cache → RAM → HDD) và dung lượng (MB → GB → TB).",
+      "mantra": "Tạm, bền, siêu tốc.",
+      "points": [
+        "Volatile mất dữ liệu khi tắt nguồn (DRAM/SRAM); Nonvolatile giữ lại (ROM, Flash).",
+        "L1 cache nhỏ và nhanh nhất trong chip; L2 lớn hơn một chút; CMOS nhanh và ít tốn điện.",
+        "MB ≈ 1 triệu, GB ≈ 1 tỷ, TB ≈ 1 nghìn tỷ byte; RAM hơn HDD vì không có cơ học; picosecond ngắn nhất."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 2",
+      "title": "10 câu Bộ nhớ từ Chương 2",
+      "questionStts": [84, 11, 227, 49, 226, 85, 144, 180, 266, 277],
+      "customExplanations": {
+        "11": {
+          "whyRight": "ROM (Read-Only Memory) lưu dữ liệu và chỉ thị vĩnh viễn, không mất khi tắt nguồn.",
+          "distractors": "RAM, Cache mất nội dung khi tắt máy; Virtual Memory dùng đĩa bổ sung RAM."
+        },
+        "48": {
+          "whyRight": "Bộ nhớ đệm (Cache) tăng tốc xử lý bằng cách lưu chỉ thị và dữ liệu hay dùng.",
+          "distractors": "RAM là bộ nhớ chính, ROM lưu cố định, Flash lưu lâu dài chậm hơn cache."
+        },
+        "49": {
+          "whyRight": "SRAM nhanh hơn, đắt hơn DRAM và không cần làm mới thường xuyên.",
+          "distractors": "Cả hai đều mất dữ liệu khi tắt điện; SRAM dùng cho cache, DRAM làm bộ nhớ chính."
+        },
+        "84": {
+          "whyRight": "Bộ nhớ volatile mất nội dung khi tắt nguồn, còn nonvolatile giữ nguyên dữ liệu.",
+          "distractors": "RAM là volatile, ROM là nonvolatile; tốc độ không phải ranh giới định nghĩa hai loại."
+        },
+        "85": {
+          "whyRight": "L1 cache tích hợp trực tiếp trên chip xử lý và có dung lượng nhỏ nhất.",
+          "distractors": "L2 và L3 lớn hơn nhưng chậm hơn L1 một chút; RAM cache là tên nhiễu."
+        },
+        "143": {
+          "whyRight": "Dynamic RAM (DRAM) phải được làm mới (re-energized) liên tục để giữ dữ liệu.",
+          "distractors": "SRAM không cần làm mới liên tục; MRAM dùng từ tính; Flash không bay hơi."
+        },
+        "144": {
+          "whyRight": "Công nghệ CMOS được dùng vì cho tốc độ cao và tiêu thụ rất ít năng lượng.",
+          "distractors": "Ưu điểm chính của CMOS không phải giá rẻ nhất hay dung lượng lớn nhất."
+        },
+        "145": {
+          "whyRight": "Thời gian truy cập bộ nhớ (Access Time) ảnh hưởng trực tiếp tốc độ xử lý dữ liệu.",
+          "distractors": "Nó không quyết định dung lượng đĩa cứng, độ phân giải màn hình hay số cổng."
+        },
+        "180": {
+          "whyRight": "1 Gigabyte (GB) xấp xỉ 1 tỷ byte.",
+          "distractors": "1 nghìn là KB, 1 triệu là MB, còn 1 nghìn tỷ byte là TB."
+        },
+        "191": {
+          "whyRight": "1 Terabyte (TB) xấp xỉ 1 nghìn tỷ byte.",
+          "distractors": "1 nghìn là KB, 1 triệu là MB, còn 1 tỷ byte là GB."
+        },
+        "226": {
+          "whyRight": "Magnetoresistive RAM (MRAM) lưu dữ liệu bằng trạng thái từ thay vì điện tích.",
+          "distractors": "DRAM, SRAM và Flash đều dựa trên điện tích điện, không dùng từ tính."
+        },
+        "227": {
+          "whyRight": "Flash memory là bộ nhớ không mất dữ liệu, có thể xóa và ghi lại bằng điện.",
+          "distractors": "RAM và Cache bị mất khi tắt nguồn; ROM truyền thống chỉ đọc cố định."
+        },
+        "255": {
+          "whyRight": "1 Megabyte (MB) xấp xỉ 1 triệu byte.",
+          "distractors": "1 nghìn là KB, 1 tỷ là GB, còn 1 nghìn tỷ byte là TB."
+        },
+        "266": {
+          "whyRight": "RAM nhanh hơn HDD rất nhiều vì thuần điện tử, không có bộ phận cơ học quay.",
+          "distractors": "RAM thực tế dung lượng nhỏ hơn HDD và tốc độ không do nén dữ liệu."
+        },
+        "277": {
+          "whyRight": "Picosecond (10^-12 giây) là đơn vị đo thời gian ngắn nhất trong 4 lựa chọn.",
+          "distractors": "Nanosecond (10^-9), microsecond (10^-6) và millisecond (10^-3) đều dài hơn."
+        },
+        "288": {
+          "whyRight": "L2 cache có dung lượng lớn hơn nhưng tốc độ chậm hơn L1 cache một chút.",
+          "distractors": "L1 nhỏ nhất trong chip; L3 lớn hơn L2; Disk cache nằm ở tầng ổ đĩa."
+        },
+        "343": {
+          "whyRight": "Khoảng 1 tỷ byte được gọi là 1 Gigabyte (GB).",
+          "distractors": "KB khoảng 1 nghìn, MB khoảng 1 triệu, còn TB khoảng 1 nghìn tỷ byte."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 loại bộ nhớ",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng đặc điểm.",
+      "pairs": [
+        { "id": "p1", "term": "L1 Cache", "meaning": "Tích hợp trong CPU, nhỏ và nhanh nhất" },
+        { "id": "p2", "term": "Flash memory", "meaning": "Không bay hơi, xóa ghi bằng điện" },
+        { "id": "p3", "term": "DRAM", "meaning": "Cần làm mới liên tục để giữ dữ liệu" }
+      ]
+    }
+  ]
+}

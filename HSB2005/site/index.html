@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tổng quan CNTT (HSB2005) — Khóa học tương tác</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231B7446'/%3E%3Crect x='9' y='9' width='14' height='14' rx='2.5' fill='none' stroke='%23FFFFFF' stroke-width='2.2'/%3E%3Crect x='13' y='13' width='6' height='6' rx='1' fill='%23FFFFFF'/%3E%3C/svg%3E">
+  <meta name="description" content="Khóa học tương tác Tổng quan CNTT (HSB2005) — học qua từng tình huống thực tế cùng Minh tại Quán Cà Phê Sách.">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('hsb2005.theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/styles.css?v=4">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-row">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="3"/>
+              <rect x="9" y="9" width="6" height="6" rx="1"/>
+              <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="brand-title">Tổng quan CNTT</h1>
+            <p class="brand-sub">HSB2005 · Chương mẫu Ch2</p>
+          </div>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Chuyển chế độ sáng tối">
+          <span id="theme-icon" aria-hidden="true"></span>
+          <span class="icon-btn-label" id="theme-label">Tối</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="hero-card" aria-labelledby="hero-heading">
+        <span class="context-pill">Quán Cà Phê Sách · Minh</span>
+        <h2 class="hero-title" id="hero-heading">Hiểu trước, đặt tên sau — mỗi bài 5–8 phút</h2>
+        <p class="hero-desc">Đi cùng Minh giải quyết từng bài toán của chiếc máy thu ngân, rồi kiểm chứng ngay bằng câu hỏi từ ngân hàng 416 câu HSB2005.</p>
+        <div class="progress-block" id="overall-progress">
+          <div class="progress-meta">
+            <span id="progress-lessons-text">Tiến độ Chương 2: <strong>0/4 bài</strong></span>
+            <span id="progress-accuracy-text">Trắc nghiệm Ch2: <strong>Chưa làm</strong></span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Tiến độ hoàn thành Chương 2" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card review-card" id="review-section" aria-labelledby="review-heading">
+        <div class="review-header">
+          <h2 class="section-title" id="review-heading">Câu cần ôn hôm nay</h2>
+          <span class="tag tag-locked" id="review-badge">0 câu</span>
+        </div>
+        <p class="muted-text" id="review-message">Chưa có câu sai đến hạn. Các câu làm nhầm sẽ tự lên lịch ôn sau 1, 3 và 7 ngày.</p>
+        <div id="review-actions"></div>
+        <div id="review-panel" class="review-panel" hidden></div>
+      </section>
+
+      <section aria-labelledby="chapters-heading">
+        <div class="section-head">
+          <h2 id="chapters-heading">Lộ trình 12 nhóm chương</h2>
+          <span>416 câu ngân hàng</span>
+        </div>
+        <div class="chapter-list" id="chapter-list" style="margin-top: 10px;"></div>
+      </section>
+    </main>
+
+    <footer class="footer-note">
+      HSB2005 · Tiến độ lưu trực tiếp trên thiết bị của bạn
+    </footer>
+  </div>
+
+  <script src="assets/app.js?v=4" defer></script>
+</body>
+</html>

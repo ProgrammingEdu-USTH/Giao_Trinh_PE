@@ -1,0 +1,183 @@
+{
+  "id": "ch7/03-dam-may-va-doanh-nghiep",
+  "chapter": "ch7",
+  "chapterTitle": "Chương 7: Lưu trữ số",
+  "lessonNumber": 3,
+  "title": "Lưu trữ đám mây và doanh nghiệp",
+  "subtitle": "Cloud storage, Enterprise storage và microfilm lưu trữ dài hạn",
+  "estimatedMinutes": 5,
+  "coveredStts": [
+    27,
+    207,
+    241,
+    271,
+    293,
+    304,
+    326
+  ],
+  "questionsSource": "content/questions-ch7.json",
+  "nextLessonId": "ch8/01-ma-doc-va-toi-pham-mang",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 7 · BÀI 3/3",
+      "title": "Từ thư mục trên mạng đến kho hồ sơ trăm năm",
+      "body": "Quên laptop ở nhà vẫn mở được bài thuyết trình nhờ đám mây. Nhưng một tập đoàn nghìn người hay thư viện giữ báo cũ lại cần hạ tầng khác."
+    },
+    {
+      "id": "concept-cloud-enterprise",
+      "type": "concept",
+      "badge": "MÔ HÌNH TƯƠNG TÁC",
+      "title": "Đám mây cho người dùng, Enterprise cho tập đoàn",
+      "rigId": "ch7-cloud-vault",
+      "body": "Cloud storage lưu tệp trên Internet nhưng phụ thuộc kết nối mạng. Doanh nghiệp nhiều chi nhánh dùng Enterprise Storage để quản lý khối dữ liệu lớn.",
+      "termReveal": {
+        "label": "Lưu trữ doanh nghiệp",
+        "term": "Enterprise Storage",
+        "note": "Hệ thống phần cứng chuyên dụng chịu tải cao, phục vụ hàng nghìn nhân viên cùng truy xuất."
+      }
+    },
+    {
+      "id": "concept-microfilm",
+      "type": "concept",
+      "badge": "LƯU TRỮ TRĂM NĂM",
+      "title": "Vì sao thư viện vẫn dùng Microfilm?",
+      "body": "Microfilm và microfiche ghi hình ảnh thu nhỏ cực sắc nét lên cuộn hoặc tấm phim. Thư viện dùng chúng để lưu báo cũ, tạp chí và hồ sơ ít mở.",
+      "termReveal": {
+        "label": "Tuổi thọ dài nhất",
+        "term": "Microfilm & Microfiche",
+        "note": "Theo bảng Media Life Expectancies trong giáo trình, microfilm có tuổi thọ tiềm năng lâu nhất."
+      }
+    },
+    {
+      "id": "sort-solutions",
+      "type": "sort-columns",
+      "badge": "CHỌN ĐÚNG GIẢI PHÁP",
+      "title": "Tình huống nào dùng hạ tầng nào?",
+      "instruction": "Phân loại từng tình huống vào giải pháp lưu trữ phù hợp nhất.",
+      "columns": [
+        {
+          "id": "cloud",
+          "label": "Cloud Storage"
+        },
+        {
+          "id": "enterprise",
+          "label": "Enterprise Storage"
+        },
+        {
+          "id": "microfilm",
+          "label": "Microfilm"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Sinh viên gửi tệp lên mạng để mở trên điện thoại và laptop",
+          "colId": "cloud",
+          "feedback": "Đúng. Cloud storage là dịch vụ Internet cấp không gian cho người dùng cá nhân."
+        },
+        {
+          "id": "i2",
+          "label": "Tập đoàn có 5.000 nhân viên ở nhiều chi nhánh quản lý hồ sơ khách hàng",
+          "colId": "enterprise",
+          "feedback": "Đúng. Khối lượng dữ liệu tập đoàn đòi hỏi hệ thống Enterprise Storage."
+        },
+        {
+          "id": "i3",
+          "label": "Thư viện lưu trữ các số báo cũ từ năm 1970 trong nhiều thập kỷ",
+          "colId": "microfilm",
+          "feedback": "Đúng. Microfilm và microfiche chuyên lưu báo cũ và hồ sơ không hoạt động lâu dài."
+        },
+        {
+          "id": "i4",
+          "label": "Mất mạng Wi-Fi là không tải được tài liệu xuống",
+          "colId": "cloud",
+          "feedback": "Đúng. Phụ thuộc kết nối Internet là nhược điểm rõ nhất của Cloud Storage."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TÓM TẮT BÀI 3",
+      "title": "Chọn kho lưu trữ theo quy mô và thời gian",
+      "keyIdea": "Tiện lợi trực tuyến dùng Cloud, quy mô tập đoàn dùng Enterprise, lưu trữ trăm năm dùng Microfilm.",
+      "mantra": "Cloud cần mạng, Enterprise cho tập đoàn, Microfilm bền lâu nhất.",
+      "points": [
+        "Cloud storage là dịch vụ Internet cấp chỗ lưu trữ, nhưng bắt buộc có mạng để truy cập.",
+        "Enterprise Storage phục vụ công ty lớn quản lý khối dữ liệu khách hàng và nhân viên khổng lồ.",
+        "Microfilm/microfiche lưu báo cũ ở thư viện và đứng đầu về tuổi thọ tiềm năng theo sách."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · 7 CÂU CHƯƠNG 7",
+      "title": "Chốt kiến thức đám mây và lưu trữ dài hạn",
+      "questionStts": [
+        27,
+        207,
+        241,
+        271,
+        293,
+        304,
+        326
+      ],
+      "customExplanations": {
+        "27": {
+          "whyRight": "Cloud storage là dịch vụ Internet cung cấp không gian lưu trữ cho người dùng.",
+          "distractors": "Network, Enterprise và External storage không định nghĩa là dịch vụ Internet công cộng."
+        },
+        "207": {
+          "whyRight": "Theo bảng Media Life Expectancies trong sách, Microfilm có tuổi thọ tiềm năng lâu nhất.",
+          "distractors": "SSD, đĩa quang và đĩa từ đều có tuổi thọ tiềm năng ngắn hơn microfilm."
+        },
+        "241": {
+          "whyRight": "Enterprise Storage được thiết kế cho công ty lớn quản lý dữ liệu khổng lồ.",
+          "distractors": "Cloud cá nhân, ổ ngoài và NAS gia đình không đáp ứng tải tập đoàn."
+        },
+        "271": {
+          "whyRight": "Thư viện dùng microfilm và microfiche để lưu báo cũ, tạp chí và hồ sơ ít dùng.",
+          "distractors": "SSD, Cloud hay tape không phải phương tiện phim ảnh lưu báo truyền thống."
+        },
+        "293": {
+          "whyRight": "Nếu chỉ dùng đám mây, bạn bắt buộc phải có Internet mới truy cập được dữ liệu.",
+          "distractors": "Cloud thường có dung lượng linh hoạt và bảo mật tốt, không hẳn đắt hơn cục bộ."
+        },
+        "304": {
+          "whyRight": "Thư viện lưu trữ các số báo cũ là ví dụ kinh điển của microfilm và microfiche.",
+          "distractors": "Phim HD, hệ điều hành hay game di động đòi hỏi lưu trữ số tốc độ cao."
+        },
+        "326": {
+          "whyRight": "Doanh nghiệp hàng nghìn nhân viên đa chi nhánh cần hệ thống Enterprise Storage.",
+          "distractors": "Ổ cứng ngoài, cloud cá nhân hay USB không thể quản trị đồng bộ ở quy mô đó."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Nối đúng 3 mô hình lưu trữ",
+      "instruction": "Chạm mô hình bên trái rồi chọn mô tả phù hợp bên phải.",
+      "pairs": [
+        {
+          "id": "p1",
+          "term": "Cloud storage",
+          "meaning": "Dịch vụ Internet, cần mạng để truy cập"
+        },
+        {
+          "id": "p2",
+          "term": "Enterprise storage",
+          "meaning": "Hệ thống lưu dữ liệu khổng lồ cho tập đoàn"
+        },
+        {
+          "id": "p3",
+          "term": "Microfilm",
+          "meaning": "Lưu báo cũ ở thư viện, tuổi thọ tiềm năng lâu nhất"
+        }
+      ]
+    }
+  ]
+}

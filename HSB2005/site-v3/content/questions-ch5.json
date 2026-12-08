@@ -1,0 +1,596 @@
+{
+  "meta": {
+    "source": "416-cau-hoi-cntt.xlsx",
+    "chapter": "Chương 5",
+    "chapterKey": "ch5",
+    "total": 39,
+    "generatedAt": "2026-12-08"
+  },
+  "questions": [
+    {
+      "stt": 18,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "Quá trình trong đó hai hoặc nhiều máy tính hoặc thiết bị truyền dữ liệu, chỉ thị và thông tin được gọi là gì?",
+      "correctAnswer": "Truyền thông máy tính (Computer communications)",
+      "wrongAnswers": [
+        "Mạng (Networking)",
+        "Đa phương tiện (Multimedia)",
+        "Xử lý (Processing)"
+      ],
+      "pinpoint": "Trang 33: Định nghĩa về Communications."
+    },
+    {
+      "stt": 19,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "Mạng kết nối các máy tính và thiết bị trong một khu vực địa lý hạn chế như nhà riêng hoặc tòa nhà văn phòng được gọi là gì?",
+      "correctAnswer": "LAN (Local Area Network)",
+      "wrongAnswers": [
+        "WAN (Wide Area Network)",
+        "MAN (Metropolitan Area Network)",
+        "Internet"
+      ],
+      "pinpoint": "Trang 38: Định nghĩa về LAN."
+    },
+    {
+      "stt": 52,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Đâu là sự khác biệt chính giữa mạng Client/Server và mạng Peer-to-Peer (ngang hàng)?",
+      "correctAnswer": "Mạng Client/Server có một máy chủ trung tâm quản lý tài nguyên, trong khi mạng Peer-to-Peer thì không.",
+      "wrongAnswers": [
+        "Mạng Peer-to-Peer nhanh hơn mạng Client/Server.",
+        "Mạng Client/Server chỉ dành cho các công ty lớn.",
+        "Mạng Peer-to-Peer không thể chia sẻ máy in."
+      ],
+      "pinpoint": "Trang 40-41: Network Architectures - Client/Server vs Peer-to-Peer."
+    },
+    {
+      "stt": 53,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Giao thức nào là tiêu chuẩn để truyền dữ liệu qua Internet, định nghĩa cách các thông điệp được chia nhỏ và định tuyến?",
+      "correctAnswer": "TCP/IP",
+      "wrongAnswers": [
+        "HTTP",
+        "FTP",
+        "Ethernet"
+      ],
+      "pinpoint": "Trang 44: Network Communications Standards - TCP/IP."
+    },
+    {
+      "stt": 94,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Trong truyền thông không dây, SMS là viết tắt của cụm từ gì?",
+      "correctAnswer": "Short Message Service",
+      "wrongAnswers": [
+        "Simple Mail System",
+        "Secure Messaging Standard",
+        "System Messaging Software"
+      ],
+      "pinpoint": "Trang 34: Wireless Messaging Services."
+    },
+    {
+      "stt": 95,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "Một mạng không dây cung cấp kết nối Internet cho các máy tính và thiết bị di động trong một khu vực công cộng được gọi là gì?",
+      "correctAnswer": "Hot spot",
+      "wrongAnswers": [
+        "Cold spot",
+        "Access point",
+        "Router"
+      ],
+      "pinpoint": "Trang 36: Wireless Internet Access Points."
+    },
+    {
+      "stt": 96,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "Hệ thống định vị nào bao gồm một hoặc nhiều máy thu trên Trái Đất để phân tích tín hiệu từ vệ tinh nhằm xác định vị trí địa lý?",
+      "correctAnswer": "GPS (Global Positioning System)",
+      "wrongAnswers": [
+        "GIS (Geographic Information System)",
+        "GPRS (General Packet Radio Service)",
+        "GSM (Global System for Mobile Communications)"
+      ],
+      "pinpoint": "Trang 36: Global Positioning Systems."
+    },
+    {
+      "stt": 97,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Loại phần mềm nào giúp các nhóm người làm việc cùng nhau trong các dự án và chia sẻ thông tin qua mạng?",
+      "correctAnswer": "Groupware",
+      "wrongAnswers": [
+        "Shareware",
+        "Project management software",
+        "Enterprise software"
+      ],
+      "pinpoint": "Trang 37: Định nghĩa về Groupware."
+    },
+    {
+      "stt": 98,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Một mạng tốc độ cao kết nối các mạng cục bộ (LAN) trong một khu vực đô thị như một thành phố được gọi là gì?",
+      "correctAnswer": "MAN (Metropolitan Area Network)",
+      "wrongAnswers": [
+        "LAN (Local Area Network)",
+        "WAN (Wide Area Network)",
+        "PAN (Personal Area Network)"
+      ],
+      "pinpoint": "Trang 39: Định nghĩa về MAN."
+    },
+    {
+      "stt": 99,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Trên một mạng client/server, vai trò của 'server' là gì?",
+      "correctAnswer": "Kiểm soát truy cập vào phần cứng, phần mềm và các tài nguyên khác trên mạng.",
+      "wrongAnswers": [
+        "Yêu cầu dịch vụ từ các máy tính khác.",
+        "Chỉ lưu trữ các trang web.",
+        "Kết nối mạng với Internet."
+      ],
+      "pinpoint": "Trang 40: Client/Server Network."
+    },
+    {
+      "stt": 100,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Khó",
+      "question": "Trong cấu trúc liên kết mạng hình sao (Star Network), điều gì sẽ xảy ra nếu thiết bị trung tâm (hub hoặc switch) bị lỗi?",
+      "correctAnswer": "Toàn bộ mạng sẽ ngừng hoạt động.",
+      "wrongAnswers": [
+        "Chỉ có một nút mạng bị ảnh hưởng.",
+        "Các nút mạng vẫn có thể giao tiếp trực tiếp với nhau.",
+        "Mạng sẽ tự động chuyển sang cấu trúc vòng (ring)."
+      ],
+      "pinpoint": "Trang 42: Star Network."
+    },
+    {
+      "stt": 101,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "Một mạng nội bộ sử dụng công nghệ Internet được gọi là gì?",
+      "correctAnswer": "Intranet",
+      "wrongAnswers": [
+        "Extranet",
+        "Ethernet",
+        "Internet"
+      ],
+      "pinpoint": "Trang 43: Định nghĩa về Intranets."
+    },
+    {
+      "stt": 102,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "Tiêu chuẩn mạng không dây phổ biến, được biết đến với tên kỹ thuật là 802.11, là gì?",
+      "correctAnswer": "Wi-Fi",
+      "wrongAnswers": [
+        "Bluetooth",
+        "WiMAX",
+        "Ethernet"
+      ],
+      "pinpoint": "Trang 44: Network Communications Standards - Wi-Fi."
+    },
+    {
+      "stt": 103,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Loại đường truyền điện thoại nào là một kết nối luôn bật (always-on)?",
+      "correctAnswer": "Dedicated line (Đường dây chuyên dụng)",
+      "wrongAnswers": [
+        "Dial-up line",
+        "ISDN line",
+        "Mobile line"
+      ],
+      "pinpoint": "Trang 45: Communications over the Telephone Network."
+    },
+    {
+      "stt": 153,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "Hệ thống tin nhắn nào cho phép người dùng gửi và nhận các tin nhắn văn bản ngắn, thường dưới 300 ký tự?",
+      "correctAnswer": "Text messaging (SMS)",
+      "wrongAnswers": [
+        "Picture/video messaging (MMS)",
+        "Instant messaging (IM)",
+        "Email"
+      ],
+      "pinpoint": "Trang 34: Wireless Messaging Services."
+    },
+    {
+      "stt": 154,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Mạng Peer-to-Peer trên Internet, nơi người dùng truy cập trực tiếp vào đĩa cứng của nhau để trao đổi tệp, được gọi là gì?",
+      "correctAnswer": "P2P",
+      "wrongAnswers": [
+        "Client/Server",
+        "FTP",
+        "LAN"
+      ],
+      "pinpoint": "Trang 42: Internet Peer-to-Peer."
+    },
+    {
+      "stt": 155,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Tiêu chuẩn Ethernet quy định điều gì về việc truyền dữ liệu trên mạng?",
+      "correctAnswer": "Không có máy tính trung tâm nào kiểm soát việc truyền dữ liệu; mỗi nút tự quyết định khi nào có thể truyền.",
+      "wrongAnswers": [
+        "Dữ liệu được truyền theo một vòng tròn và theo một thứ tự định trước.",
+        "Một máy chủ trung tâm quyết định máy nào được phép truyền dữ liệu.",
+        "Tất cả dữ liệu phải được mã hóa trước khi truyền."
+      ],
+      "pinpoint": "Trang 44: Network Communications Standards - Ethernet."
+    },
+    {
+      "stt": 156,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "Loại đường truyền nào sử dụng cáp quang để cung cấp truy cập Internet tốc độ cực cao?",
+      "correctAnswer": "FTTP (Fiber to the Premises)",
+      "wrongAnswers": [
+        "DSL (Digital Subscriber Line)",
+        "ISDN",
+        "Dial-up"
+      ],
+      "pinpoint": "Trang 45: Communications over the Telephone Network."
+    },
+    {
+      "stt": 183,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "MMS là viết tắt của cụm từ gì?",
+      "correctAnswer": "Multimedia Messaging Service",
+      "wrongAnswers": [
+        "Mobile Messaging System",
+        "Multi-user Messaging Service",
+        "Media Mail Service"
+      ],
+      "pinpoint": "Trang 35: Wireless Messaging Services."
+    },
+    {
+      "stt": 194,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Khó",
+      "question": "Tiêu chuẩn WiMAX (802.16) được thiết kế cho loại truyền thông không dây nào?",
+      "correctAnswer": "Trên một khu vực rộng lớn (wide area).",
+      "wrongAnswers": [
+        "Trong một phạm vi rất ngắn giữa hai thiết bị.",
+        "Trong một mạng cục bộ như nhà hoặc văn phòng.",
+        "Thông qua ánh sáng hồng ngoại."
+      ],
+      "pinpoint": "Trang 44: Network Communications Standards - WiMAX."
+    },
+    {
+      "stt": 205,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Trong cấu trúc liên kết mạng vòng (Ring Network), dữ liệu di chuyển như thế nào?",
+      "correctAnswer": "Theo một hướng duy nhất xung quanh một vòng lặp kín.",
+      "wrongAnswers": [
+        "Đến một thiết bị trung tâm và sau đó được chuyển tiếp đi.",
+        "Trên một đường dây trung tâm duy nhất.",
+        "Trực tiếp giữa bất kỳ hai nút nào."
+      ],
+      "pinpoint": "Trang 43: Ring Network."
+    },
+    {
+      "stt": 216,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Dịch vụ nào cho phép bạn để lại một tin nhắn thoại được số hóa và lưu trữ trong một hộp thư thoại trên đĩa cứng?",
+      "correctAnswer": "Voice mail",
+      "wrongAnswers": [
+        "VoIP",
+        "Instant Messaging",
+        "Answering Machine"
+      ],
+      "pinpoint": "Trang 38: Voice Mail."
+    },
+    {
+      "stt": 233,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Khó",
+      "question": "Một người dùng gửi tin nhắn từ trang web nhắn tin văn bản đến điện thoại di động của bạn. Đây là ví dụ về hình thức liên lạc nào?",
+      "correctAnswer": "Web to Mobile",
+      "wrongAnswers": [
+        "Mobile to Mobile",
+        "Mobile to E-Mail",
+        "Mobile to Provider"
+      ],
+      "pinpoint": "Trang 35: Các tùy chọn gửi tin nhắn."
+    },
+    {
+      "stt": 234,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Công nghệ nào sau đây là một công nghệ điểm truy cập không dây (hot spot)?",
+      "correctAnswer": "Wi-Fi",
+      "wrongAnswers": [
+        "GPS",
+        "SMS",
+        "LAN"
+      ],
+      "pinpoint": "Trang 36: Three hot spot technologies are Wi-Fi, WiMAX, and Bluetooth."
+    },
+    {
+      "stt": 235,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Khó",
+      "question": "Một máy thu GPS xác định vị trí của nó trên Trái đất bằng cách nào?",
+      "correctAnswer": "Phân tích ít nhất 3 tín hiệu vệ tinh riêng biệt.",
+      "wrongAnswers": [
+        "Gửi tín hiệu đến một vệ tinh duy nhất.",
+        "Kết nối với trạm phát sóng di động gần nhất.",
+        "Sử dụng la bàn và gia tốc kế tích hợp."
+      ],
+      "pinpoint": "Trang 37: How a GPS Works, Step 2."
+    },
+    {
+      "stt": 236,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Trong mạng Token Ring, 'token' được sử dụng để làm gì?",
+      "correctAnswer": "Để cấp quyền cho một máy tính cụ thể được phép truyền dữ liệu.",
+      "wrongAnswers": [
+        "Để mã hóa dữ liệu.",
+        "Để xác định địa chỉ của máy tính.",
+        "Để lưu trữ dữ liệu tạm thời."
+      ],
+      "pinpoint": "Trang 44: Network Communications Standards - Token Ring."
+    },
+    {
+      "stt": 237,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Giao thức nào xác định cách các thiết bị di động như điện thoại thông minh có thể hiển thị nội dung của các dịch vụ Internet?",
+      "correctAnswer": "WAP (Wireless Application Protocol)",
+      "wrongAnswers": [
+        "HTTP (Hypertext Transfer Protocol)",
+        "TCP/IP (Transmission Control Protocol/Internet Protocol)",
+        "FTP (File Transfer Protocol)"
+      ],
+      "pinpoint": "Trang 45: Định nghĩa về WAP."
+    },
+    {
+      "stt": 258,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Khó",
+      "question": "Trong cấu trúc liên kết mạng bus, tất cả các nút kết nối với một...",
+      "correctAnswer": "Đường cáp trung tâm duy nhất.",
+      "wrongAnswers": [
+        "Thiết bị trung tâm như hub hoặc switch.",
+        "Một vòng lặp kín.",
+        "Một máy chủ chuyên dụng."
+      ],
+      "pinpoint": "Kiến thức chung về Bus Topology, liên quan đến trang 42."
+    },
+    {
+      "stt": 269,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Các dịch vụ web (Web Services) chủ yếu được sử dụng bởi đối tượng nào và cho mục đích gì?",
+      "correctAnswer": "Các doanh nghiệp, để các ứng dụng giao tiếp với nhau qua Internet.",
+      "wrongAnswers": [
+        "Người dùng cá nhân, để duyệt web.",
+        "Các game thủ, để chơi game trực tuyến.",
+        "Các nhà khoa học, để phân tích dữ liệu."
+      ],
+      "pinpoint": "Trang 38: Web Services."
+    },
+    {
+      "stt": 280,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Loại đường truyền nào truyền dữ liệu ở tốc độ nhanh trên hệ thống dây điện thoại bằng đồng tiêu chuẩn hiện có?",
+      "correctAnswer": "DSL (Digital Subscriber Line)",
+      "wrongAnswers": [
+        "FTTP",
+        "Dial-up",
+        "T-carrier line"
+      ],
+      "pinpoint": "Trang 45: Communications over the Telephone Network."
+    },
+    {
+      "stt": 291,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Khó",
+      "question": "Tiêu chuẩn IrDA sử dụng loại sóng nào để truyền dữ liệu không dây?",
+      "correctAnswer": "Sóng ánh sáng hồng ngoại (Infrared light waves)",
+      "wrongAnswers": [
+        "Sóng radio (Radio waves)",
+        "Sóng vi ba (Microwave)",
+        "Sóng âm thanh (Sound waves)"
+      ],
+      "pinpoint": "Trang 44: Network Communications Standards - IrDA."
+    },
+    {
+      "stt": 302,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "Năm thành phần cần thiết cho một cuộc truyền thông thành công là gì?",
+      "correctAnswer": "Thiết bị gửi, thiết bị truyền thông (gửi), kênh truyền, thiết bị truyền thông (nhận), và thiết bị nhận.",
+      "wrongAnswers": [
+        "Người gửi, người nhận, tin nhắn, email, và Internet.",
+        "Máy tính, máy in, máy quét, modem, và cáp.",
+        "Phần cứng, phần mềm, dữ liệu, con người, và quy trình."
+      ],
+      "pinpoint": "Trang 33: Các thành phần cần thiết cho Communications."
+    },
+    {
+      "stt": 313,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Khó",
+      "question": "Sự khác biệt giữa một đường dây dial-up và một đường dây DSL là gì?",
+      "correctAnswer": "DSL nhanh hơn đáng kể và không chiếm dụng đường dây điện thoại.",
+      "wrongAnswers": [
+        "Dial-up là kết nối luôn bật.",
+        "DSL sử dụng cáp quang, dial-up sử dụng dây đồng.",
+        "Không có sự khác biệt nào."
+      ],
+      "pinpoint": "Trang 45: Communications over the Telephone Network."
+    },
+    {
+      "stt": 324,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "Một cuộc họp giữa những người ở các vị trí địa lý khác nhau sử dụng mạng để truyền video/âm thanh được gọi là gì?",
+      "correctAnswer": "Video Conferencing (Hội nghị truyền hình)",
+      "wrongAnswers": [
+        "Instant Messaging (Nhắn tin tức thời)",
+        "Blogging",
+        "VoIP"
+      ],
+      "pinpoint": "Trang 32: Software for Communications - Video Conferencing."
+    },
+    {
+      "stt": 335,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "Ba công nghệ điểm truy cập không dây (hot spot technologies) được đề cập trong tài liệu là gì?",
+      "correctAnswer": "Wi-Fi, WiMAX, và Bluetooth.",
+      "wrongAnswers": [
+        "LAN, WAN, và MAN.",
+        "TCP/IP, HTTP, và FTP.",
+        "SMS, MMS, và IM."
+      ],
+      "pinpoint": "Trang 36: Three hot spot technologies are Wi-Fi, WiMAX, and Bluetooth."
+    },
+    {
+      "stt": 346,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Trung bình",
+      "question": "Loại mạng nào sau đây có phạm vi địa lý lớn nhất?",
+      "correctAnswer": "WAN (Wide Area Network)",
+      "wrongAnswers": [
+        "LAN (Local Area Network)",
+        "MAN (Metropolitan Area Network)",
+        "PAN (Personal Area Network)"
+      ],
+      "pinpoint": "Trang 38-39: So sánh LAN, MAN, WAN."
+    },
+    {
+      "stt": 357,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Dễ",
+      "question": "Trong các mô hình mạng, P2P là viết tắt của cụm từ gì?",
+      "correctAnswer": "Peer-to-Peer",
+      "wrongAnswers": [
+        "Person-to-Person",
+        "Protocol-to-Protocol",
+        "Point-to-Point"
+      ],
+      "pinpoint": "Trang 41-42: Peer-to-Peer."
+    },
+    {
+      "stt": 368,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Khó",
+      "question": "Tại sao việc sử dụng cáp trong mạng LAN lại phổ biến?",
+      "correctAnswer": "Vì nó thường cung cấp tốc độ nhanh và kết nối ổn định hơn so với không dây.",
+      "wrongAnswers": [
+        "Vì nó rẻ hơn mạng không dây trong mọi trường hợp.",
+        "Vì nó dễ cài đặt hơn mạng không dây.",
+        "Vì nó bảo mật hơn một cách tuyệt đối."
+      ],
+      "pinpoint": "Trang 38: 'Often, the nodes are connected via cables.'"
+    },
+    {
+      "stt": 379,
+      "chapter": "Chương 5",
+      "chapterKey": "ch5",
+      "session": "Chương 5",
+      "difficulty": "Khó",
+      "question": "Tại sao ATM (Asynchronous Transfer Mode) lại phù hợp cho việc truyền giọng nói, dữ liệu, và video?",
+      "correctAnswer": "Vì nó được thiết kế để truyền các loại dữ liệu khác nhau ở tốc độ rất cao.",
+      "wrongAnswers": [
+        "Vì nó là công nghệ không dây.",
+        "Vì nó không yêu cầu bất kỳ phần cứng đặc biệt nào.",
+        "Vì nó là công nghệ rẻ nhất."
+      ],
+      "pinpoint": "Trang 45: Communications over the Telephone Network - ATM."
+    }
+  ]
+}

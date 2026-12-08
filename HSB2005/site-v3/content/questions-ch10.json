@@ -1,0 +1,581 @@
+{
+  "meta": {
+    "source": "416-cau-hoi-cntt.xlsx",
+    "chapter": "Chương 10",
+    "chapterKey": "ch10",
+    "total": 38,
+    "generatedAt": "2026-12-08"
+  },
+  "questions": [
+    {
+      "stt": 40,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Dễ",
+      "question": "Việc sử dụng máy tính trong các mạng bao gồm nhiều hệ điều hành, giao thức và kiến trúc mạng khác nhau được gọi là gì?",
+      "correctAnswer": "Điện toán doanh nghiệp (Enterprise computing)",
+      "wrongAnswers": [
+        "Điện toán phân tán (Distributed computing)",
+        "Điện toán đám mây (Cloud computing)",
+        "Điện toán lưới (Grid computing)"
+      ],
+      "pinpoint": "Trang 78: What Is Enterprise Computing?"
+    },
+    {
+      "stt": 41,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Dễ",
+      "question": "Một hệ thống thông tin thu thập và xử lý dữ liệu từ các hoạt động kinh doanh hàng ngày được gọi là gì?",
+      "correctAnswer": "Hệ thống xử lý giao dịch (TPS)",
+      "wrongAnswers": [
+        "Hệ thống thông tin quản lý (MIS)",
+        "Hệ thống hỗ trợ quyết định (DSS)",
+        "Hệ chuyên gia (Expert system)"
+      ],
+      "pinpoint": "Trang 82: Định nghĩa các loại hệ thống thông tin."
+    },
+    {
+      "stt": 42,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Dễ",
+      "question": "Một cơ sở dữ liệu khổng lồ lưu trữ và quản lý dữ liệu cần thiết để phân tích các giao dịch lịch sử và hiện tại được gọi là gì?",
+      "correctAnswer": "Kho dữ liệu (Data warehouse)",
+      "wrongAnswers": [
+        "Hồ dữ liệu (Data lake)",
+        "Thị trường dữ liệu (Data mart)",
+        "Cơ sở dữ liệu hoạt động (Operational database)"
+      ],
+      "pinpoint": "Trang 84: Data Warehouses."
+    },
+    {
+      "stt": 43,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Dễ",
+      "question": "Việc thực hành chia sẻ hoặc gộp các tài nguyên máy tính, chẳng hạn như máy chủ và thiết bị lưu trữ, được gọi là gì?",
+      "correctAnswer": "Ảo hóa (Virtualization)",
+      "wrongAnswers": [
+        "Tự động hóa (Automation)",
+        "Tích hợp (Integration)",
+        "Chuẩn hóa (Standardization)"
+      ],
+      "pinpoint": "Trang 86: Virtualization and Cloud Computing."
+    },
+    {
+      "stt": 44,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Dễ",
+      "question": "Một dịch vụ Internet cung cấp nhu cầu điện toán cho người dùng máy tính được gọi là gì?",
+      "correctAnswer": "Điện toán đám mây (Cloud computing)",
+      "wrongAnswers": [
+        "Điện toán lưới (Grid computing)",
+        "Điện toán tiện ích (Utility computing)",
+        "Điện toán phân tán (Distributed computing)"
+      ],
+      "pinpoint": "Trang 86: Virtualization and Cloud Computing."
+    },
+    {
+      "stt": 64,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa Hệ thống xử lý giao dịch (TPS) và Hệ thống thông tin quản lý (MIS) là gì?",
+      "correctAnswer": "TPS ghi lại các giao dịch hàng ngày, trong khi MIS sử dụng dữ liệu đó để tạo báo cáo cho các nhà quản lý.",
+      "wrongAnswers": [
+        "MIS nhanh hơn TPS.",
+        "TPS dành cho quản lý cấp cao, còn MIS dành cho nhân viên.",
+        "Chúng là hai tên gọi cho cùng một hệ thống."
+      ],
+      "pinpoint": "Trang 82: Phân biệt TPS và MIS."
+    },
+    {
+      "stt": 65,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Hệ thống Hoạch định Nguồn lực Doanh nghiệp (ERP) có lợi ích chính là gì?",
+      "correctAnswer": "Tích hợp tất cả các chức năng của một doanh nghiệp vào một hệ thống duy nhất.",
+      "wrongAnswers": [
+        "Chỉ tự động hóa bộ phận bán hàng.",
+        "Tạo ra các trang web cho doanh nghiệp.",
+        "Cung cấp dịch vụ email an toàn."
+      ],
+      "pinpoint": "Trang 82: Định nghĩa về Enterprise resource planning (ERP)."
+    },
+    {
+      "stt": 66,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Một mạng riêng ảo (VPN) được sử dụng để làm gì?",
+      "correctAnswer": "Tạo một kết nối an toàn, được mã hóa qua một mạng công cộng như Internet.",
+      "wrongAnswers": [
+        "Tăng tốc độ kết nối Internet.",
+        "Chặn quảng cáo trên các trang web.",
+        "Quản lý các thiết bị mạng trong một LAN."
+      ],
+      "pinpoint": "Trang 85: Virtual Private Network."
+    },
+    {
+      "stt": 69,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Khó",
+      "question": "Một công ty muốn cung cấp cho các nhà cung cấp của họ quyền truy cập hạn chế vào một phần của mạng nội bộ (intranet) để kiểm tra tình trạng tồn kho. Họ nên triển khai giải pháp nào?",
+      "correctAnswer": "Extranet",
+      "wrongAnswers": [
+        "Internet",
+        "Intranet mở rộng",
+        "Mạng riêng ảo (VPN)"
+      ],
+      "pinpoint": "Trang 85: Định nghĩa về Extranets."
+    },
+    {
+      "stt": 72,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Khó",
+      "question": "Hệ thống thông tin nào có thể mô phỏng quá trình ra quyết định của một chuyên gia con người để giải quyết một vấn đề cụ thể?",
+      "correctAnswer": "Hệ chuyên gia (Expert System)",
+      "wrongAnswers": [
+        "Hệ thống hỗ trợ quyết định (DSS)",
+        "Hệ thống thông tin quản lý (MIS)",
+        "Trí tuệ nhân tạo (AI)"
+      ],
+      "pinpoint": "Trang 82: Định nghĩa về Expert System."
+    },
+    {
+      "stt": 73,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Khó",
+      "question": "Khi một công ty sử dụng 'Điện toán đám mây' theo mô hình IaaS (Infrastructure as a Service), họ chịu trách nhiệm quản lý yếu tố nào sau đây?",
+      "correctAnswer": "Hệ điều hành và các ứng dụng",
+      "wrongAnswers": [
+        "Cơ sở hạ tầng vật lý như máy chủ và mạng",
+        "Việc làm mát và cấp điện cho trung tâm dữ liệu",
+        "Tất cả các yếu tố trên"
+      ],
+      "pinpoint": "Kiến thức ngoại suy về các mô hình Cloud Computing (IaaS, PaaS, SaaS)."
+    },
+    {
+      "stt": 126,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Dễ",
+      "question": "Các ứng dụng và công nghệ để thu thập, lưu trữ, phân tích và cung cấp quyền truy cập vào thông tin để giúp người dùng đưa ra quyết định kinh doanh tốt hơn được gọi là gì?",
+      "correctAnswer": "Business Intelligence (BI)",
+      "wrongAnswers": [
+        "Business Process Management (BPM)",
+        "Enterprise Resource Planning (ERP)",
+        "Decision Support System (DSS)"
+      ],
+      "pinpoint": "Trang 79: How Managers Use Information."
+    },
+    {
+      "stt": 127,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Dễ",
+      "question": "Hệ thống thông tin nào quản lý một hoặc nhiều chức năng nhân sự?",
+      "correctAnswer": "Human Resources Information System (HRIS)",
+      "wrongAnswers": [
+        "Customer Relationship Management (CRM)",
+        "Supply Chain Management (SCM)",
+        "Financial Information System (FIS)"
+      ],
+      "pinpoint": "Trang 80: Các hệ thống thông tin trong doanh nghiệp."
+    },
+    {
+      "stt": 128,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Việc sử dụng máy tính để kiểm tra thiết kế sản phẩm được gọi là gì?",
+      "correctAnswer": "Computer-aided engineering (CAE)",
+      "wrongAnswers": [
+        "Computer-aided design (CAD)",
+        "Computer-aided manufacturing (CAM)",
+        "Computer-integrated manufacturing (CIM)"
+      ],
+      "pinpoint": "Trang 81: Các hệ thống sản xuất."
+    },
+    {
+      "stt": 129,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Hệ thống thông tin nào giúp người dùng phân tích thông tin và đưa ra quyết định?",
+      "correctAnswer": "Decision Support System (DSS)",
+      "wrongAnswers": [
+        "Transaction Processing System (TPS)",
+        "Management Information System (MIS)",
+        "Expert System"
+      ],
+      "pinpoint": "Trang 82: Định nghĩa về DSS."
+    },
+    {
+      "stt": 130,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Dễ",
+      "question": "Một tập hợp các liên kết, nội dung và dịch vụ được trình bày trên một trang Web và được thiết kế để hướng người dùng đến thông tin mà họ quan tâm được gọi là gì?",
+      "correctAnswer": "Portal (Cổng thông tin)",
+      "wrongAnswers": [
+        "Website",
+        "Blog",
+        "Wiki"
+      ],
+      "pinpoint": "Trang 84: Enterprise-Wide Technologies - Portals."
+    },
+    {
+      "stt": 171,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Dễ",
+      "question": "Một doanh nghiệp nhỏ và vừa (SMB) khác với một doanh nghiệp lớn (enterprise) ở điểm nào?",
+      "correctAnswer": "SMB thường nhỏ hơn và không có sự hiện diện quốc tế.",
+      "wrongAnswers": [
+        "SMB không sử dụng công nghệ máy tính.",
+        "SMB chỉ hoạt động trong lĩnh vực bán lẻ.",
+        "SMB không cần quản lý thông tin."
+      ],
+      "pinpoint": "Trang 79: Định nghĩa về SMB."
+    },
+    {
+      "stt": 172,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Việc sử dụng máy tính để điều khiển thiết bị sản xuất được gọi là gì?",
+      "correctAnswer": "Computer-aided manufacturing (CAM)",
+      "wrongAnswers": [
+        "Computer-aided design (CAD)",
+        "Computer-aided engineering (CAE)",
+        "Material Requirements Planning (MRP)"
+      ],
+      "pinpoint": "Trang 81: Các hệ thống sản xuất."
+    },
+    {
+      "stt": 173,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Dễ",
+      "question": "Phần mềm trang bị cho nhân viên bán hàng lưu động các công cụ điện tử để làm việc hiệu quả hơn được gọi là gì?",
+      "correctAnswer": "Sales force automation (SFA)",
+      "wrongAnswers": [
+        "Customer interaction management (CIM)",
+        "Distribution system",
+        "Marketing information system"
+      ],
+      "pinpoint": "Trang 82: Các hệ thống bán hàng."
+    },
+    {
+      "stt": 174,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Một hệ thống kết hợp cơ sở dữ liệu, phần mềm và quy trình để tổ chức và cho phép truy cập vào các dạng tài liệu và tệp khác nhau được gọi là gì?",
+      "correctAnswer": "Content Management System (CMS)",
+      "wrongAnswers": [
+        "Enterprise Resource Planning (ERP) system",
+        "Data Warehouse",
+        "Portal"
+      ],
+      "pinpoint": "Trang 83: Định nghĩa về CMS."
+    },
+    {
+      "stt": 188,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Một hệ thống giúp một tổ chức duy trì hoặc cải thiện chất lượng sản phẩm hoặc dịch vụ của mình là gì?",
+      "correctAnswer": "Quality Control system",
+      "wrongAnswers": [
+        "Material Requirements Planning (MRP) system",
+        "Marketing Information System",
+        "Distribution System"
+      ],
+      "pinpoint": "Trang 81: Định nghĩa về Quality Control."
+    },
+    {
+      "stt": 199,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Khó",
+      "question": "Một quy trình được xác định để xác định các bước cụ thể liên quan đến việc hoàn thành một dự án hoặc quy trình kinh doanh cụ thể được gọi là gì?",
+      "correctAnswer": "Workflow",
+      "wrongAnswers": [
+        "Portal",
+        "Extranet",
+        "Web service"
+      ],
+      "pinpoint": "Trang 85: Định nghĩa về Workflow."
+    },
+    {
+      "stt": 210,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Hệ thống nào sử dụng phần mềm để giúp theo dõi và kiểm soát các quy trình liên quan đến sản xuất?",
+      "correctAnswer": "Material Requirements Planning (MRP)",
+      "wrongAnswers": [
+        "Quality Control System",
+        "Computer-aided design (CAD)",
+        "Sales Force Automation (SFA)"
+      ],
+      "pinpoint": "Trang 81: Định nghĩa về MRP."
+    },
+    {
+      "stt": 221,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Khó",
+      "question": "Một công ty logistics sử dụng phần mềm để dự báo nhu cầu hàng tồn kho, quản lý và theo dõi việc vận chuyển sản phẩm. Họ đang sử dụng loại hệ thống nào?",
+      "correctAnswer": "Distribution system",
+      "wrongAnswers": [
+        "Sales Force Automation (SFA) system",
+        "Customer Interaction Management (CIM) system",
+        "Marketing Information System"
+      ],
+      "pinpoint": "Trang 82: Distribution systems."
+    },
+    {
+      "stt": 250,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Dễ",
+      "question": "Một hệ thống giúp nhân viên thực hiện các công việc bằng máy tính và các thiết bị điện tử khác thay vì thủ công được gọi là gì?",
+      "correctAnswer": "Office Information System (OIS)",
+      "wrongAnswers": [
+        "Transaction Processing System (TPS)",
+        "Management Information System (MIS)",
+        "Decision Support System (DSS)"
+      ],
+      "pinpoint": "Trang 82: Định nghĩa về OIS."
+    },
+    {
+      "stt": 251,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Việc kết hợp nhiều máy chủ và/hoặc máy tính cá nhân trên một mạng để hoạt động như một máy tính lớn duy nhất được gọi là gì?",
+      "correctAnswer": "Grid computing (Điện toán lưới)",
+      "wrongAnswers": [
+        "Cloud computing (Điện toán đám mây)",
+        "Virtualization (Ảo hóa)",
+        "Distributed computing (Điện toán phân tán)"
+      ],
+      "pinpoint": "Trang 86: Cloud and Grid Computing."
+    },
+    {
+      "stt": 263,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Khó",
+      "question": "Một hệ thống quản lý các tương tác hàng ngày với khách hàng, chẳng hạn như các cuộc gọi điện thoại, email và các phiên trò chuyện tức thời, được gọi là gì?",
+      "correctAnswer": "Customer Interaction Management (CIM)",
+      "wrongAnswers": [
+        "Sales Force Automation (SFA)",
+        "Enterprise Resource Planning (ERP)",
+        "Human Resources Information System (HRIS)"
+      ],
+      "pinpoint": "Trang 82: Định nghĩa về CIM."
+    },
+    {
+      "stt": 274,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Khó",
+      "question": "Sự khác biệt cơ bản giữa một kho dữ liệu (data warehouse) và một cơ sở dữ liệu giao dịch (transactional database) là gì?",
+      "correctAnswer": "Kho dữ liệu được tối ưu hóa cho việc phân tích và báo cáo, trong khi cơ sở dữ liệu giao dịch được tối ưu hóa cho các hoạt động hàng ngày.",
+      "wrongAnswers": [
+        "Kho dữ liệu nhỏ hơn cơ sở dữ liệu giao dịch.",
+        "Kho dữ liệu chỉ lưu trữ dữ liệu hiện tại.",
+        "Không có sự khác biệt nào."
+      ],
+      "pinpoint": "Trang 84: Data Warehouses."
+    },
+    {
+      "stt": 285,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Khó",
+      "question": "Công ty của bạn đang triển khai một hệ thống ERP. Điều này có khả năng sẽ thay thế điều gì trong công ty?",
+      "correctAnswer": "Nhiều hệ thống thông tin riêng lẻ cho kế toán, nhân sự, sản xuất, v.v.",
+      "wrongAnswers": [
+        "Toàn bộ mạng LAN của công ty.",
+        "Chỉ phần mềm email.",
+        "Trang web của công ty."
+      ],
+      "pinpoint": "Trang 82: Enterprise resource planning (ERP)."
+    },
+    {
+      "stt": 296,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Một hệ thống thông tin phục vụ như một kho lưu trữ trung tâm cho các nhiệm vụ của đơn vị chức năng tiếp thị là gì?",
+      "correctAnswer": "Marketing information system",
+      "wrongAnswers": [
+        "Sales force automation (SFA) system",
+        "Customer interaction management (CIM) system",
+        "Decision support system (DSS)"
+      ],
+      "pinpoint": "Trang 81: Định nghĩa về Marketing information system."
+    },
+    {
+      "stt": 307,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Khó",
+      "question": "Sự khác biệt cơ bản giữa một hệ thống hỗ trợ quyết định (DSS) và một hệ chuyên gia (Expert System) là gì?",
+      "correctAnswer": "DSS cung cấp công cụ để người dùng phân tích và ra quyết định, trong khi hệ chuyên gia mô phỏng lý luận của chuyên gia để đưa ra quyết định.",
+      "wrongAnswers": [
+        "Hệ chuyên gia là một phiên bản cũ của DSS.",
+        "DSS sử dụng AI, hệ chuyên gia thì không.",
+        "DSS dành cho quản lý cấp cao, hệ chuyên gia dành cho nhân viên."
+      ],
+      "pinpoint": "Trang 82: Phân biệt DSS và Expert System."
+    },
+    {
+      "stt": 318,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Khó",
+      "question": "Một hệ thống kết hợp CIM, CAD, CAE và CAM để tích hợp nhiều hoạt động khác nhau của quy trình sản xuất được gọi là gì?",
+      "correctAnswer": "Computer-integrated manufacturing (CIM)",
+      "wrongAnswers": [
+        "Material Requirements Planning (MRP)",
+        "Quality Control System",
+        "Manufacturing a Service (MaaS)"
+      ],
+      "pinpoint": "Trang 81: Định nghĩa về CIM."
+    },
+    {
+      "stt": 329,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Một bộ các hoạt động mà doanh nghiệp thực hiện để tối ưu hóa các quy trình kinh doanh của họ được gọi là gì?",
+      "correctAnswer": "Business Process Management (BPM)",
+      "wrongAnswers": [
+        "Business Intelligence (BI)",
+        "Business Process Automation (BPA)",
+        "Enterprise Resource Planning (ERP)"
+      ],
+      "pinpoint": "Trang 79: How Managers Use Information."
+    },
+    {
+      "stt": 340,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Dễ",
+      "question": "Một bộ phần cứng, phần mềm, dữ liệu, con người và quy trình hoạt động cùng nhau để tạo ra thông tin được gọi là gì?",
+      "correctAnswer": "Information System (Hệ thống thông tin)",
+      "wrongAnswers": [
+        "Computer System",
+        "Network",
+        "Database"
+      ],
+      "pinpoint": "Trang 79: Information Systems in the Enterprise."
+    },
+    {
+      "stt": 351,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Phần nào của mạng công ty cho phép khách hàng hoặc nhà cung cấp truy cập vào các phần của mạng nội bộ (intranet)?",
+      "correctAnswer": "Extranet",
+      "wrongAnswers": [
+        "Firewall",
+        "Portal",
+        "VPN"
+      ],
+      "pinpoint": "Trang 85: Extranets."
+    },
+    {
+      "stt": 362,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Trung bình",
+      "question": "Hệ thống nào tích hợp nhiều hoạt động khác nhau của quá trình sản xuất, sử dụng các công nghệ như CAD, CAE và CAM?",
+      "correctAnswer": "Computer-integrated manufacturing (CIM)",
+      "wrongAnswers": [
+        "Enterprise Resource Planning (ERP)",
+        "Supply Chain Management (SCM)",
+        "Quality Control System"
+      ],
+      "pinpoint": "Trang 81: Định nghĩa về CIM."
+    },
+    {
+      "stt": 373,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Khó",
+      "question": "Một công ty sản xuất muốn đảm bảo rằng họ có đủ nguyên vật liệu để sản xuất 1000 đơn vị sản phẩm vào tuần tới. Họ nên sử dụng hệ thống nào?",
+      "correctAnswer": "Material Requirements Planning (MRP)",
+      "wrongAnswers": [
+        "Customer Interaction Management (CIM)",
+        "Quality Control System",
+        "Decision Support System (DSS)"
+      ],
+      "pinpoint": "Trang 81: Định nghĩa và ứng dụng của MRP."
+    },
+    {
+      "stt": 384,
+      "chapter": "Chương 10",
+      "chapterKey": "ch10",
+      "session": "Chương 10",
+      "difficulty": "Khó",
+      "question": "Một công ty sử dụng các công nghệ mới để thay đổi cơ bản cách thức hoạt động và cung cấp giá trị cho khách hàng. Đây là một ví dụ về quá trình gì?",
+      "correctAnswer": "Digital Transformation (Chuyển đổi số)",
+      "wrongAnswers": [
+        "Business Process Automation (BPA)",
+        "Enterprise Resource Planning (ERP)",
+        "Grid Computing"
+      ],
+      "pinpoint": "Trang 94: Digital Transformation and Industry 4.0."
+    }
+  ]
+}

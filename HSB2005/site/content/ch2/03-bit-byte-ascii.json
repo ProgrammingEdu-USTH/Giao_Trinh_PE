@@ -1,0 +1,240 @@
+{
+  "id": "ch2/03-bit-byte-ascii",
+  "chapter": "ch2",
+  "chapterTitle": "Chương 2: System Unit",
+  "lessonNumber": 3,
+  "title": "Máy tính đếm bằng 0 và 1",
+  "subtitle": "Bit, byte, hệ nhị phân và bảng mã ASCII",
+  "estimatedMinutes": 7,
+  "storyContext": "Quán Cà Phê Sách — Minh tìm hiểu cách máy thu ngân lưu chữ 'A' trên hóa đơn khi bên trong mạch điện chỉ có hai trạng thái Bật và Tắt.",
+  "coveredStts": [9, 10, 213, 299, 321, 365],
+  "questionsSource": "content/questions-ch2.json",
+  "nextLessonId": null,
+  "screens": [
+    {
+      "id": "story",
+      "type": "story",
+      "badge": "BÀI 3/4 · MỞ ĐẦU",
+      "title": "Chỉ có Bật và Tắt, chữ 'A' nằm ở đâu?",
+      "illustration": "minh-switch-letter",
+      "body": "Giả sử bạn là Minh. Hóa đơn quán in chữ 'A' cho món Americano. Nhưng bên trong chip máy tính không có bảng chữ cái — chỉ có dòng điện đang Bật (1) hoặc đang Tắt (0).",
+      "callout": "Câu hỏi của Minh: chỉ bằng hai trạng thái Bật và Tắt, làm sao máy tính lưu và hiển thị đúng chữ 'A'?"
+    },
+    {
+      "id": "concept-digital",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/4",
+      "title": "Tín hiệu liên tục và tín hiệu 0 – 1",
+      "illustration": "analog-vs-digital",
+      "body": "Ngoài đời, giọng nói hay nhiệt độ thay đổi liên tục không ngắt quãng. Máy tính chọn cách khác: chỉ phân biệt hai trạng thái rời rạc là 0 và 1 để mạch điện đọc thật dứt khoát.",
+      "termReveal": {
+        "label": "Hệ thống số chỉ dùng hai chữ số 0 và 1 gọi là",
+        "term": "Hệ nhị phân (Binary system)",
+        "note": "Số 0 đại diện cho trạng thái Tắt (không có điện), số 1 là Bật (có điện)."
+      },
+      "compare": [
+        {
+          "leftTitle": "Analog (Tương tự)",
+          "leftText": "Tín hiệu biến thiên liên tục như sóng âm hoặc kim đồng hồ.",
+          "rightTitle": "Digital (Số hóa)",
+          "rightText": "Tín hiệu rời rạc chỉ có hai mức 0 và 1, sạch nhiễu và dễ sao chép."
+        }
+      ]
+    },
+    {
+      "id": "naive-voltage",
+      "type": "naive-fail",
+      "badge": "THỬ CÁCH NGÂY THƠ",
+      "title": "Nếu gán 26 mức điện áp cho 26 chữ cái?",
+      "illustration": "naive-voltage",
+      "interactiveModel": "voltage-fix",
+      "naiveLabel": "Cách ngây thơ",
+      "naiveText": "Thử gán 26 mức 1V–26V cho A–Z. Bấm gây nhiễu trên hình để thấy chữ CAFE lệch thành BAFE, rồi đổi xuống 2 mức (0 / 1) và thử nhiễu lại.",
+      "failStat": "Ở 26 mức, chỉ nhiễu -0,5V đã kéo mức 3V của chữ C trượt sang vùng chữ B — máy đọc CAFE thành BAFE.",
+      "fixButton": "Xem cách sửa (2 mức 0 / 1)",
+      "fixLabel": "Cách sửa",
+      "fixText": "Giảm xuống 2 mức rõ ràng — Tắt (0) và Bật (1) — tạo khoảng đệm cách ly rộng. Dù dây nhiễu -1,0V, máy vẫn đọc đúng CAFE. Ta chỉ cần ghép nhiều công tắc lại.",
+      "termName": "Biểu diễn nhị phân (Binary)"
+    },
+    {
+      "id": "concept-bit-byte",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/4",
+      "title": "Một công tắc là bit, tám công tắc là byte",
+      "illustration": "bits-to-byte",
+      "body": "Một công tắc điện tử chỉ giữ được 1 chữ số 0 hoặc 1. Để đủ chỗ cho chữ cái, chữ số và dấu câu, máy tính gom 8 công tắc thành một nhóm cố định.",
+      "termReveal": {
+        "label": "Khi 8 bit được nhóm lại thành một đơn vị, sách gọi nó là",
+        "term": "Byte",
+        "note": "1 bit = 1 chữ số 0 hoặc 1; 1 byte = 8 bit ghép liền nhau."
+      },
+      "compare": [
+        {
+          "leftTitle": "Bit (Binary digit)",
+          "leftText": "Đơn vị nhỏ nhất, mang 1 trong 2 giá trị: 0 hoặc 1.",
+          "rightTitle": "Byte (8 bit)",
+          "rightText": "Đủ số tổ hợp để đại diện cho 1 ký tự như 'A', '5' hay dấu '?'."
+        }
+      ],
+      "optionalDeepDive": {
+        "title": "Đào sâu từ sách (không bắt buộc)",
+        "body": "Trong một byte 8 bit, mỗi cột sang trái có giá trị gấp đôi cột trước: 1, 2, 4, 8, 16, 32, 64, 128 — tương tự cách hệ thập phân nhân 10 cho mỗi hàng đơn vị, chục, trăm."
+      }
+    },
+    {
+      "id": "predict-256",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "1 byte (8 bit) tạo được bao nhiêu ký tự?",
+      "prompt": "1 bit có 2 kiểu (0, 1). 2 bit có 4 kiểu (00, 01, 10, 11). Mỗi lần thêm 1 bit, số kiểu nhân đôi. Vậy 8 bit tạo được bao nhiêu ký tự khác nhau?",
+      "options": [
+        {
+          "id": "a",
+          "label": "16 ký tự (vì 8 × 2 = 16)",
+          "feedback": "Chỗ này hay nhầm phép cộng/nhân với lũy thừa. Mỗi bit mới nhân đôi toàn bộ tổ hợp trước đó, nên phải tính 2 mũ 8 chứ không phải 8 × 2."
+        },
+        {
+          "id": "b",
+          "label": "256 ký tự (vì 2 mũ 8 = 256)",
+          "feedback": "Đúng. 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 256 tổ hợp khác nhau từ 00000000 đến 11111111."
+        },
+        {
+          "id": "c",
+          "label": "64 ký tự (vì 8 × 8 = 64)",
+          "feedback": "Chưa đúng. Mỗi vị trí chỉ có 2 lựa chọn (0 hoặc 1), lặp qua 8 vị trí nên kết quả là 2 mũ 8 = 256."
+        }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "bit-toggle-ascii",
+      "type": "bit-toggle",
+      "badge": "THAO TÁC 8 CÔNG TẮC",
+      "title": "Tự bật tắt 8 bit để tạo chữ cái",
+      "instruction": "Chạm từng công tắc 0 ↔ 1. Tổng các cột đang bật chính là mã số của ký tự.",
+      "initialBits": [0, 1, 0, 0, 0, 0, 0, 0],
+      "challenges": [
+        {
+          "id": "ch-a",
+          "prompt": "Thử thách 1/2: Bật công tắc để tạo chữ 'A' (mã ASCII = 65).",
+          "targetDecimal": 65,
+          "hint": "65 = 64 + 1. Giữ cột 64 đang bật (1), chạm bật thêm cột 1 ở góc cuối."
+        },
+        {
+          "id": "ch-c",
+          "prompt": "Thử thách 2/2: Tạo chữ 'C' trong 'Cà phê' (mã ASCII = 67).",
+          "targetDecimal": 67,
+          "hint": "67 = 64 + 2 + 1. Chỉ cần chạm bật thêm cột 2."
+        }
+      ]
+    },
+    {
+      "id": "concept-coding-scheme",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 3/4",
+      "title": "Ai quy định 01000001 là chữ 'A'?",
+      "illustration": "coding-schemes",
+      "body": "Máy thu ngân của Minh và máy in hóa đơn chỉ hiểu nhau khi dùng chung một cuốn từ điển quy ước. Tiêu chuẩn chung như ASCII cho phép các thành phần máy tính giao tiếp khớp với nhau.",
+      "termReveal": {
+        "label": "Bảng tiêu chuẩn quy ước ký tự như ASCII gọi là",
+        "term": "Lược đồ mã hóa (Coding scheme)",
+        "note": "Chỗ hay nhầm: ASCII là lược đồ mã hóa ký tự, không phải bộ nhớ hay giao thức mạng."
+      },
+      "compare": [
+        {
+          "leftTitle": "ASCII (8-bit)",
+          "leftText": "Dùng 1 byte cho tối đa 256 ký tự; phổ biến cho chữ cái tiếng Anh và số.",
+          "rightTitle": "Unicode (16-bit trở lên)",
+          "rightText": "Hơn 65.000 ký tự — đủ cho tiếng Việt có dấu, chữ Hán và biểu tượng ☕."
+        }
+      ],
+      "optionalDeepDive": {
+        "title": "Đào sâu từ sách (không bắt buộc)",
+        "body": "Ngoài ASCII và Unicode, sách Discovering Computers còn nhắc đến EBCDIC — một lược đồ mã hóa cũ dùng chủ yếu trên các máy tính lớn (mainframe)."
+      }
+    },
+    {
+      "id": "concept-keystroke",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 4/4",
+      "title": "Chuyện gì xảy ra khi bạn nhấn phím 'A'?",
+      "illustration": "keystroke-flow",
+      "body": "Khi Minh nhấn phím 'A', bàn phím tạo mã quét (scan code). Mã này đi vào đơn vị hệ thống để đổi sang chuỗi nhị phân ASCII, lưu vào bộ nhớ rồi hiện chữ 'A' lên màn hình.",
+      "optionalDeepDive": {
+        "title": "Điểm hay nhầm trong đề thi (không bắt buộc)",
+        "body": "Mã quét (scan code) từ bàn phím không đi thẳng ra màn hình, không chạy thẳng ra máy in, và cũng không lưu vĩnh viễn vào ROM — nó luôn đi vào đơn vị hệ thống để đổi sang mã nhị phân ASCII."
+      }
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "ĐÚC KẾT BÀI 3/4",
+      "title": "Ý cốt lõi của 0 và 1",
+      "keyIdea": "Máy tính dùng hệ nhị phân (0 và 1), gom 8 bit thành 1 byte (256 tổ hợp) và dùng bảng mã như ASCII để biểu diễn ký tự.",
+      "mantra": "Bật, gom, mã hóa.",
+      "points": [
+        "Hệ nhị phân chỉ dùng 0 và 1; nhóm 8 bit tạo thành 1 byte.",
+        "1 byte biểu diễn được 256 ký tự vì 2 mũ 8 bằng 256.",
+        "ASCII là lược đồ mã hóa; mã quét phím đi vào system unit để đổi sang nhị phân ASCII."
+      ],
+      "bridge": "Bài 3/4 xong. Minh đã thấy chữ 'A' biến thành 01000001. Nhưng hàng tỷ byte đó được cất ở đâu khi máy chạy và khi tắt điện? Bài cuối Chương 2 (sắp mở): Bộ nhớ máy tính."
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 2",
+      "title": "6 câu Bit, Byte & ASCII từ Chương 2",
+      "questionStts": [9, 10, 365, 213, 299, 321],
+      "customExplanations": {
+        "9": {
+          "whyRight": "Hệ nhị phân (Binary system) là hệ thống số chỉ sử dụng đúng hai chữ số 0 và 1.",
+          "distractors": "Hệ thập phân dùng 10 chữ số (0–9), hệ bát phân dùng 8 chữ số (0–7), còn hệ thập lục phân dùng 16 ký hiệu (0–9 và A–F)."
+        },
+        "10": {
+          "whyRight": "Khi nhóm 8 bit lại thành một đơn vị chuẩn, chúng tạo thành 1 Byte.",
+          "distractors": "Bit chỉ là 1 chữ số đơn lẻ; còn Kilobyte (~1 nghìn byte) và Gigabyte (~1 tỷ byte) là các đơn vị lớn hơn nhiều."
+        },
+        "365": {
+          "whyRight": "Mỗi bit có 2 trạng thái (0 hoặc 1), nên 8 bit ghép lại tạo đúng 2 mũ 8 = 256 tổ hợp khác nhau.",
+          "distractors": "256 đến từ phép toán 2^8 chứ không phải quy ước ngẫu nhiên, không phải giới hạn lệnh CPU, và cũng không phải do bảng ASCII ép ngược lại."
+        },
+        "213": {
+          "whyRight": "Coding scheme (Lược đồ mã hóa) như ASCII là tiêu chuẩn quy ước bit ↔ ký tự để các thành phần máy tính hiểu nhau.",
+          "distractors": "Protocol là quy tắc truyền tin mạng; Topology là sơ đồ bố trí mạng; Bus standard chỉ chuẩn kênh truyền phần cứng."
+        },
+        "299": {
+          "whyRight": "ASCII là ví dụ tiêu biểu cho một lược đồ mã hóa (coding scheme) dùng để biểu diễn ký tự bằng chuỗi nhị phân.",
+          "distractors": "ASCII không phải loại bộ nhớ (như RAM/ROM), không phải giao thức mạng, và không phải loại bus hệ thống."
+        },
+        "321": {
+          "whyRight": "Mã quét (scan code) từ phím 'A' được gửi đến đơn vị hệ thống để chuyển đổi thành mã nhị phân ASCII trước khi xử lý.",
+          "distractors": "Tín hiệu phím không đi tắt trực tiếp ra màn hình hay máy in, và không ghi vĩnh viễn vào ROM."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "CHỐT KHÁI NIỆM",
+      "title": "Ghép 3 cặp thuật ngữ dữ liệu",
+      "instruction": "Chạm một thuật ngữ, rồi chạm đúng nghĩa của nó.",
+      "pairs": [
+        {
+          "id": "p1",
+          "term": "Hệ nhị phân (Binary)",
+          "meaning": "Hệ số chỉ dùng 0 và 1"
+        },
+        {
+          "id": "p2",
+          "term": "Byte",
+          "meaning": "Nhóm 8 bit tạo 256 tổ hợp"
+        },
+        {
+          "id": "p3",
+          "term": "Coding scheme (ASCII)",
+          "meaning": "Tiêu chuẩn mã hóa ký tự sang bit"
+        }
+      ]
+    }
+  ]
+}

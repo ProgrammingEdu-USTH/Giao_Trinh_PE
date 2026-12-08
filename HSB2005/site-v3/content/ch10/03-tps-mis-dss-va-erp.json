@@ -1,0 +1,151 @@
+{
+  "id": "ch10/03-tps-mis-dss-va-erp",
+  "chapter": "ch10",
+  "chapterTitle": "Chương 10: Điện toán doanh nghiệp",
+  "lessonNumber": 3,
+  "title": "TPS, MIS, DSS, hệ chuyên gia và ERP",
+  "subtitle": "Phân tầng ra quyết định, BI, tích hợp ERP, CMS và cổng thông tin",
+  "estimatedMinutes": 6,
+  "coveredStts": [41, 64, 65, 72, 126, 129, 130, 174, 285, 307],
+  "questionsSource": "content/questions-ch10.json",
+  "nextLessonId": "ch10/04-kho-du-lieu-ao-hoa-va-cloud",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 10 · BÀI 3/4",
+      "title": "Từ máy quẹt thẻ đến quyết định mở chi nhánh",
+      "body": "Quầy thu ngân ghi từng hóa đơn mỗi phút, quản lý xem báo cáo cuối tuần, còn giám đốc chạy kịch bản xem có nên mở thêm cửa hàng.",
+      "rigId": "ch10-decision-rig"
+    },
+    {
+      "id": "concept-tps-mis",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/3",
+      "title": "Tầng nền: TPS ghi giao dịch, MIS gom báo cáo",
+      "body": "TPS (Transaction Processing System) thu thập và xử lý giao dịch hằng ngày. MIS (Management Information System) lấy dữ liệu đó xuất báo cáo định kỳ cho quản lý.",
+      "termReveal": {
+        "label": "Thông minh kinh doanh",
+        "term": "Business Intelligence (BI)",
+        "note": "BI là nhóm ứng dụng và công nghệ thu thập, lưu trữ, phân tích và mở quyền truy cập thông tin để ra quyết định tốt hơn."
+      }
+    },
+    {
+      "id": "concept-dss-es",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/3",
+      "title": "Tầng phân tích: DSS hỗ trợ, Expert System mô phỏng chuyên gia",
+      "body": "DSS (Decision Support System) đưa công cụ và biểu đồ để người quản lý tự cân nhắc. Hệ chuyên gia (Expert System) mô phỏng trực tiếp cách suy luận của chuyên gia con người.",
+      "termReveal": {
+        "label": "Phân biệt nhanh",
+        "term": "DSS vs Expert System",
+        "note": "DSS giúp con người phân tích để tự quyết; Expert System tự áp luật tri thức để đưa ra phán đoán như chuyên gia."
+      }
+    },
+    {
+      "id": "concept-erp-cms-portal",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 3/3",
+      "title": "Gom toàn công ty vào ERP, tài liệu vào CMS và cửa vào là Portal",
+      "body": "Thay vì kế toán, nhân sự và kho chạy ba phần mềm rời nhau, ERP hợp nhất mọi chức năng doanh nghiệp vào một hệ thống duy nhất.",
+      "termReveal": {
+        "label": "Nội dung & Cổng truy cập",
+        "term": "ERP, CMS & Portal",
+        "note": "CMS kết hợp CSDL, phần mềm và quy trình để tổ chức tài liệu, tệp tin. Portal là trang web gom liên kết, nội dung và dịch vụ theo mối quan tâm người dùng."
+      }
+    },
+    {
+      "id": "sort-pyramid",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Xếp đúng hệ thống theo vai trò",
+      "instruction": "Chạm từng chức năng rồi chạm đúng nhóm hệ thống.",
+      "columns": [
+        { "id": "dec", "label": "Giao dịch & Quyết định (TPS / MIS / DSS / ES)" },
+        { "id": "ent", "label": "Tích hợp & Nội dung (ERP / CMS / Portal)" }
+      ],
+      "items": [
+        { "id": "i1", "label": "Thu thập dữ liệu bán hàng và chấm công hằng ngày", "colId": "dec", "feedback": "Đúng. Transaction Processing System (TPS) xử lý giao dịch thường nhật." },
+        { "id": "i2", "label": "Mô phỏng suy luận bác sĩ hoặc kỹ sư để chẩn đoán lỗi", "colId": "dec", "feedback": "Đúng. Hệ chuyên gia (Expert System) mô phỏng quyết định của chuyên gia." },
+        { "id": "i3", "label": "Thay thế các phần mềm kế toán, nhân sự, sản xuất rời rạc", "colId": "ent", "feedback": "Đúng. ERP tích hợp mọi chức năng doanh nghiệp vào một hệ thống." },
+        { "id": "i4", "label": "Tổ chức và cấp quyền truy cập tài liệu, ảnh, video nội bộ", "colId": "ent", "feedback": "Đúng. Content Management System (CMS) quản lý các dạng tài liệu và tệp." },
+        { "id": "i5", "label": "Trang web tổng hợp liên kết và dịch vụ dẫn tới thông tin cần xem", "colId": "ent", "feedback": "Đúng. Portal (Cổng thông tin) hướng người dùng đến đúng nội dung quan tâm." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Điểm nhớ Bài 3",
+      "keyIdea": "Dữ liệu chảy từ TPS lên MIS và DSS hoặc Hệ chuyên gia, còn ERP, CMS và Portal hợp nhất vận hành và tài liệu toàn công ty.",
+      "mantra": "Ghi sổ, báo cáo, phân tích, hợp nhất.",
+      "points": [
+        "TPS ghi giao dịch hằng ngày; MIS tổng hợp báo cáo; BI phân tích thông tin kinh doanh.",
+        "DSS cung cấp công cụ để người dùng tự quyết; Expert System mô phỏng suy luận chuyên gia.",
+        "ERP thay thế phần mềm phòng ban rời rạc; CMS quản lý tài liệu; Portal gom liên kết và dịch vụ web."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 10",
+      "title": "10 câu từ ngân hàng Chương 10",
+      "questionStts": [41, 64, 126, 129, 72, 307, 65, 285, 174, 130],
+      "customExplanations": {
+        "41": {
+          "whyRight": "Hệ thống xử lý giao dịch (TPS) thu thập và xử lý dữ liệu hoạt động kinh doanh hằng ngày.",
+          "distractors": "MIS tạo báo cáo từ TPS; DSS hỗ trợ phân tích; Expert System mô phỏng chuyên gia."
+        },
+        "64": {
+          "whyRight": "TPS ghi nhận từng giao dịch hằng ngày, còn MIS dùng dữ liệu đó lập báo cáo cho quản lý.",
+          "distractors": "TPS ở cấp tác nghiệp, không phải cho lãnh đạo cao cấp và không đồng nghĩa với MIS."
+        },
+        "65": {
+          "whyRight": "Lợi ích chính của ERP là tích hợp mọi chức năng doanh nghiệp vào một hệ thống duy nhất.",
+          "distractors": "ERP quản trị toàn công ty, không giới hạn ở bán hàng, dựng web hay email."
+        },
+        "72": {
+          "whyRight": "Hệ chuyên gia (Expert System) mô phỏng cách ra quyết định của chuyên gia cho vấn đề cụ thể.",
+          "distractors": "DSS chỉ đưa công cụ phân tích; MIS lập báo cáo; AI là lĩnh vực rộng hơn nhiều."
+        },
+        "126": {
+          "whyRight": "Business Intelligence (BI) thu thập, lưu trữ, phân tích thông tin giúp ra quyết định kinh doanh.",
+          "distractors": "BPM tối ưu quy trình; ERP tích hợp chức năng; DSS chỉ là một hệ hỗ trợ cụ thể."
+        },
+        "129": {
+          "whyRight": "Decision Support System (DSS) hỗ trợ người dùng phân tích thông tin để đưa ra quyết định.",
+          "distractors": "TPS ghi giao dịch, MIS xuất báo cáo định kỳ, Expert System tự mô phỏng chuyên gia."
+        },
+        "130": {
+          "whyRight": "Portal (Cổng thông tin) gom liên kết, nội dung và dịch vụ web dẫn người dùng tới thông tin cần.",
+          "distractors": "Website là khái niệm chung; Blog thiên về nhật ký bài viết; Wiki để cộng đồng biên soạn."
+        },
+        "174": {
+          "whyRight": "Content Management System (CMS) kết hợp CSDL, phần mềm và quy trình để quản lý tệp và tài liệu.",
+          "distractors": "ERP tích hợp nghiệp vụ; Data Warehouse phân tích lịch sử; Portal chỉ là cổng truy cập."
+        },
+        "285": {
+          "whyRight": "Triển khai ERP thay thế nhiều hệ thống rời lẻ như kế toán, nhân sự và sản xuất.",
+          "distractors": "ERP chạy trên mạng LAN sẵn có và không thay thế hạ tầng mạng hay website công ty."
+        },
+        "307": {
+          "whyRight": "DSS đưa công cụ để con người phân tích và quyết; Hệ chuyên gia mô phỏng lý luận chuyên gia.",
+          "distractors": "Hệ chuyên gia không phải bản cũ của DSS và đều có thể phục vụ nhiều cấp nhân sự."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Khớp 4 hệ thống lớn",
+      "instruction": "Chạm tên hệ thống rồi chạm đúng mô tả.",
+      "pairs": [
+        { "id": "p1", "term": "TPS", "meaning": "Thu thập và xử lý giao dịch hằng ngày" },
+        { "id": "p2", "term": "Expert System", "meaning": "Mô phỏng suy luận của chuyên gia" },
+        { "id": "p3", "term": "ERP", "meaning": "Hợp nhất mọi phòng ban vào một hệ thống" },
+        { "id": "p4", "term": "CMS", "meaning": "Tổ chức và cấp quyền truy cập tài liệu, tệp" }
+      ]
+    }
+  ]
+}

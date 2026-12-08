@@ -1,0 +1,596 @@
+{
+  "meta": {
+    "source": "416-cau-hoi-cntt.xlsx",
+    "chapter": "Hot Topics",
+    "chapterKey": "hot",
+    "total": 39,
+    "generatedAt": "2026-12-08"
+  },
+  "questions": [
+    {
+      "stt": 67,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Lợi ích của Green Computing (Điện toán xanh) là gì?",
+      "correctAnswer": "Giảm tiêu thụ điện năng và chất thải môi trường.",
+      "wrongAnswers": [
+        "Tăng hiệu suất của máy tính.",
+        "Tăng cường bảo mật mạng.",
+        "Làm cho máy tính rẻ hơn."
+      ],
+      "pinpoint": "Trang 92: Green IT and Sustainable Computing."
+    },
+    {
+      "stt": 74,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Cuộc cách mạng công nghiệp 4.0 được đặc trưng bởi sự hội tụ của các công nghệ nào?",
+      "correctAnswer": "Công nghệ kỹ thuật số, vật lý và sinh học",
+      "wrongAnswers": [
+        "Chỉ công nghệ hơi nước và cơ khí",
+        "Chỉ công nghệ điện và sản xuất hàng loạt",
+        "Chỉ công nghệ thông tin và tự động hóa"
+      ],
+      "pinpoint": "Trang 95: Industry 4.0 marks the fourth industrial revolution..."
+    },
+    {
+      "stt": 75,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Một hacker giành được quyền truy cập vào một mạng và âm thầm ẩn náu trong một thời gian dài để thu thập dữ liệu. Đây là đặc điểm của loại tấn công nào?",
+      "correctAnswer": "Advanced Persistent Threat (APT)",
+      "wrongAnswers": [
+        "Denial-of-Service (DoS)",
+        "Phishing",
+        "Man-in-the-Middle (MITM)"
+      ],
+      "pinpoint": "Trang 90: Định nghĩa về Advanced Persistent Threat (APT)."
+    },
+    {
+      "stt": 76,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Kiến trúc an ninh 'Zero Trust' hoạt động dựa trên nguyên tắc cơ bản nào?",
+      "correctAnswer": "Không bao giờ tin tưởng, luôn xác minh. Mọi yêu cầu truy cập đều phải được xác thực.",
+      "wrongAnswers": [
+        "Tin tưởng tất cả các thiết bị bên trong mạng nội bộ.",
+        "Chỉ cần xác thực người dùng một lần khi họ đăng nhập.",
+        "Tường lửa là đủ để bảo vệ mạng."
+      ],
+      "pinpoint": "Trang 91: Key Cybersecurity Domains - Zero Trust Architecture."
+    },
+    {
+      "stt": 77,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Công ty A muốn tạo một bản sao ảo (virtual replica) của dây chuyền sản xuất để chạy các mô phỏng và dự đoán lỗi trước khi chúng xảy ra trong thế giới thực. Họ nên sử dụng công nghệ nào?",
+      "correctAnswer": "Digital Twin (Bản sao số)",
+      "wrongAnswers": [
+        "Augmented Reality (AR)",
+        "Virtual Reality (VR)",
+        "Blockchain"
+      ],
+      "pinpoint": "Trang 95: Định nghĩa về Digital Twins."
+    },
+    {
+      "stt": 78,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Một quản trị viên mạng nhận thấy lưu lượng truy cập đến máy chủ web của công ty tăng đột biến bất thường từ hàng ngàn địa chỉ IP khác nhau, khiến máy chủ ngừng hoạt động. Đây là triệu chứng của cuộc tấn công nào?",
+      "correctAnswer": "Distributed Denial-of-Service (DDoS)",
+      "wrongAnswers": [
+        "SQL Injection",
+        "Cross-Site Scripting (XSS)",
+        "Brute Force Attack"
+      ],
+      "pinpoint": "Trang 90: Định nghĩa về Denial of Service Attack."
+    },
+    {
+      "stt": 79,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Lợi ích chính của việc sử dụng 'Edge Computing' (Điện toán biên) so với 'Cloud Computing' (Điện toán đám mây) là gì?",
+      "correctAnswer": "Giảm độ trễ và xử lý dữ liệu gần nguồn hơn.",
+      "wrongAnswers": [
+        "Cung cấp khả năng lưu trữ vô hạn.",
+        "Rẻ hơn trong mọi trường hợp.",
+        "Bảo mật cao hơn một cách tuyệt đối."
+      ],
+      "pinpoint": "Trang 95: Cloud and Edge Computing."
+    },
+    {
+      "stt": 80,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Một tổ chức tài chính sử dụng AI để phân tích các giao dịch và gắn cờ các hoạt động đáng ngờ có thể là gian lận. Đây là một ứng dụng của lĩnh vực con nào trong AI?",
+      "correctAnswer": "Machine Learning (Học máy)",
+      "wrongAnswers": [
+        "Natural Language Processing (Xử lý ngôn ngữ tự nhiên)",
+        "Computer Vision (Thị giác máy tính)",
+        "Robotics"
+      ],
+      "pinpoint": "Trang 87: Định nghĩa về Machine Learning (ML)."
+    },
+    {
+      "stt": 131,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Dễ",
+      "question": "Lĩnh vực khoa học máy tính tập trung vào việc tạo ra các hệ thống mô phỏng trí thông minh của con người được gọi là gì?",
+      "correctAnswer": "Artificial Intelligence (AI)",
+      "wrongAnswers": [
+        "Machine Learning (ML)",
+        "Deep Learning",
+        "Data Science"
+      ],
+      "pinpoint": "Trang 86: What Is Artificial Intelligence?"
+    },
+    {
+      "stt": 132,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Siri và Alexa là ví dụ về loại trí tuệ nhân tạo nào?",
+      "correctAnswer": "Artificial Narrow Intelligence (ANI)",
+      "wrongAnswers": [
+        "Artificial General Intelligence (AGI)",
+        "Artificial Superintelligence (ASI)",
+        "Machine Learning"
+      ],
+      "pinpoint": "Trang 87: Phân loại AI."
+    },
+    {
+      "stt": 133,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Trong học máy, việc huấn luyện một mô hình trên các cặp đầu vào-đầu ra được gắn nhãn được gọi là gì?",
+      "correctAnswer": "Supervised Learning (Học có giám sát)",
+      "wrongAnswers": [
+        "Unsupervised Learning (Học không giám sát)",
+        "Reinforcement Learning (Học tăng cường)",
+        "Semi-Supervised Learning (Học bán giám sát)"
+      ],
+      "pinpoint": "Trang 87: Machine Learning (ML)."
+    },
+    {
+      "stt": 134,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Dễ",
+      "question": "Các chiến lược, công nghệ và quy trình được thiết kế để bảo vệ máy tính và mạng khỏi truy cập trái phép được gọi là gì?",
+      "correctAnswer": "Cybersecurity (An ninh mạng)",
+      "wrongAnswers": [
+        "Cryptography",
+        "Network Administration",
+        "Data Privacy"
+      ],
+      "pinpoint": "Trang 89: Định nghĩa về Cybersecurity."
+    },
+    {
+      "stt": 135,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Một cuộc tấn công trong đó kẻ tấn công bí mật chặn và có thể thay đổi giao tiếp giữa hai bên được gọi là gì?",
+      "correctAnswer": "Man-in-the-Middle (MITM) attack",
+      "wrongAnswers": [
+        "Phishing attack",
+        "Denial-of-Service (DoS) attack",
+        "SQL Injection attack"
+      ],
+      "pinpoint": "Trang 90: Types of Cyber Threats."
+    },
+    {
+      "stt": 136,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Việc sử dụng các biện pháp lừa dối để thao túng mọi người tiết lộ thông tin bí mật được gọi là gì?",
+      "correctAnswer": "Social Engineering (Kỹ thuật xã hội)",
+      "wrongAnswers": [
+        "Phishing",
+        "Spoofing",
+        "Credential Theft"
+      ],
+      "pinpoint": "Trang 90: Types of Cyber Threats - Social Engineering."
+    },
+    {
+      "stt": 137,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Nguyên tắc nào sau đây là một phần của Green IT (CNTT Xanh)?",
+      "correctAnswer": "Kéo dài vòng đời phần cứng và tái chế thiết bị.",
+      "wrongAnswers": [
+        "Luôn sử dụng phần cứng mới nhất và mạnh nhất.",
+        "Để máy tính chạy 24/7 để tiện truy cập.",
+        "In tất cả các tài liệu để lưu trữ."
+      ],
+      "pinpoint": "Trang 92: Principles of effective Green IT."
+    },
+    {
+      "stt": 138,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Dễ",
+      "question": "Internet of Things (IoT) đề cập đến điều gì?",
+      "correctAnswer": "Hàng tỷ đối tượng vật lý được kết nối với internet, thu thập và chia sẻ dữ liệu.",
+      "wrongAnswers": [
+        "Một mạng xã hội dành cho các thiết bị.",
+        "Một tiêu chuẩn mới cho Wi-Fi.",
+        "Một loại tiền điện tử."
+      ],
+      "pinpoint": "Trang 95: Industry 4.0 - Internet of Things (IoT)."
+    },
+    {
+      "stt": 139,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Công nghệ nào cung cấp sổ cái phi tập trung, an toàn cho việc ghi lại các giao dịch, thường được sử dụng trong chuỗi cung ứng?",
+      "correctAnswer": "Blockchain",
+      "wrongAnswers": [
+        "Data Warehouse",
+        "ERP System",
+        "Artificial Intelligence"
+      ],
+      "pinpoint": "Trang 96: Định nghĩa về Blockchain."
+    },
+    {
+      "stt": 175,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Lĩnh vực con nào của AI cho phép máy móc đọc, hiểu và tạo ra ngôn ngữ của con người?",
+      "correctAnswer": "Natural Language Processing (NLP)",
+      "wrongAnswers": [
+        "Computer Vision",
+        "Machine Learning",
+        "Robotics"
+      ],
+      "pinpoint": "Trang 88: Định nghĩa về NLP."
+    },
+    {
+      "stt": 176,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Một ngân hàng sử dụng AI để phát hiện gian lận thẻ tín dụng. Đây là một ứng dụng của AI trong lĩnh vực nào?",
+      "correctAnswer": "Finance (Tài chính)",
+      "wrongAnswers": [
+        "Education (Giáo dục)",
+        "Healthcare (Y tế)",
+        "Manufacturing (Sản xuất)"
+      ],
+      "pinpoint": "Trang 89: Các ứng dụng của AI."
+    },
+    {
+      "stt": 177,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Phần mềm độc hại mã hóa các tệp và yêu cầu thanh toán để giải mã được gọi là gì?",
+      "correctAnswer": "Ransomware",
+      "wrongAnswers": [
+        "Spyware",
+        "Adware",
+        "Trojan horse"
+      ],
+      "pinpoint": "Trang 90: Types of Cyber Threats."
+    },
+    {
+      "stt": 178,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Một cuộc tấn công khai thác các lỗ hổng trong quá trình xác thực đầu vào của ứng dụng web bằng cách chèn các truy vấn SQL độc hại được gọi là gì?",
+      "correctAnswer": "SQL Injection Attack",
+      "wrongAnswers": [
+        "Cross-Site Scripting (XSS)",
+        "Denial-of-Service (DoS)",
+        "Man-in-the-Middle (MITM)"
+      ],
+      "pinpoint": "Trang 91: Types of Cyber Threats."
+    },
+    {
+      "stt": 189,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Việc giảm thiểu tài nguyên vật lý bằng cách chạy nhiều máy ảo trên một máy chủ vật lý duy nhất là một nguyên tắc của lĩnh vực nào?",
+      "correctAnswer": "Green IT (CNTT Xanh)",
+      "wrongAnswers": [
+        "Cybersecurity",
+        "Artificial Intelligence",
+        "Digital Transformation"
+      ],
+      "pinpoint": "Trang 92: Principles of effective Green IT - Virtualization."
+    },
+    {
+      "stt": 200,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Một hệ thống AI có khả năng thông minh tương đương con người trong một loạt các nhiệm vụ được gọi là gì?",
+      "correctAnswer": "Artificial General Intelligence (AGI)",
+      "wrongAnswers": [
+        "Artificial Narrow Intelligence (ANI)",
+        "Artificial Superintelligence (ASI)",
+        "Deep Learning"
+      ],
+      "pinpoint": "Trang 87: Phân loại AI."
+    },
+    {
+      "stt": 211,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Một bệnh viện sử dụng AI để phân tích hình ảnh MRI và X-quang để hỗ trợ chẩn đoán. Đây là một ứng dụng của lĩnh vực con nào của AI?",
+      "correctAnswer": "Computer Vision (Thị giác máy tính)",
+      "wrongAnswers": [
+        "Natural Language Processing (NLP)",
+        "Robotics",
+        "Reinforcement Learning"
+      ],
+      "pinpoint": "Trang 88: Định nghĩa về Computer Vision và ứng dụng trong Healthcare."
+    },
+    {
+      "stt": 222,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa 'Augmented Reality' (AR) và 'Virtual Reality' (VR) là gì?",
+      "correctAnswer": "AR phủ thông tin kỹ thuật số lên thế giới thực, trong khi VR tạo ra một môi trường hoàn toàn ảo.",
+      "wrongAnswers": [
+        "VR là phiên bản nâng cấp của AR.",
+        "AR chỉ dành cho điện thoại, VR dành cho máy tính.",
+        "Chúng là hai thuật ngữ đồng nghĩa."
+      ],
+      "pinpoint": "Trang 96: Augmented Reality (AR) và kiến thức chung về VR."
+    },
+    {
+      "stt": 252,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Hệ thống học máy nào được dạy để đưa ra một chuỗi các quyết định bằng cách thưởng cho các hành vi mong muốn và phạt các hành vi không mong muốn?",
+      "correctAnswer": "Reinforcement Learning (Học tăng cường)",
+      "wrongAnswers": [
+        "Supervised Learning",
+        "Unsupervised Learning",
+        "Deep Learning"
+      ],
+      "pinpoint": "Trang 88: Định nghĩa về Reinforcement Learning."
+    },
+    {
+      "stt": 253,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Một công ty áp dụng GDPR (General Data Protection Regulation) để tuân thủ các quy định về lĩnh vực nào?",
+      "correctAnswer": "Bảo vệ dữ liệu và quyền riêng tư.",
+      "wrongAnswers": [
+        "An ninh mạng cho ngành tài chính.",
+        "Bảo mật thông tin y tế.",
+        "Chống phần mềm độc hại."
+      ],
+      "pinpoint": "Trang 91: Hot Trends and Best Practices - Cybersecurity Regulations."
+    },
+    {
+      "stt": 264,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Một nền tảng học tập sử dụng AI để cung cấp nội dung giáo dục phù hợp, tự động chấm điểm và phân tích dữ liệu hiệu suất của sinh viên là một ví dụ về ứng dụng AI trong lĩnh vực nào?",
+      "correctAnswer": "Education (Giáo dục)",
+      "wrongAnswers": [
+        "Finance (Tài chính)",
+        "Healthcare (Y tế)",
+        "Transportation (Giao thông)"
+      ],
+      "pinpoint": "Trang 89: Các ứng dụng của AI."
+    },
+    {
+      "stt": 275,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Một nhà máy sản xuất ô tô sử dụng robot trên dây chuyền lắp ráp. Đây là một ứng dụng của lĩnh vực con nào của AI?",
+      "correctAnswer": "Robotics and Autonomous Systems",
+      "wrongAnswers": [
+        "Natural Language Processing (NLP)",
+        "Computer Vision",
+        "Deep Learning"
+      ],
+      "pinpoint": "Trang 88: Robotics and Autonomous Systems."
+    },
+    {
+      "stt": 286,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Tại sao việc đào tạo nhận thức người dùng (User Awareness Training) lại quan trọng đối với an ninh mạng?",
+      "correctAnswer": "Vì hầu hết các vi phạm an ninh đều liên quan đến lỗi của con người (ví dụ: nhấp vào liên kết lừa đảo).",
+      "wrongAnswers": [
+        "Để dạy người dùng cách viết mã an toàn.",
+        "Để người dùng có thể tự cài đặt phần mềm chống virus.",
+        "Để người dùng có thể thiết kế tường lửa."
+      ],
+      "pinpoint": "Trang 91: Hot Trends and Best Practices - User Awareness Training."
+    },
+    {
+      "stt": 297,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Việc một chiếc xe tự lái quyết định cách phản ứng trong một tình huống giao thông phức tạp là một ứng dụng của loại học máy nào?",
+      "correctAnswer": "Reinforcement Learning (Học tăng cường)",
+      "wrongAnswers": [
+        "Supervised Learning",
+        "Unsupervised Learning",
+        "Semi-Supervised Learning"
+      ],
+      "pinpoint": "Trang 88: Hình 60 - Ví dụ về Reinforcement Learning."
+    },
+    {
+      "stt": 308,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Việc một chatbot hiểu và trả lời các câu hỏi của người dùng là một ứng dụng của lĩnh vực con nào của AI?",
+      "correctAnswer": "Natural Language Processing (NLP)",
+      "wrongAnswers": [
+        "Computer Vision",
+        "Reinforcement Learning",
+        "Supervised Learning"
+      ],
+      "pinpoint": "Trang 88: Định nghĩa về NLP."
+    },
+    {
+      "stt": 319,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Nguyên tắc nào sau đây KHÔNG phải là một nguyên tắc của Green IT?",
+      "correctAnswer": "Luôn sử dụng các thành phần mạnh nhất để có hiệu suất tối đa bất kể mức tiêu thụ điện năng.",
+      "wrongAnswers": [
+        "Sử dụng các CPU tiết kiệm điện năng.",
+        "Kéo dài tuổi thọ của thiết bị thông qua nâng cấp.",
+        "Sử dụng ảo hóa để giảm số lượng máy chủ vật lý."
+      ],
+      "pinpoint": "Trang 92: Principles of effective Green IT."
+    },
+    {
+      "stt": 330,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Việc sử dụng các thuật toán hiệu quả để giảm tải cho bộ xử lý và năng lượng là một phần của nguyên tắc nào?",
+      "correctAnswer": "Sustainable Software Development (Phát triển phần mềm bền vững)",
+      "wrongAnswers": [
+        "Cybersecurity Best Practices",
+        "AI Ethics",
+        "Data Protection"
+      ],
+      "pinpoint": "Trang 93: Sustainable Software Development."
+    },
+    {
+      "stt": 341,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Trung bình",
+      "question": "Trong bối cảnh an ninh mạng, IDS/IPS là viết tắt của cụm từ gì?",
+      "correctAnswer": "Intrusion Detection/Prevention Systems (Hệ thống phát hiện/phòng chống xâm nhập)",
+      "wrongAnswers": [
+        "Internet Data Security/Protocol Standard",
+        "Internal Device Shield/Protection System",
+        "Information Data Storage/Sharing"
+      ],
+      "pinpoint": "Trang 91: Key Cybersecurity Domains - Network Security."
+    },
+    {
+      "stt": 352,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Một công ty sử dụng các thuật toán máy học để phân tích khối lượng lớn nhật ký hệ thống nhằm phát hiện các cuộc tấn công mạng nhanh hơn con người. Đây là ví dụ về xu hướng nào?",
+      "correctAnswer": "AI-Driven Security",
+      "wrongAnswers": [
+        "Cloud Security",
+        "Zero Trust Architecture",
+        "Incident Response Planning"
+      ],
+      "pinpoint": "Trang 91: Hot Trends and Best Practices - AI-Driven Security."
+    },
+    {
+      "stt": 363,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Dễ",
+      "question": "Việc sử dụng các trung tâm dữ liệu dùng năng lượng tái tạo như năng lượng mặt trời hoặc gió là một phần của xu hướng nào?",
+      "correctAnswer": "Green Data Centers",
+      "wrongAnswers": [
+        "Cloud Computing",
+        "Edge Computing",
+        "AI-Driven Security"
+      ],
+      "pinpoint": "Trang 93: Green Data Centers."
+    },
+    {
+      "stt": 374,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Sự khác biệt giữa 'AI', 'Machine Learning' (ML), và 'Deep Learning' là gì?",
+      "correctAnswer": "AI là lĩnh vực rộng lớn, ML là một tập hợp con của AI, và Deep Learning là một tập hợp con của ML.",
+      "wrongAnswers": [
+        "Chúng là ba thuật ngữ hoàn toàn khác nhau không liên quan.",
+        "ML là lĩnh vực rộng nhất.",
+        "Deep Learning là một đối thủ cạnh tranh của AI."
+      ],
+      "pinpoint": "Trang 87-88: Mối quan hệ giữa AI, ML, và Deep Learning."
+    },
+    {
+      "stt": 385,
+      "chapter": "Hot Topics",
+      "chapterKey": "hot-topics",
+      "session": "Hot Topics",
+      "difficulty": "Khó",
+      "question": "Một trong những thách thức lớn nhất của việc áp dụng Chuyển đổi số và Công nghiệp 4.0 là gì?",
+      "correctAnswer": "Workforce Upskilling (Nâng cao kỹ năng cho lực lượng lao động)",
+      "wrongAnswers": [
+        "Thiếu hụt phần cứng máy tính.",
+        "Tốc độ Internet chậm.",
+        "Chi phí phần mềm quá cao."
+      ],
+      "pinpoint": "Trang 96: Challenges and Opportunities."
+    }
+  ]
+}

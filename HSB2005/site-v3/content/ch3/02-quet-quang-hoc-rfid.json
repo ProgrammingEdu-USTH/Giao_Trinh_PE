@@ -1,0 +1,137 @@
+{
+  "id": "ch3/02-quet-quang-hoc-rfid",
+  "chapter": "ch3",
+  "chapterTitle": "Chương 3: Đầu vào và Đầu ra",
+  "lessonNumber": 2,
+  "title": "Đầu đọc quang học, thẻ từ và RFID",
+  "subtitle": "Scanner vs reader, mã vạch laser, MICR, RFID và sinh trắc học",
+  "estimatedMinutes": 6,
+  "coveredStts": [89, 90, 192, 214, 289, 300, 322, 344, 366, 377],
+  "questionsSource": "content/questions-ch3.json",
+  "nextLessonId": "ch3/03-hien-thi-in-va-am-thanh",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 3 · BÀI 2/3",
+      "title": "Quét mã vạch, thẻ từ và chip không dây",
+      "body": "Thu ngân không cần gõ tay từng mã hàng. Các đầu đọc tự động đọc tia laser, mực từ, sóng radio hay vân tay trong chớp mắt.",
+      "rigId": "ch3-scanner-rig"
+    },
+    {
+      "id": "concept-optical",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Máy quét quang học và Đầu đọc quang học",
+      "body": "Optical scanner chuyển toàn bộ trang tài liệu thành hình ảnh số. Optical reader đọc các ký tự, dấu hoặc mã cụ thể (như đầu đọc mã vạch dùng tia laser).",
+      "termReveal": {
+        "label": "Đọc mã vạch tại quầy thu ngân",
+        "term": "Bar Code Reader (Optical Reader)",
+        "note": "Chiếu tia laser (laser beams) lên các vạch đậm nhạt để đọc mã sản phẩm."
+      }
+    },
+    {
+      "id": "concept-rfid-micr",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "RFID, thẻ từ, MICR, Terminal và Sinh trắc học",
+      "body": "RFID dùng sóng radio đọc thẻ gắn trên vật thể. Thẻ từ dùng cho ngân hàng; MICR đọc mực từ; sinh trắc học nhận diện vân tay.",
+      "termReveal": {
+        "label": "Máy trạm kết nối máy chủ",
+        "term": "Terminal",
+        "note": "Máy tính có năng lực xử lý hạn chế, gửi dữ liệu và nhận thông tin từ máy chủ."
+      }
+    },
+    {
+      "id": "sort-readers",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI CÔNG NGHỆ",
+      "title": "Mỗi đầu đọc dùng công nghệ gì?",
+      "instruction": "Chạm từng thiết bị rồi chọn đúng công nghệ nền.",
+      "columns": [
+        { "id": "opt", "label": "Quang học / Laser" },
+        { "id": "mag", "label": "Từ tính / Sóng Radio" }
+      ],
+      "items": [
+        { "id": "r1", "label": "Bar code reader (Mã vạch)", "colId": "opt", "feedback": "Dùng tia laser đọc vạch sản phẩm, là một loại Optical Reader." },
+        { "id": "r2", "label": "RFID reader", "colId": "mag", "feedback": "Dùng tín hiệu sóng radio giao tiếp với thẻ gắn trên vật thể." },
+        { "id": "r3", "label": "MICR reader", "colId": "mag", "feedback": "Đọc các ký tự in bằng mực từ hóa, thường dùng cho séc ngân hàng." },
+        { "id": "r4", "label": "Optical scanner", "colId": "opt", "feedback": "Quét quang học chuyển cả trang giấy thành tập tin hình ảnh." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Cốt lõi Bài 2",
+      "keyIdea": "Nhập liệu tự động chọn đúng cảm biến: laser cho mã vạch, từ tính cho thẻ ngân hàng/MICR, radio cho RFID và sinh trắc học cho danh tính.",
+      "mantra": "Quét, đọc, xác thực.",
+      "points": [
+        "Optical scanner quét cả trang thành ảnh; Optical reader (như bar code reader dùng laser) đọc mã cụ thể.",
+        "MICR đọc mực từ hóa; Magnetic stripe reader đọc thẻ tín dụng/ngân hàng; RFID dùng sóng radio.",
+        "Terminal là máy xử lý hạn chế nối máy chủ; Biometrics xác thực bằng đặc điểm cơ thể như vân tay."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 3",
+      "title": "10 câu Đầu đọc tự động",
+      "questionStts": [289, 366, 214, 300, 322, 192, 344, 89, 90, 377],
+      "customExplanations": {
+        "89": {
+          "whyRight": "RFID (Radio Frequency Identification) dùng tín hiệu radio giao tiếp với thẻ gắn trên vật thể.",
+          "distractors": "MICR đọc mực từ, OCR nhận diện chữ quang học, Bar Code dùng tia laser."
+        },
+        "90": {
+          "whyRight": "Terminal là máy tính xử lý hạn chế dùng gửi dữ liệu và nhận thông tin từ máy chủ.",
+          "distractors": "Workstation và Server xử lý mạnh độc lập; Thin client không phải đáp án định nghĩa này."
+        },
+        "192": {
+          "whyRight": "Đầu đọc MICR thiết kế chuyên để đọc văn bản in bằng mực từ hóa (như séc).",
+          "distractors": "Nó không đọc chữ viết tay thường, mã vạch sản phẩm hay dấu vân tay."
+        },
+        "214": {
+          "whyRight": "Bar code reader (đầu đọc mã vạch) là ví dụ điển hình của đầu đọc quang học.",
+          "distractors": "Thẻ từ và MICR dùng từ tính; Biometric scanner đọc đặc điểm sinh học."
+        },
+        "289": {
+          "whyRight": "Optical scanner chuyển cả tài liệu thành ảnh; Optical reader đọc ký tự, dấu hay mã cụ thể.",
+          "distractors": "Hai thiết bị khác mục đích, không phân biệt theo kích thước hay màu đen trắng."
+        },
+        "300": {
+          "whyRight": "Thiết bị thu ngân dùng quét mã vạch sản phẩm là Bar Code Reader (thuộc Optical Reader).",
+          "distractors": "Optical Scanner chụp cả trang; MICR đọc mực từ; RFID dùng sóng radio."
+        },
+        "322": {
+          "whyRight": "Máy quét mã vạch chiếu tia laze (laser beams) để đọc độ rộng các vạch mã.",
+          "distractors": "Sóng radio thuộc RFID, mực từ thuộc MICR, còn hồng ngoại không dùng cho mã vạch chuẩn."
+        },
+        "344": {
+          "whyRight": "Đầu đọc thẻ từ đọc dữ liệu ghi trên dải từ mặt sau thẻ tín dụng và thẻ ngân hàng.",
+          "distractors": "Hộ chiếu dùng chip sinh trắc học; sản phẩm dùng mã vạch; sách thường dùng mã vạch/RFID."
+        },
+        "366": {
+          "whyRight": "Optical Reader đọc ký tự, dấu và mã từ tài liệu in rồi chuyển thành dữ liệu số.",
+          "distractors": "Optical Scanner chụp thành ảnh; Digital Camera chụp hình; Biometric đọc vân tay/mống mắt."
+        },
+        "377": {
+          "whyRight": "Mở khóa điện thoại bằng vân tay dựa trên đặc điểm sinh học riêng, tức sinh trắc học.",
+          "distractors": "Thẻ từ và chìa khóa là vật mang theo; mật khẩu là thông tin bạn nhớ."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 đầu đọc chuyên dụng",
+      "instruction": "Chạm công nghệ rồi chạm đúng công dụng.",
+      "pairs": [
+        { "id": "p1", "term": "RFID", "meaning": "Dùng sóng radio đọc thẻ gắn vật thể" },
+        { "id": "p2", "term": "MICR", "meaning": "Đọc ký tự in bằng mực từ hóa" },
+        { "id": "p3", "term": "Bar code reader", "meaning": "Đầu đọc quang học dùng tia laze" }
+      ]
+    }
+  ]
+}

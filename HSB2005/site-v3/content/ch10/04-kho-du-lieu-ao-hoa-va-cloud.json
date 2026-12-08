@@ -1,0 +1,145 @@
+{
+  "id": "ch10/04-kho-du-lieu-ao-hoa-va-cloud",
+  "chapter": "ch10",
+  "chapterTitle": "Chương 10: Điện toán doanh nghiệp",
+  "lessonNumber": 4,
+  "title": "Kho dữ liệu, ảo hóa và đám mây",
+  "subtitle": "Data warehouse, Extranet, VPN, Virtualization, Cloud IaaS và Grid",
+  "estimatedMinutes": 6,
+  "coveredStts": [42, 43, 44, 66, 69, 73, 251, 274, 351, 384],
+  "questionsSource": "content/questions-ch10.json",
+  "nextLessonId": "ch11/01-thap-phan-va-nhi-phan",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 10 · BÀI 4/4",
+      "title": "Bán hàng dịp lễ tăng gấp 5 lần, máy chủ chịu sao nổi?",
+      "body": "Thay vì mua thêm cả tủ máy chủ rồi để trống 11 tháng, công ty gộp tài nguyên ảo hóa và thuê thêm hạ tầng đám mây trong vài phút.",
+      "rigId": "ch10-cloud-rack"
+    },
+    {
+      "id": "concept-warehouse-extranet",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/3",
+      "title": "Kho dữ liệu để phân tích, Extranet và VPN để kết nối ngoài",
+      "body": "CSDL giao dịch lo bán hàng từng giây, còn Kho dữ liệu (Data warehouse) gom dữ liệu lịch sử và hiện tại để phân tích và lập báo cáo.",
+      "termReveal": {
+        "label": "Mở cửa có kiểm soát",
+        "term": "Extranet & VPN",
+        "note": "Extranet cho khách hàng hoặc nhà cung cấp vào một phần intranet (như xem tồn kho). VPN tạo đường hầm mã hóa an toàn qua Internet công cộng."
+      }
+    },
+    {
+      "id": "concept-virt-cloud-grid",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/3",
+      "title": "Ảo hóa, Đám mây và Điện toán lưới",
+      "body": "Ảo hóa (Virtualization) chia sẻ hoặc gộp máy chủ và lưu trữ. Điện toán đám mây (Cloud computing) cấp tài nguyên tính toán qua Internet theo nhu cầu.",
+      "termReveal": {
+        "label": "Gộp sức mạnh nhiều máy",
+        "term": "Grid Computing & Digital Transformation",
+        "note": "Grid computing nối nhiều máy chủ và PC thành một máy tính lớn. Chuyển đổi số (Digital Transformation) dùng công nghệ mới đổi hẳn cách tạo giá trị."
+      }
+    },
+    {
+      "id": "concept-iaas",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 3/3",
+      "title": "Thuê hạ tầng đám mây IaaS: ai lo phần nào?",
+      "body": "Khi thuê IaaS (Infrastructure as a Service), nhà cung cấp lo điện, làm mát, máy chủ vật lý và mạng. Doanh nghiệp tự cài và quản lý hệ điều hành cùng ứng dụng.",
+      "optionalDeepDive": {
+        "title": "Nhớ nhanh 3 mức Cloud",
+        "body": "IaaS thuê hạ tầng (khách lo HĐH và ứng dụng); PaaS thuê nền tảng (khách lo mã ứng dụng); SaaS thuê phần mềm dùng ngay qua trình duyệt."
+      }
+    },
+    {
+      "id": "predict-extranet",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Cho nhà cung cấp xem tồn kho bằng cách nào?",
+      "prompt": "Công ty muốn đối tác cung ứng kiểm tra lượng hàng tồn trong một phần mạng nội bộ (intranet) với quyền hạn chế. Nên triển khai gì?",
+      "options": [
+        { "id": "a", "label": "Extranet", "feedback": "Đúng. Extranet mở quyền truy cập có giới hạn vào một phần intranet cho đối tác hoặc khách hàng." },
+        { "id": "b", "label": "Internet công cộng không giới hạn", "feedback": "Sai. Đưa tồn kho nội bộ ra Internet mở sẽ làm lộ dữ liệu kinh doanh." },
+        { "id": "c", "label": "Grid computing", "feedback": "Sai. Grid dùng để gộp sức tính toán nhiều máy, không dùng cấp quyền xem intranet." }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Điểm nhớ Bài 4",
+      "keyIdea": "Hạ tầng doanh nghiệp hiện đại tách kho phân tích khỏi CSDL giao dịch, nối đối tác qua Extranet và VPN, và mở rộng linh hoạt bằng ảo hóa, Cloud và Grid.",
+      "mantra": "Kho phân tích, hầm mã hóa, hạ tầng linh hoạt.",
+      "points": [
+        "Data warehouse tối ưu phân tích lịch sử và báo cáo; CSDL giao dịch tối ưu tác vụ hằng ngày.",
+        "Extranet mở một phần intranet cho đối tác; VPN tạo kết nối mã hóa qua Internet.",
+        "Virtualization gộp tài nguyên; Cloud IaaS để khách tự quản lý HĐH và ứng dụng; Grid ghép nhiều máy thành một; Chuyển đổi số thay đổi cách vận hành."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 10",
+      "title": "10 câu từ ngân hàng Chương 10",
+      "questionStts": [42, 274, 69, 351, 66, 43, 44, 73, 251, 384],
+      "customExplanations": {
+        "42": {
+          "whyRight": "Kho dữ liệu (Data warehouse) là CSDL khổng lồ lưu trữ dữ liệu để phân tích lịch sử và hiện tại.",
+          "distractors": "Data mart chỉ là kho nhỏ theo phòng; CSDL hoạt động phục vụ ghi chép thường ngày."
+        },
+        "43": {
+          "whyRight": "Ảo hóa (Virtualization) chia sẻ hoặc gộp tài nguyên máy tính như máy chủ và lưu trữ.",
+          "distractors": "Automation là tự động hóa, Integration là tích hợp, Standardization là chuẩn hóa."
+        },
+        "44": {
+          "whyRight": "Điện toán đám mây (Cloud computing) cung cấp tài nguyên điện toán cho người dùng qua Internet.",
+          "distractors": "Grid ghép nhiều máy tính trong mạng; Distributed chỉ hệ thống xử lý phân tán."
+        },
+        "66": {
+          "whyRight": "VPN tạo một đường kết nối an toàn, được mã hóa chạy qua mạng công cộng như Internet.",
+          "distractors": "VPN không tăng tốc đường truyền, không phải trình chặn quảng cáo hay quản lý LAN."
+        },
+        "69": {
+          "whyRight": "Extranet cho phép nhà cung cấp truy cập hạn chế vào một phần intranet của công ty.",
+          "distractors": "Internet mở cho mọi người; VPN chỉ là đường hầm mã hóa kết nối từ xa."
+        },
+        "73": {
+          "whyRight": "Với mô hình Cloud IaaS, khách hàng tự quản lý hệ điều hành và các ứng dụng chạy trên đó.",
+          "distractors": "Máy chủ vật lý, mạng, điện và làm mát trung tâm dữ liệu thuộc trách nhiệm nhà cung cấp."
+        },
+        "251": {
+          "whyRight": "Grid computing kết hợp nhiều máy chủ và PC trên mạng để chạy như một máy tính lớn.",
+          "distractors": "Cloud bán dịch vụ qua Internet; Virtualization chia sẻ tài nguyên trên phần cứng."
+        },
+        "274": {
+          "whyRight": "Kho dữ liệu tối ưu cho phân tích và báo cáo, còn CSDL giao dịch tối ưu cho vận hành hằng ngày.",
+          "distractors": "Kho dữ liệu thường lớn hơn nhiều và lưu cả dữ liệu lịch sử dài hạn."
+        },
+        "351": {
+          "whyRight": "Extranet là phần mạng cho phép khách hàng hoặc nhà cung cấp truy cập vào một phần intranet.",
+          "distractors": "Firewall lọc gói tin, Portal là cổng trang web, VPN tạo đường hầm mã hóa."
+        },
+        "384": {
+          "whyRight": "Chuyển đổi số (Digital Transformation) dùng công nghệ mới đổi cơ bản cách vận hành và tạo giá trị.",
+          "distractors": "BPA chỉ tự động hóa bước lẻ; ERP là phần mềm quản trị; Grid là mô hình tính toán."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 4 khái niệm hạ tầng",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng định nghĩa.",
+      "pairs": [
+        { "id": "p1", "term": "Data Warehouse", "meaning": "Kho lưu dữ liệu tối ưu cho phân tích, báo cáo" },
+        { "id": "p2", "term": "Extranet", "meaning": "Mở một phần intranet cho đối tác, khách hàng" },
+        { "id": "p3", "term": "VPN", "meaning": "Kết nối mã hóa an toàn qua Internet công cộng" },
+        { "id": "p4", "term": "Grid Computing", "meaning": "Gộp nhiều máy trên mạng thành một máy lớn" }
+      ]
+    }
+  ]
+}

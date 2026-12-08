@@ -1,0 +1,133 @@
+{
+  "id": "ch3/03-hien-thi-in-va-am-thanh",
+  "chapter": "ch3",
+  "chapterTitle": "Chương 3: Đầu vào và Đầu ra",
+  "lessonNumber": 3,
+  "title": "Thiết bị đầu ra",
+  "subtitle": "Màn hình LCD, máy in ảnh, loa, máy chiếu và bảng tương tác",
+  "estimatedMinutes": 5,
+  "coveredStts": [14, 15, 148, 149, 230, 278, 311, 333, 355],
+  "questionsSource": "content/questions-ch3.json",
+  "nextLessonId": "ch4/01-ban-quyen-va-hinh-thuc",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 3 · BÀI 3/3",
+      "title": "Biến dữ liệu đã xử lý thành thứ bạn thấy và nghe",
+      "body": "Dữ liệu đã xử lý thành dạng hữu ích gọi là Thông tin (Information). Thiết bị đầu ra đưa thông tin đó lên màn hình, giấy in hoặc loa.",
+      "rigId": "ch3-output-rig"
+    },
+    {
+      "id": "concept-display",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Hiển thị trực quan, máy chiếu và bảng tương tác",
+      "body": "Display device hiển thị văn bản, đồ họa và video trực quan; màn hình LCD tạo ảnh bằng tinh thể lỏng (liquid crystal).",
+      "termReveal": {
+        "label": "Trình chiếu phòng học",
+        "term": "Data Projector & Interactive Whiteboard",
+        "note": "Máy chiếu chiếu màn hình lên phông lớn; bảng tương tác là bảng trắng cảm ứng hiển thị từ máy tính."
+      }
+    },
+    {
+      "id": "concept-print-audio",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "Máy in vật lý và thiết bị xuất âm thanh",
+      "body": "Máy in xuất chữ, hình ra giấy; Photo printer cho ảnh chất lượng phòng lab. Loa và tai nghe là thiết bị xuất âm thanh.",
+      "termReveal": {
+        "label": "Đầu ra âm thanh",
+        "term": "Audio output device",
+        "note": "Tạo ra nhạc, lời nói hoặc tiếng bíp (ví dụ: loa, tai nghe, earbuds)."
+      }
+    },
+    {
+      "id": "sort-output",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI ĐẦU RA",
+      "title": "Nhìn, cầm trên giấy hay nghe?",
+      "instruction": "Chạm từng thiết bị rồi chọn đúng nhóm đầu ra.",
+      "columns": [
+        { "id": "vis", "label": "Hiển thị trực quan" },
+        { "id": "phy", "label": "Bản in / Âm thanh" }
+      ],
+      "items": [
+        { "id": "o1", "label": "LCD monitor (Tinh thể lỏng)", "colId": "vis", "feedback": "Thiết bị hiển thị dùng công nghệ tinh thể lỏng (liquid crystal)." },
+        { "id": "o2", "label": "Photo printer", "colId": "phy", "feedback": "In hình ảnh chất lượng phòng thí nghiệm ảnh lên giấy." },
+        { "id": "o3", "label": "Data projector & Bảng tương tác", "colId": "vis", "feedback": "Chiếu hoặc hiển thị hình ảnh cảm ứng lớn cho nhiều người xem." },
+        { "id": "o4", "label": "Loa (Audio output device)", "colId": "phy", "feedback": "Phát nhạc, lời nói và âm báo cho người dùng nghe." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT CHƯƠNG 3",
+      "title": "Cốt lõi Bài 3",
+      "keyIdea": "Thiết bị đầu ra chuyển thông tin đã xử lý thành hình ảnh (LCD, máy chiếu, bảng tương tác), bản in giấy (máy in ảnh) hoặc âm thanh (loa).",
+      "mantra": "Hiện, in, phát tiếng.",
+      "points": [
+        "Information là dữ liệu đã xử lý hữu ích; Display device truyền tải trực quan.",
+        "LCD monitor dùng tinh thể lỏng; Data projector chiếu màn hình; Interactive whiteboard là bảng cảm ứng.",
+        "Printer xuất ra giấy; Photo printer đạt chất lượng lab ảnh; Audio output device phát âm thanh."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 3",
+      "title": "9 câu Thiết bị đầu ra",
+      "questionStts": [14, 355, 230, 333, 15, 148, 311, 278, 149],
+      "customExplanations": {
+        "14": {
+          "whyRight": "Thông tin (Information) là dữ liệu đã được xử lý thành dạng hữu ích.",
+          "distractors": "Raw data là dữ liệu thô, Input là dữ liệu nhập vào, Instruction là câu lệnh."
+        },
+        "15": {
+          "whyRight": "Máy in (Printer) tạo văn bản và đồ họa trên phương tiện vật lý như giấy.",
+          "distractors": "Màn hình và máy chiếu chỉ hiển thị ánh sáng; loa chỉ phát âm thanh."
+        },
+        "148": {
+          "whyRight": "Photo printer (Máy in ảnh) chuyên tạo ra ảnh chất lượng phòng thí nghiệm ảnh.",
+          "distractors": "Máy in laser, máy in kim và máy in dòng ưu tiên tốc độ in chữ văn phòng."
+        },
+        "149": {
+          "whyRight": "Interactive whiteboard là bảng trắng cảm ứng hiển thị hình ảnh từ máy tính nối kèm.",
+          "distractors": "Data projector chỉ chiếu hình, LCD monitor là màn hình bàn, Touch screen chung chung."
+        },
+        "230": {
+          "whyRight": "LCD monitor là màn hình để bàn sử dụng tinh thể lỏng để tạo hình ảnh.",
+          "distractors": "CRT dùng ống tia âm cực, Plasma dùng khí phát sáng; LCD là định nghĩa gốc trong sách."
+        },
+        "278": {
+          "whyRight": "Data projector chiếu văn bản và hình ảnh từ màn hình máy tính lên màn chiếu lớn.",
+          "distractors": "Interactive whiteboard là bảng cảm ứng, Overhead projector dùng phim trong suốt."
+        },
+        "311": {
+          "whyRight": "Audio output device (như loa) tạo âm thanh gồm nhạc, lời nói hoặc tiếng bíp.",
+          "distractors": "Display hiển thị hình, Printer in giấy, còn Microphone là thiết bị thu âm đầu vào."
+        },
+        "333": {
+          "whyRight": "Màn hình LCD sử dụng công nghệ tinh thể lỏng (Liquid crystal) để tạo hình ảnh.",
+          "distractors": "CRT, Plasma và OLED là ba công nghệ hiển thị khác với tinh thể lỏng."
+        },
+        "355": {
+          "whyRight": "Display device truyền tải văn bản, đồ họa và video một cách trực quan.",
+          "distractors": "Printer xuất bản in giấy, Speaker phát âm thanh, Scanner là thiết bị nhập."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 thiết bị đầu ra",
+      "instruction": "Chạm thiết bị rồi chạm đúng đặc điểm.",
+      "pairs": [
+        { "id": "p1", "term": "LCD monitor", "meaning": "Tạo hình bằng tinh thể lỏng" },
+        { "id": "p2", "term": "Photo printer", "meaning": "In ảnh chất lượng phòng thí nghiệm" },
+        { "id": "p3", "term": "Data projector", "meaning": "Chiếu nội dung lên màn hình lớn" }
+      ]
+    }
+  ]
+}

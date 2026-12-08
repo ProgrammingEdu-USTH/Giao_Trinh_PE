@@ -1,0 +1,249 @@
+{
+  "id": "ch8/04-quyen-rieng-tu-va-ban-quyen",
+  "chapter": "ch8",
+  "chapterTitle": "Chương 8: Bảo mật và Đạo đức số",
+  "lessonNumber": 4,
+  "title": "Quyền riêng tư, lừa đảo và bản quyền",
+  "subtitle": "Cookie, spam, phishing, pharming, sở hữu trí tuệ và điện toán xanh",
+  "estimatedMinutes": 5,
+  "coveredStts": [
+    35,
+    118,
+    120,
+    121,
+    122,
+    167,
+    247,
+    327,
+    349,
+    371,
+    382
+  ],
+  "questionsSource": "content/questions-ch8.json",
+  "nextLessonId": "ch9/01-phan-cap-va-chat-luong-du-lieu",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 8 · BÀI 4/4",
+      "title": "Hộp thư đầy quảng cáo và email giả mạo ngân hàng",
+      "body": "Dùng Internet mỗi ngày là đối mặt với tệp theo dõi nhỏ trên trình duyệt, thư rác gửi hàng loạt, bẫy lừa mật khẩu và ranh giới bản quyền."
+    },
+    {
+      "id": "concept-privacy",
+      "type": "concept",
+      "badge": "QUYỀN RIÊNG TƯ",
+      "title": "Cookie, Spam và giám sát nơi làm việc",
+      "body": "Cookie là tệp văn bản nhỏ lưu trên máy để nhớ phiên web. Spam là thư rác gửi hàng loạt, còn employee monitoring theo dõi thao tác nhân viên.",
+      "termReveal": {
+        "label": "Tệp nhớ phiên trình duyệt",
+        "term": "Cookie",
+        "note": "Chỉ là tệp văn bản nhỏ do máy chủ web ghi lại, khác với bộ nhớ đệm Cache hay mã Script."
+      }
+    },
+    {
+      "id": "predict-phishing-pharming",
+      "type": "predict",
+      "badge": "BẪY LỪA ĐẢO MẠNG",
+      "title": "Phishing khác Pharming ở điểm nào?",
+      "prompt": "Bạn gõ đúng địa chỉ trang ngân hàng mà không bấm liên kết lạ nào, nhưng máy vẫn tự dẫn tới trang giả mạo. Đây là kiểu tấn công nào?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pharming",
+          "feedback": "Đúng. Pharming tự chuyển hướng bạn sang trang giả mà không cần bấm liên kết, còn Phishing dụ bạn qua email trông như chính thức (kết hợp Social Engineering)."
+        },
+        {
+          "id": "b",
+          "label": "Phishing",
+          "feedback": "Chưa đúng. Phishing dựa vào email giả mạo lừa bạn bấm liên kết hoặc khai báo thông tin."
+        },
+        {
+          "id": "c",
+          "label": "Spam",
+          "feedback": "Chưa đúng. Spam là thư hoặc bài đăng không mong muốn gửi tới nhiều người cùng lúc."
+        }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "sort-ethics",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Tách rõ nhóm lừa đảo và nhóm đạo đức, bản quyền",
+      "instruction": "Xếp 4 tình huống sau vào đúng nhóm chủ đề.",
+      "columns": [
+        {
+          "id": "scam-privacy",
+          "label": "Lừa đảo & Quyền riêng tư"
+        },
+        {
+          "id": "ip-green",
+          "label": "Bản quyền & Điện toán xanh"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Email giả ngân hàng đánh vào tâm lý vội vàng (Phishing + Social Engineering)",
+          "colId": "scam-privacy",
+          "feedback": "Đúng. Kẻ xấu kết hợp email giả mạo với thao túng tâm lý để moi dữ liệu."
+        },
+        {
+          "id": "i2",
+          "label": "Công ty ghi nhận thao tác bàn phím nhân viên (Employee monitoring)",
+          "colId": "scam-privacy",
+          "feedback": "Đúng. Đây là ví dụ điển hình về giám sát nhân viên liên quan quyền riêng tư."
+        },
+        {
+          "id": "i3",
+          "label": "Sao chép và kích hoạt trái phép bộ phần mềm trả phí (Software piracy)",
+          "colId": "ip-green",
+          "feedback": "Đúng. Thỏa thuận cấp phép chỉ cho quyền sử dụng, không cho quyền sở hữu hay sao chép lậu."
+        },
+        {
+          "id": "i4",
+          "label": "Tái chế máy tính cũ để giảm rác thải điện tử (Green computing)",
+          "colId": "ip-green",
+          "feedback": "Đúng. Điện toán xanh giảm tiêu thụ năng lượng và rác thải phần cứng."
+        }
+      ]
+    },
+    {
+      "id": "flip-ip",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT PHÁP LÝ",
+      "title": "4 khái niệm bản quyền dễ nhầm trong đề thi",
+      "instruction": "Chạm từng thẻ để nhớ đúng phạm vi của từng thuật ngữ.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Intellectual Property Rights (Sở hữu trí tuệ)",
+          "back": "Khái niệm bao trùm: mọi quyền mà người sáng tạo được hưởng đối với tác phẩm của họ."
+        },
+        {
+          "id": "c2",
+          "front": "Copyright (Bản quyền)",
+          "back": "Quyền hợp pháp cho phép tác giả, nghệ sĩ sao chép, xuất bản và bán tác phẩm."
+        },
+        {
+          "id": "c3",
+          "front": "License agreement (Thỏa thuận cấp phép)",
+          "back": "Cấp cho người dùng quyền sử dụng phần mềm, chứ không phải quyền sở hữu hay bán lại."
+        },
+        {
+          "id": "c4",
+          "front": "Software piracy (Vi phạm bản quyền phần mềm)",
+          "back": "Hành vi sao chép, đăng ký hoặc kích hoạt một chương trình máy tính bất hợp pháp."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TÓM TẮT BÀI 4",
+      "title": "Tỉnh táo trước bẫy mạng và tôn trọng bản quyền",
+      "keyIdea": "Hiểu cách trình duyệt lưu dấu vết, nhận ra bẫy lừa và tôn trọng quyền tác giả giúp dùng công nghệ an toàn.",
+      "mantra": "Phishing dụ qua thư, Pharming lái trang giả, License cấp quyền dùng.",
+      "points": [
+        "Cookie là tệp văn bản nhỏ của web; Spam gửi hàng loạt; Phishing dùng email giả kèm Social Engineering; Pharming tự chuyển hướng trang giả.",
+        "Sở hữu trí tuệ bảo vệ người sáng tạo; Copyright cho quyền sao chép, xuất bản, bán; License chỉ cấp quyền sử dụng phần mềm.",
+        "Employee monitoring theo dõi nhân viên; Green computing giảm rác thải điện tử bằng cách tái chế máy cũ."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · 11 CÂU CHƯƠNG 8",
+      "title": "Chốt kiến thức quyền riêng tư và đạo đức số",
+      "questionStts": [
+        35,
+        118,
+        120,
+        121,
+        122,
+        167,
+        247,
+        327,
+        349,
+        371,
+        382
+      ],
+      "customExplanations": {
+        "35": {
+          "whyRight": "Cookie là tệp văn bản nhỏ do máy chủ web lưu trên máy người dùng.",
+          "distractors": "Cache lưu tài nguyên tải nhanh; script và applet là đoạn mã chạy trên trang."
+        },
+        "118": {
+          "whyRight": "Software piracy là hành vi sao chép, đăng ký hoặc kích hoạt phần mềm bất hợp pháp.",
+          "distractors": "Plagiarism là đạo văn; hacking là xâm nhập hệ thống nói chung."
+        },
+        "120": {
+          "whyRight": "Intellectual Property Rights là quyền người sáng tạo được hưởng với tác phẩm của mình.",
+          "distractors": "Copyright, bằng sáng chế và thương hiệu là các nhánh cụ thể nằm trong nhóm này."
+        },
+        "121": {
+          "whyRight": "Spam là email hoặc bài đăng không mong muốn gửi đồng loạt tới nhiều người.",
+          "distractors": "Phishing nhằm lừa dữ liệu; adware hiện quảng cáo; hoax là tin đồn giả."
+        },
+        "122": {
+          "whyRight": "Phishing dùng email trông chính thức để lừa lấy thông tin cá nhân hay tài chính.",
+          "distractors": "Pharming tự chuyển hướng trang web; spoofing giả gói tin mạng."
+        },
+        "167": {
+          "whyRight": "Theo dõi thao tác bàn phím nhân viên để đo năng suất là Employee monitoring.",
+          "distractors": "Social engineering là lừa tâm lý; content filtering lọc web; data mining khai phá dữ liệu."
+        },
+        "247": {
+          "whyRight": "Pharming chuyển hướng người dùng sang web giả mà không cần họ bấm liên kết.",
+          "distractors": "Spamming gửi thư rác; spoofing giả danh đường truyền; social engineering thao túng tâm lý."
+        },
+        "327": {
+          "whyRight": "Copyright là quyền hợp pháp cho phép tác giả sao chép, xuất bản và bán tác phẩm.",
+          "distractors": "Sở hữu trí tuệ rộng hơn; patent bảo hộ sáng chế; trademark bảo hộ nhãn hiệu."
+        },
+        "349": {
+          "whyRight": "Email giả từ nguồn đáng tin đánh vào lòng tin kết hợp Phishing và Social Engineering.",
+          "distractors": "Kỹ thuật này không dựa vào DoS, virus, worm hay phần mềm quảng cáo."
+        },
+        "371": {
+          "whyRight": "Tái chế máy tính cũ để giảm chất thải điện tử là phần của Green computing.",
+          "distractors": "Quyền riêng tư, an ninh số và sở hữu trí tuệ không nói về môi trường."
+        },
+        "382": {
+          "whyRight": "Thỏa thuận cấp phép phần mềm chỉ cấp cho người dùng quyền sử dụng chương trình.",
+          "distractors": "Bạn không mua quyền sở hữu, quyền sửa mã nguồn hay quyền bán lại phần mềm."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Nối 4 khái niệm cốt yếu của bài",
+      "instruction": "Chạm thuật ngữ bên trái rồi chọn mô tả đúng bên phải.",
+      "pairs": [
+        {
+          "id": "p1",
+          "term": "Cookie",
+          "meaning": "Tệp văn bản nhỏ máy chủ web lưu trên máy bạn"
+        },
+        {
+          "id": "p2",
+          "term": "Phishing",
+          "meaning": "Email trông chính thức dụ lấy thông tin tài chính"
+        },
+        {
+          "id": "p3",
+          "term": "Pharming",
+          "meaning": "Tự chuyển sang trang giả không cần bấm liên kết"
+        },
+        {
+          "id": "p4",
+          "term": "Green computing",
+          "meaning": "Giảm rác thải điện tử bằng tái chế máy cũ"
+        }
+      ]
+    }
+  ]
+}

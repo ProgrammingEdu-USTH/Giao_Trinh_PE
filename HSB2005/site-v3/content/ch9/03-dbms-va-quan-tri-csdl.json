@@ -1,0 +1,219 @@
+{
+  "id": "ch9/03-dbms-va-quan-tri-csdl",
+  "chapter": "ch9",
+  "chapterTitle": "Chương 9: Cơ sở dữ liệu",
+  "lessonNumber": 3,
+  "title": "DBMS, truy vấn và vai trò DBA",
+  "subtitle": "File processing vs Database, QBE, báo cáo, khôi phục và DA vs DBA",
+  "estimatedMinutes": 6,
+  "coveredStts": [
+    124,
+    125,
+    168,
+    170,
+    209,
+    249,
+    284,
+    306,
+    328,
+    372
+  ],
+  "questionsSource": "content/questions-ch9.json",
+  "nextLessonId": "ch10/01-he-thong-chuc-nang",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 9 · BÀI 3/3",
+      "title": "Khi mỗi phòng ban giữ một file khách hàng riêng",
+      "body": "Hệ xử lý tệp (file processing) để mỗi phòng lưu riêng, gây dư thừa (data redundancy) và cô lập dữ liệu. Cơ sở dữ liệu chia sẻ nguồn chung."
+    },
+    {
+      "id": "concept-dbms-query",
+      "type": "concept",
+      "badge": "MÔ HÌNH TƯƠNG TÁC",
+      "title": "DBMS, ngôn ngữ truy vấn, QBE và báo cáo",
+      "rigId": "ch9-query-rig",
+      "body": "DBMS tạo, sửa, xóa và truy xuất dữ liệu bảng. Query language dùng lệnh giống tiếng Anh, còn QBE hỗ trợ truy vấn bằng giao diện đồ họa.",
+      "termReveal": {
+        "label": "Trình bày kết quả ra màn hình hoặc giấy",
+        "term": "Report generator (Trình tạo báo cáo)",
+        "note": "Cho phép thiết kế mẫu báo cáo ngay trên màn hình, rút dữ liệu rồi hiển thị hoặc in ra."
+      }
+    },
+    {
+      "id": "flip-roles",
+      "type": "flip-cards",
+      "badge": "CON NGƯỜI VÀ KHÔI PHỤC",
+      "title": "Phân biệt DA, DBA và quy trình cứu dữ liệu",
+      "instruction": "Chạm từng thẻ để nhớ đúng vai trò kỹ thuật và nghiệp vụ.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Database Administrator (DBA)",
+          "back": "Chịu trách nhiệm thiết kế, triển khai, bảo trì và xử lý khía cạnh kỹ thuật của CSDL."
+        },
+        {
+          "id": "c2",
+          "front": "Database Analyst (DA)",
+          "back": "Tập trung vào ý nghĩa, cấu trúc logic và vị trí đặt dữ liệu theo nhu cầu tổ chức."
+        },
+        {
+          "id": "c3",
+          "front": "Backup and Recovery",
+          "back": "Quy trình sao lưu và khôi phục khi cơ sở dữ liệu hỏng do lỗi phần cứng hay con người."
+        },
+        {
+          "id": "c4",
+          "front": "Relational Database (CSDL quan hệ)",
+          "back": "Lưu dữ liệu trong các bảng (tables) gồm nhiều hàng và cột liên kết nhau."
+        }
+      ]
+    },
+    {
+      "id": "sort-file-vs-db",
+      "type": "sort-columns",
+      "badge": "SO SÁNH 2 CÁCH LÀM",
+      "title": "Hệ thống xử lý tệp đối đầu Cơ sở dữ liệu",
+      "instruction": "Xếp mỗi đặc điểm vào đúng mô hình quản lý dữ liệu.",
+      "columns": [
+        {
+          "id": "file-sys",
+          "label": "Xử lý tệp (File processing)"
+        },
+        {
+          "id": "db-sys",
+          "label": "Cơ sở dữ liệu (Database)"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Mỗi phòng ban giữ bộ tệp riêng gây dư thừa dữ liệu",
+          "colId": "file-sys",
+          "feedback": "Đúng. Cùng một khách hàng bị ghi lặp ở nhiều nơi dẫn tới data redundancy."
+        },
+        {
+          "id": "i2",
+          "label": "Dữ liệu bị cô lập (isolated data), khó ghép nối chéo",
+          "colId": "file-sys",
+          "feedback": "Đúng. Dữ liệu nằm rải rác trong từng tệp riêng của các phòng ban."
+        },
+        {
+          "id": "i3",
+          "label": "Giảm dư thừa, cho phép nhiều chương trình và người dùng chia sẻ",
+          "colId": "db-sys",
+          "feedback": "Đúng. Đây là lý do chính khiến hướng CSDL vượt trội hệ thống xử lý tệp."
+        },
+        {
+          "id": "i4",
+          "label": "Hỗ trợ QBE, trình tạo báo cáo và quy trình Backup and Recovery",
+          "colId": "db-sys",
+          "feedback": "Đúng. DBMS cung cấp đủ công cụ truy xuất, in báo cáo và khôi phục khi sự cố."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TÓM TẮT BÀI 3",
+      "title": "Trọn bộ vận hành hệ quản trị cơ sở dữ liệu",
+      "keyIdea": "CSDL quan hệ gom dữ liệu vào các bảng dùng chung, truy xuất bằng Query/QBE và vận hành bởi DA cùng DBA.",
+      "mantra": "Bảng hàng cột qua DBMS, lệnh dùng Query, kéo thả dùng QBE, kỹ thuật gọi DBA.",
+      "points": [
+        "Hướng CSDL thắng hệ xử lý tệp nhờ giảm dư thừa dữ liệu, tránh cô lập và cho phép chia sẻ chung.",
+        "DBMS quản lý bảng hàng cột; Query language dùng lệnh giống tiếng Anh; QBE dùng giao diện đồ họa; Report generator tạo và in báo cáo.",
+        "DA lo ý nghĩa và vị trí dữ liệu; DBA lo thiết kế, triển khai, bảo trì kỹ thuật và Backup/Recovery khi hỏng."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · 10 CÂU CHƯƠNG 9",
+      "title": "Chốt kiến thức DBMS và quản trị CSDL",
+      "questionStts": [
+        124,
+        125,
+        168,
+        170,
+        209,
+        249,
+        284,
+        306,
+        328,
+        372
+      ],
+      "customExplanations": {
+        "124": {
+          "whyRight": "CSDL quan hệ lưu dữ liệu trong các bảng (tables) cấu tạo từ hàng và cột.",
+          "distractors": "Tệp văn bản phẳng, tài liệu phân cấp hay đối tượng thuộc mô hình khác."
+        },
+        "125": {
+          "whyRight": "Database Administrator (DBA) chịu trách nhiệm thiết kế, triển khai và bảo trì CSDL.",
+          "distractors": "DA thiên về ý nghĩa dữ liệu; lập trình viên và phân tích hệ thống đảm nhận việc khác."
+        },
+        "168": {
+          "whyRight": "DBMS là phần mềm tạo, thêm, sửa đổi, xóa và truy xuất dữ liệu trong CSDL.",
+          "distractors": "Bảng tính, thiết kế web hay diệt virus thuộc các nhóm phần mềm ứng dụng khác."
+        },
+        "170": {
+          "whyRight": "Query language gồm câu lệnh đơn giản giống tiếng Anh để hiển thị, in hoặc lưu dữ liệu.",
+          "distractors": "Ngôn ngữ lập trình, đánh dấu và kịch bản phục vụ mục đích phát triển chung."
+        },
+        "209": {
+          "whyRight": "Query by example (QBE) có giao diện đồ họa giúp truy xuất mà không cần viết lệnh khó.",
+          "distractors": "Report generator tạo báo cáo, Form nhập liệu, còn SQL phải viết câu lệnh văn bản."
+        },
+        "249": {
+          "whyRight": "Mỗi phòng ban giữ tệp riêng gây dư thừa dữ liệu (redundancy) và cô lập (isolated data).",
+          "distractors": "Hệ xử lý tệp làm giảm toàn vẹn và khó bảo mật đồng bộ hơn hướng CSDL."
+        },
+        "284": {
+          "whyRight": "DA tập trung vào ý nghĩa và vị trí dữ liệu; DBA lo khía cạnh kỹ thuật quản trị CSDL.",
+          "distractors": "Cả hai có vai trò bổ trợ riêng, không phải cấp trên cấp dưới hay giống hệt nhau."
+        },
+        "306": {
+          "whyRight": "Report generator cho phép thiết kế mẫu báo cáo, rút dữ liệu rồi hiển thị hoặc in.",
+          "distractors": "Query language chỉ truy vấn, Form hỗ trợ nhập liệu, Data model là cấu trúc dữ liệu."
+        },
+        "328": {
+          "whyRight": "Backup and Recovery là quy trình khôi phục CSDL khi gặp lỗi phần cứng hay con người.",
+          "distractors": "Validation lọc nhập liệu, Redundancy là lỗi dư thừa, Maintenance là cập nhật thường ngày."
+        },
+        "372": {
+          "whyRight": "Hướng CSDL giảm dư thừa dữ liệu và cho nhiều chương trình, người dùng chia sẻ chung.",
+          "distractors": "CSDL vẫn cần sao lưu, không rẻ hơn mặc định và không bảo mật tuyệt đối."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Nối 4 công cụ và vai trò trong CSDL",
+      "instruction": "Chạm thuật ngữ bên trái rồi chọn mô tả đúng bên phải.",
+      "pairs": [
+        {
+          "id": "p1",
+          "term": "DBMS",
+          "meaning": "Phần mềm tạo, thêm, sửa, xóa và truy xuất CSDL"
+        },
+        {
+          "id": "p2",
+          "term": "QBE",
+          "meaning": "Truy xuất dữ liệu qua giao diện đồ họa không cần lệnh dài"
+        },
+        {
+          "id": "p3",
+          "term": "Report generator",
+          "meaning": "Thiết kế, rút dữ liệu rồi hiển thị hoặc in báo cáo"
+        },
+        {
+          "id": "p4",
+          "term": "DA và DBA",
+          "meaning": "DA lo ý nghĩa dữ liệu, DBA lo kỹ thuật triển khai bảo trì"
+        }
+      ]
+    }
+  ]
+}

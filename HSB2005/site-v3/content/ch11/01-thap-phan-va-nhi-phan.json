@@ -1,0 +1,154 @@
+{
+  "id": "ch11/01-thap-phan-va-nhi-phan",
+  "chapter": "ch11",
+  "chapterTitle": "Chương 11: Đổi cơ số",
+  "lessonNumber": 1,
+  "title": "Thập phân và Nhị phân",
+  "subtitle": "Trọng số lũy thừa của 2, phạm vi n bit và đổi qua lại DEC ↔ BIN",
+  "estimatedMinutes": 6,
+  "coveredStts": [386, 387, 397, 398, 399, 404, 406, 412, 413, 414],
+  "questionsSource": "content/questions-ch11.json",
+  "nextLessonId": "ch11/02-he-bat-phan-octal",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 11 · BÀI 1/3",
+      "title": "Đếm mọi con số chỉ bằng 0 và 1",
+      "body": "Con người quen đếm theo nhóm 10 ngón tay, còn mạch điện chỉ có hai trạng thái tắt và bật. Xoay trống cơ số để xem cách chúng khớp nhau.",
+      "rigId": "ch11-base-drum"
+    },
+    {
+      "id": "concept-weights",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Bảng trọng số lũy thừa của 2",
+      "body": "Từ phải sang trái, mỗi vị trí bit có giá trị gấp đôi cột trước: 1, 2, 4, 8, 16, 32, 64. Muốn đổi sang thập phân, chỉ cần cộng các cột có số 1.",
+      "termReveal": {
+        "label": "Ví dụ đổi nhanh",
+        "term": "1000 (BIN) = 8 · 11100 (BIN) = 28",
+        "note": "Trong 11100, ba bit 1 nằm ở cột 16, 8 và 4 nên tổng bằng 16 + 8 + 4 = 28."
+      }
+    },
+    {
+      "id": "concept-dec-to-bin",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "Tách số thập phân và phạm vi n bit",
+      "body": "Để đổi thập phân sang nhị phân, tách số thành tổng các lũy thừa của 2 (như 20 = 16 + 4) hoặc chia liên tiếp cho 2 rồi đọc ngược số dư.",
+      "termReveal": {
+        "label": "Phạm vi tối đa của n bit",
+        "term": "2^n - 1",
+        "note": "Với 5 bit nhị phân, số lớn nhất là 11111 = 16 + 8 + 4 + 2 + 1 = 31 (bằng 2^5 - 1)."
+      }
+    },
+    {
+      "id": "converter-bin",
+      "type": "base-converter",
+      "badge": "THỰC HÀNH ĐỔI SỐ",
+      "title": "Thử tay đổi Thập phân và Nhị phân",
+      "instruction": "Dùng bàn phím số bên dưới để hoàn thành 3 phép đổi qua lại giữa cơ số 10 và cơ số 2.",
+      "challenges": [
+        {
+          "prompt": "Đổi số thập phân 22 sang hệ nhị phân (cơ số 2).",
+          "fromBase": 10,
+          "value": "22",
+          "toBase": 2,
+          "target": "10110",
+          "hint": "Tách 22 = 16 + 4 + 2, bật cột 16, 4, 2 thành 10110."
+        },
+        {
+          "prompt": "Đổi số nhị phân 11100 sang hệ thập phân (cơ số 10).",
+          "fromBase": 2,
+          "value": "11100",
+          "toBase": 10,
+          "target": "28",
+          "hint": "Cộng các cột có bit 1: 16 + 8 + 4 = 28."
+        },
+        {
+          "prompt": "Đổi số thập phân 43 sang hệ nhị phân (cơ số 2).",
+          "fromBase": 10,
+          "value": "43",
+          "toBase": 2,
+          "target": "101011",
+          "hint": "Tách 43 = 32 + 8 + 2 + 1, ghép các bit thành 101011."
+        }
+      ]
+    },
+    {
+      "id": "predict-5bit",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Số 16 có bao nhiêu bit 0 và bit 1?",
+      "prompt": "Khi viết số thập phân 16 dưới dạng nhị phân, bạn thấy bao nhiêu chữ số 0 và bao nhiêu chữ số 1?",
+      "options": [
+        { "id": "a", "label": "3 bit 0 và 1 bit 1 (1000)", "feedback": "Sai. 1000 ứng với cột 2^3 = 8, chưa tới 16." },
+        { "id": "b", "label": "4 bit 0 và 1 bit 1 (10000)", "feedback": "Đúng. 16 = 2^4 nên viết là 10000, gồm một bit 1 và bốn bit 0." },
+        { "id": "c", "label": "5 bit 0 và 1 bit 1 (100000)", "feedback": "Sai. 100000 ứng với cột 2^5 = 32." }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Điểm nhớ Bài 1",
+      "keyIdea": "Thuộc dãy trọng số 64, 32, 16, 8, 4, 2, 1 giúp đổi nhị phân sang thập phân và ngược lại trong vài giây.",
+      "mantra": "Nhân đôi sang trái, cộng cột bật 1.",
+      "points": [
+        "Đổi BIN sang DEC: cộng giá trị các cột mang bit 1 (1, 2, 4, 8, 16, 32, 64...).",
+        "Đổi DEC sang BIN: tách thành tổng lũy thừa của 2 hoặc chia 2 lấy dư ngược lên.",
+        "Số thập phân lớn nhất viết bằng n bit là 2^n - 1 (5 bit đạt tối đa 31)."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 11",
+      "title": "10 câu từ ngân hàng Chương 11",
+      "questionStts": [404, 412, 413, 397, 386, 387, 399, 398, 406, 414],
+      "customExplanations": {
+        "386": {
+          "whyRight": "22 tách thành 16 + 4 + 2 nên biểu diễn nhị phân là 10110.",
+          "distractors": "11010 là 26, 10101 là 21, 11000 là 24."
+        },
+        "387": {
+          "whyRight": "11100 gồm các cột 16 + 8 + 4, cộng lại đúng bằng 28.",
+          "distractors": "30 là 11110, 27 là 11011 và 29 là 11101."
+        },
+        "397": {
+          "whyRight": "5 bit nhị phân đạt cực đại khi cả 5 bit đều bằng 1: 2^5 - 1 = 31.",
+          "distractors": "32 là tổng số trạng thái (tính cả 0); 16 là 2^4; 63 là tối đa của 6 bit."
+        },
+        "398": {
+          "whyRight": "50 tách thành 32 + 16 + 2 nên viết trong hệ nhị phân là 110010.",
+          "distractors": "110001 là 49, 100110 là 38 và 111100 là 60."
+        },
+        "399": {
+          "whyRight": "10111 bằng 16 + 4 + 2 + 1, tổng đúng bằng 23.",
+          "distractors": "21 là 10101, 25 là 11001 và 27 là 11011."
+        },
+        "404": {
+          "whyRight": "Bit 1 nằm ở cột thứ 4 từ phải sang (2^3), nên 1000 nhị phân bằng 8.",
+          "distractors": "4 là 100, 16 là 10000, còn 10 là nhầm sang hệ thập phân."
+        },
+        "406": {
+          "whyRight": "43 tách thành 32 + 8 + 2 + 1 nên dạng nhị phân là 101011.",
+          "distractors": "101101 là 45, 110001 là 49 và 100101 là 37."
+        },
+        "412": {
+          "whyRight": "Số 20 phân tích theo lũy thừa của 2 đúng bằng 16 + 4 (10100).",
+          "distractors": "16 + 2 bằng 18; 8 + 4 + 2 bằng 14; 32 - 4 là phép trừ bằng 28."
+        },
+        "413": {
+          "whyRight": "16 = 2^4 viết là 10000 trong nhị phân, gồm đúng 4 bit 0 và 1 bit 1.",
+          "distractors": "3 bit 0 là 8 (1000); 5 bit 0 là 32 (100000); 1 bit 0 và 4 bit 1 không bằng 16."
+        },
+        "414": {
+          "whyRight": "1101010 gồm các cột 64 + 32 + 8 + 2, cộng lại bằng 106.",
+          "distractors": "98 là 1100010, 102 là 1100110 và 110 là 1101110."
+        }
+      }
+    }
+  ]
+}

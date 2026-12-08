@@ -1,0 +1,225 @@
+{
+  "id": "ch6/01-khoi-dong-va-dieu-phoi",
+  "chapter": "ch6",
+  "chapterTitle": "Chương 6: Hệ điều hành",
+  "lessonNumber": 1,
+  "title": "Khởi động và điều phối tài nguyên",
+  "subtitle": "Booting, Sleep/Hibernate, GUI/CLI, RAM ảo, đa nhiệm và driver",
+  "estimatedMinutes": 6,
+  "coveredStts": [20, 21, 22, 23, 54, 55, 104, 105, 106, 107, 157, 195, 270, 347],
+  "questionsSource": "content/questions-ch6.json",
+  "nextLessonId": "ch6/02-phan-loai-hdh-va-tai-khoan",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "BÀI 1/3",
+      "title": "Ai chia phần CPU và RAM khi bạn mở 5 ứng dụng?",
+      "body": "Hệ điều hành (Operating System) là tập hợp chương trình điều phối mọi hoạt động giữa các tài nguyên phần cứng để ứng dụng không giẫm chân nhau."
+    },
+    {
+      "id": "concept-scheduler",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Điều phối tác vụ và quản lý bộ nhớ",
+      "rigId": "ch6-scheduler-rig",
+      "body": "Mỗi việc CPU quản lý là một tác vụ (job/task) có độ ưu tiên riêng. Hệ điều hành tối ưu RAM và mượn ổ đĩa làm bộ nhớ ảo khi RAM đầy.",
+      "termReveal": {
+        "label": "Hệ điều hành",
+        "term": "Operating System (OS)",
+        "note": "Tập hợp chương trình điều phối toàn bộ tài nguyên phần cứng máy tính."
+      },
+      "optionalDeepDive": {
+        "title": "Đa nhiệm, đa xử lý và đa người dùng",
+        "body": "Multitasking dùng 1 CPU xử lý nhiều tác vụ. Multiprocessing dùng nhiều CPU chạy cùng lúc. Multiuser cho nhiều người chạy chương trình đồng thời."
+      }
+    },
+    {
+      "id": "sort-os-functions",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Khởi động nguồn hay giao tiếp thiết bị?",
+      "instruction": "Chạm từng tính năng rồi xếp đúng nhóm.",
+      "columns": [
+        { "id": "power", "label": "Khởi động và Nguồn" },
+        { "id": "io", "label": "Giao diện và Thiết bị" }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Booting (khởi động hoặc khởi động lại máy)",
+          "colId": "power",
+          "feedback": "Đúng. Cold boot bật từ tắt hẳn; Warm boot khởi động lại máy đang chạy."
+        },
+        {
+          "id": "i2",
+          "label": "Sleep (lưu vào RAM) vs Hibernate (lưu đĩa, tắt nguồn)",
+          "colId": "power",
+          "feedback": "Đúng. Hibernate giữ được phiên làm việc ngay cả khi ngắt điện."
+        },
+        {
+          "id": "i3",
+          "label": "GUI (menu, hình ảnh) vs CLI (gõ lệnh chi tiết)",
+          "colId": "io",
+          "feedback": "Đúng. Quản trị viên hay dùng CLI để cấu hình và xử lý sự cố mạng chi tiết."
+        },
+        {
+          "id": "i4",
+          "label": "Driver (chỉ HĐH cách giao tiếp thiết bị cụ thể)",
+          "colId": "io",
+          "feedback": "Đúng. Mỗi máy in hay card âm thanh cần trình điều khiển phù hợp."
+        },
+        {
+          "id": "i5",
+          "label": "Plug and Play (tự động cấu hình thiết bị mới)",
+          "colId": "io",
+          "feedback": "Đúng. Cắm chuột hoặc USB vào là máy tự nhận và thiết lập."
+        }
+      ]
+    },
+    {
+      "id": "predict-sleep",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Gập máy mang đi xa, chọn Sleep hay Hibernate?",
+      "prompt": "Điểm khác nhau giữa hai chế độ Sleep và Hibernate là gì?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sleep tắt nguồn hoàn toàn, Hibernate giữ điện cho RAM",
+          "feedback": "Sai. Hai cơ chế bị đảo ngược."
+        },
+        {
+          "id": "b",
+          "label": "Sleep lưu phiên làm việc vào RAM, Hibernate lưu vào đĩa cứng rồi tắt nguồn",
+          "feedback": "Đúng. Hibernate tiết kiệm pin hơn khi không dùng máy lâu."
+        },
+        {
+          "id": "c",
+          "label": "Hibernate chỉ tồn tại trên máy tính xách tay",
+          "feedback": "Sai. Máy tính để bàn cũng có chế độ Hibernate."
+        }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "flip-os-core",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT NHANH",
+      "title": "4 cặp dễ nhầm trong Chương 6",
+      "instruction": "Chạm từng thẻ để xem câu trả lời.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Cold boot khác gì Warm boot?",
+          "back": "Cold boot bật máy từ trạng thái tắt hẳn; Warm boot khởi động lại máy đang chạy."
+        },
+        {
+          "id": "c2",
+          "front": "Multitasking khác gì Multiprocessing?",
+          "back": "Multitasking dùng 1 CPU xử lý nhiều tác vụ; Multiprocessing dùng nhiều CPU chạy chương trình."
+        },
+        {
+          "id": "c3",
+          "front": "Bộ nhớ ảo (Virtual memory) làm gì?",
+          "back": "Lấy một phần dung lượng đĩa cứng để bù cho sự thiếu hụt RAM."
+        },
+        {
+          "id": "c4",
+          "front": "Vì sao hệ thống đa người dùng không luôn xử lý theo thứ tự đến trước?",
+          "back": "Một số người dùng hoặc tác vụ được gán độ ưu tiên cao hơn phần còn lại."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT 1/3",
+      "title": "Cốt lõi Bài 1",
+      "keyIdea": "Hệ điều hành quản lý từ lúc khởi động, phân chia RAM và tác vụ theo ưu tiên, cung cấp giao diện GUI/CLI đến việc nhận thiết bị qua driver.",
+      "mantra": "Khởi động, chia việc, nối phần cứng.",
+      "points": [
+        "Cold boot bật từ tắt hẳn; Warm boot khởi động lại; Sleep lưu RAM, Hibernate lưu đĩa và tắt nguồn.",
+        "Quản lý bộ nhớ tối ưu RAM; Virtual memory mượn đĩa cứng khi thiếu RAM; tác vụ chạy theo độ ưu tiên.",
+        "Driver giúp HĐH giao tiếp thiết bị; Plug and Play tự cấu hình thiết bị mới; CLI giúp quản trị cấu hình sâu."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 6",
+      "title": "14 câu ngân hàng Bài 1",
+      "questionStts": [20, 21, 54, 104, 22, 270, 55, 106, 157, 105, 195, 347, 23, 107],
+      "customExplanations": {
+        "20": {
+          "whyRight": "Operating System điều phối mọi hoạt động giữa các tài nguyên phần cứng máy tính.",
+          "distractors": "Ứng dụng phục vụ người dùng; tiện ích bảo trì; driver chỉ nối một thiết bị."
+        },
+        "21": {
+          "whyRight": "Booting là quá trình khởi động hoặc khởi động lại máy tính.",
+          "distractors": "Formatting là định dạng ổ đĩa; Installing là cài đặt; Executing là thực thi lệnh."
+        },
+        "22": {
+          "whyRight": "GUI (Graphical User Interface) cho phép tương tác qua menu và hình ảnh trực quan.",
+          "distractors": "CLI yêu cầu gõ lệnh văn bản, không dùng nút bấm đồ họa."
+        },
+        "23": {
+          "whyRight": "Driver là chương trình nhỏ chỉ cho hệ điều hành cách giao tiếp với một thiết bị cụ thể.",
+          "distractors": "Utility để bảo trì; Kernel là nhân HĐH; Registry lưu cấu hình Windows."
+        },
+        "54": {
+          "whyRight": "Cold boot bật máy từ tắt hoàn toàn; Warm boot khởi động lại máy đang chạy.",
+          "distractors": "Khác biệt nằm ở trạng thái nguồn trước khi khởi động, không phải mức an toàn."
+        },
+        "55": {
+          "whyRight": "Mục tiêu của quản lý bộ nhớ (memory management) là tối ưu hóa việc sử dụng RAM.",
+          "distractors": "Nó không tăng xung nhịp CPU hay bảo vệ dữ liệu trên ổ đĩa cứng."
+        },
+        "104": {
+          "whyRight": "Sleep lưu trạng thái vào RAM còn Hibernate ghi ra đĩa cứng rồi tắt nguồn.",
+          "distractors": "Sleep mở lại nhanh hơn Hibernate và cả máy để bàn cũng hỗ trợ Hibernate."
+        },
+        "105": {
+          "whyRight": "Multiuser cho phép hai hay nhiều người dùng chạy chương trình đồng thời.",
+          "distractors": "Multitasking chạy nhiều việc trên 1 CPU; Multiprocessing dùng nhiều CPU."
+        },
+        "106": {
+          "whyRight": "Virtual memory mượn một phần không gian đĩa cứng để bù đắp khi thiếu RAM.",
+          "distractors": "Nó không tăng tốc cache, không lưu tệp hệ thống vĩnh viễn hay diệt virus."
+        },
+        "107": {
+          "whyRight": "Plug and Play tự động cấu hình thiết bị mới ngay khi bạn gắn vào máy.",
+          "distractors": "Automatic Update cập nhật phần mềm; Device Manager chỉ hiển thị danh sách."
+        },
+        "157": {
+          "whyRight": "Job hay task là một hoạt động bộ xử lý quản lý như nhận dữ liệu hay xử lý chỉ thị.",
+          "distractors": "Nó không chỉ giới hạn ở một tệp đang mở hay thiết bị phần cứng."
+        },
+        "195": {
+          "whyRight": "Multitasking dùng 1 CPU xử lý nhiều tác vụ; Multiprocessing dùng nhiều CPU cùng chạy.",
+          "distractors": "Hai khái niệm khác hẳn nhau và máy cá nhân hiện đại cũng có thể đa xử lý."
+        },
+        "270": {
+          "whyRight": "CLI cho phép quản trị viên cấu hình thiết bị, tài nguyên và gỡ lỗi mạng chi tiết.",
+          "distractors": "CLI khó nhớ lệnh hơn GUI và không có đồ họa đẹp hơn."
+        },
+        "347": {
+          "whyRight": "HĐH đa người dùng sắp lịch theo độ ưu tiên của từng tác vụ hoặc người dùng.",
+          "distractors": "Nó không xếp ngẫu nhiên và cũng không luôn chọn việc nhỏ nhất hay lớn nhất."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 khái niệm cốt lõi",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng vai trò.",
+      "pairs": [
+        { "id": "p1", "term": "Driver", "meaning": "Giúp HĐH giao tiếp với thiết bị cụ thể" },
+        { "id": "p2", "term": "Virtual memory", "meaning": "Dùng đĩa cứng bù cho sự thiếu hụt RAM" },
+        { "id": "p3", "term": "Plug and Play", "meaning": "Tự cấu hình thiết bị mới khi gắn vào máy" }
+      ]
+    }
+  ]
+}

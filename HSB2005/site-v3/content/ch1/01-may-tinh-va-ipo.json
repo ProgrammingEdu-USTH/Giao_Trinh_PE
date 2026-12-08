@@ -1,0 +1,137 @@
+{
+  "id": "ch1/01-may-tinh-va-ipo",
+  "chapter": "ch1",
+  "chapterTitle": "Chương 1: Nhập môn máy tính",
+  "lessonNumber": 1,
+  "title": "Máy tính và chu trình IPO",
+  "subtitle": "Data, information, phần cứng và thiết bị nhập xuất",
+  "estimatedMinutes": 5,
+  "coveredStts": [1, 2, 3, 4, 45, 140, 179, 212, 254, 287],
+  "questionsSource": "content/questions-ch1.json",
+  "nextLessonId": "ch1/02-mang-va-internet",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 1 · BÀI 1/4",
+      "title": "Từ con số thô đến tờ hóa đơn",
+      "body": "Quét mã ba món hàng ở siêu thị: vài dãy số rời rạc chạy vào máy, một giây sau ra tờ hóa đơn rõ tổng tiền.",
+      "rigId": "ch1-ipo-rig"
+    },
+    {
+      "id": "concept-ipo",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Bốn bước xử lý thông tin",
+      "body": "Máy tính hoạt động theo chỉ thị lưu sẵn trong bộ nhớ. Mọi việc đều đi qua chu trình Đầu vào, Xử lý, Đầu ra và Lưu trữ.",
+      "termReveal": {
+        "label": "Chu trình IPO",
+        "term": "Input, Process, Output, Storage",
+        "note": "Dữ liệu (Data) là mục thô chưa xử lý; Thông tin (Information) là dữ liệu đã xử lý có ý nghĩa."
+      }
+    },
+    {
+      "id": "concept-hardware",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "Phần cứng, thiết bị nhập và thiết bị xuất",
+      "body": "Toàn bộ thành phần vật lý, điện, điện tử và cơ khí của máy tính gọi chung là phần cứng (Hardware).",
+      "termReveal": {
+        "label": "Nhập và Xuất",
+        "term": "Input & Output Devices",
+        "note": "5 thiết bị nhập phổ biến: keyboard, mouse, microphone, scanner, webcam. 3 thiết bị xuất chính: máy in, màn hình, loa."
+      }
+    },
+    {
+      "id": "sort-io",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Đưa thiết bị về đúng nhóm",
+      "instruction": "Chạm từng thiết bị rồi chạm đúng cột Nhập hoặc Xuất.",
+      "columns": [
+        { "id": "in", "label": "Thiết bị nhập (Input)" },
+        { "id": "out", "label": "Thiết bị xuất (Output)" }
+      ],
+      "items": [
+        { "id": "i1", "label": "Bàn phím và chuột", "colId": "in", "feedback": "Dùng để đưa dữ liệu và lệnh vào máy." },
+        { "id": "i2", "label": "Màn hình và máy in", "colId": "out", "feedback": "Truyền thông tin đã xử lý ra cho người dùng." },
+        { "id": "i3", "label": "Microphone và scanner", "colId": "in", "feedback": "Thu âm thanh và hình ảnh đưa vào máy." },
+        { "id": "i4", "label": "Loa (Speakers)", "colId": "out", "feedback": "Phát âm thanh đầu ra cho người nghe." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Cốt lõi Bài 1",
+      "keyIdea": "Máy tính biến dữ liệu thô thành thông tin có ích qua 4 bước Input, Process, Output, Storage nhờ phần cứng.",
+      "mantra": "Nhập, xử lý, xuất, lưu.",
+      "points": [
+        "Data là dữ liệu thô; Information là dữ liệu đã xử lý có ý nghĩa.",
+        "Hardware là toàn bộ thành phần vật lý, điện, điện tử và cơ khí.",
+        "Input đưa dữ liệu vào (keyboard, mouse, mic, scanner, webcam); Output đưa thông tin ra (màn hình, máy in, loa)."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 1",
+      "title": "10 câu từ ngân hàng Chương 1",
+      "questionStts": [1, 2, 140, 45, 179, 287, 3, 212, 4, 254],
+      "customExplanations": {
+        "1": {
+          "whyRight": "Máy tính hoạt động theo chỉ thị lưu ngay trong bộ nhớ của chính nó.",
+          "distractors": "Processor, thiết bị nhập hay lưu trữ chỉ là một bộ phận bên trong máy."
+        },
+        "2": {
+          "whyRight": "Dữ liệu (Data) là tập hợp mục thô chưa qua xử lý như chữ, số, ảnh.",
+          "distractors": "Information đã qua xử lý; Software là chương trình; Output là kết quả đầu ra."
+        },
+        "3": {
+          "whyRight": "Thiết bị nhập (Input device) giúp người dùng đưa dữ liệu và chỉ thị vào máy.",
+          "distractors": "Thiết bị xuất đưa thông tin ra, lưu trữ giữ dữ liệu, truyền thông gửi qua mạng."
+        },
+        "4": {
+          "whyRight": "Thiết bị xuất (Output device) truyền tải thông tin đã xử lý đến người dùng.",
+          "distractors": "Thiết bị nhập đưa dữ liệu vào, lưu trữ giữ tệp, processor xử lý lệnh."
+        },
+        "45": {
+          "whyRight": "Chu trình xử lý thông tin gồm đúng 4 hoạt động: Input, Process, Output, Storage.",
+          "distractors": "Fetch-Decode-Execute-Store là chu kỳ máy của CPU, không phải chu trình IPO."
+        },
+        "140": {
+          "whyRight": "Data là dữ liệu thô chưa xử lý; Information đã được xử lý để có ý nghĩa.",
+          "distractors": "Hai khái niệm này không đồng nghĩa và không chia theo chữ hay hình."
+        },
+        "179": {
+          "whyRight": "Các thành phần vật lý của máy tính gọi chung là phần cứng (Hardware).",
+          "distractors": "Software và Program là mã lệnh vô hình; System chỉ tổng thể rộng hơn."
+        },
+        "212": {
+          "whyRight": "5 thiết bị nhập phổ biến: keyboard, mouse, microphone, scanner và webcam.",
+          "distractors": "Các nhóm còn lại lẫn thiết bị xuất (printer, monitor), linh kiện trong hoặc mạng."
+        },
+        "254": {
+          "whyRight": "3 thiết bị xuất phổ biến nhất trong tài liệu là máy in, màn hình và loa.",
+          "distractors": "Bàn phím/chuột/scanner là nhập; ổ cứng/RAM/CPU nằm trong; modem/router là mạng."
+        },
+        "287": {
+          "whyRight": "Phần cứng (Hardware) gồm toàn bộ thành phần điện, điện tử và cơ khí của máy.",
+          "distractors": "Software và Firmware là phần mềm/mã lệnh; System Unit chỉ riêng vỏ thùng máy."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 khái niệm nền tảng",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng nghĩa.",
+      "pairs": [
+        { "id": "p1", "term": "Data (Dữ liệu)", "meaning": "Các mục thô chưa qua xử lý" },
+        { "id": "p2", "term": "Hardware", "meaning": "Thành phần vật lý, điện và cơ khí" },
+        { "id": "p3", "term": "Output device", "meaning": "Truyền thông tin đến người dùng" }
+      ]
+    }
+  ]
+}

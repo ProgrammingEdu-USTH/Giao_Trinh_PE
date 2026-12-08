@@ -1,0 +1,211 @@
+{
+  "id": "ch5/01-truyen-thong-va-dich-vu",
+  "chapter": "ch5",
+  "chapterTitle": "Chương 5: Truyền thông và Mạng",
+  "lessonNumber": 1,
+  "title": "Truyền thông số và dịch vụ cộng tác",
+  "subtitle": "5 thành phần truyền thông, SMS/MMS, groupware, hội nghị truyền hình",
+  "estimatedMinutes": 6,
+  "coveredStts": [18, 94, 97, 153, 183, 216, 233, 269, 302, 324],
+  "questionsSource": "content/questions-ch5.json",
+  "nextLessonId": "ch5/02-kien-truc-va-to-po-mang",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "BÀI 1/4",
+      "title": "Tin nhắn đi từ máy này sang máy kia thế nào?",
+      "body": "Gửi một tin nhắn văn bản hay họp trực tuyến đều dựa vào truyền thông máy tính, nơi các thiết bị trao đổi dữ liệu qua một kênh truyền."
+    },
+    {
+      "id": "concept-comm-chain",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Năm mắt xích của một phiên truyền tin",
+      "rigId": "ch5-comm-chain",
+      "body": "Muốn gửi tin thành công, dữ liệu cần đi qua 5 khâu: thiết bị gửi, bộ truyền thông gửi, kênh truyền, bộ truyền thông nhận và thiết bị nhận.",
+      "termReveal": {
+        "label": "Truyền thông máy tính",
+        "term": "Computer communications",
+        "note": "Quá trình hai hoặc nhiều thiết bị truyền dữ liệu, chỉ thị và thông tin."
+      }
+    },
+    {
+      "id": "sort-services",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Nhắn tin cá nhân hay cộng tác nhóm?",
+      "instruction": "Chạm từng dịch vụ rồi chọn nhóm phù hợp.",
+      "columns": [
+        { "id": "msg", "label": "Nhắn tin và Thoại" },
+        { "id": "collab", "label": "Cộng tác và Doanh nghiệp" }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "SMS (văn bản ngắn dưới 300 ký tự)",
+          "colId": "msg",
+          "feedback": "Đúng. Short Message Service dùng gửi văn bản ngắn giữa các thiết bị."
+        },
+        {
+          "id": "i2",
+          "label": "MMS (gửi ảnh, âm thanh, video)",
+          "colId": "msg",
+          "feedback": "Đúng. Multimedia Messaging Service hỗ trợ nội dung đa phương tiện."
+        },
+        {
+          "id": "i3",
+          "label": "Voice mail (hộp thư thoại số hóa)",
+          "colId": "msg",
+          "feedback": "Đúng. Lời nhắn thoại được số hóa và lưu trên đĩa cứng."
+        },
+        {
+          "id": "i4",
+          "label": "Groupware (làm việc nhóm qua mạng)",
+          "colId": "collab",
+          "feedback": "Đúng. Groupware giúp cả nhóm cùng làm dự án và chia sẻ thông tin."
+        },
+        {
+          "id": "i5",
+          "label": "Video Conferencing (họp hình tiếng)",
+          "colId": "collab",
+          "feedback": "Đúng. Cuộc họp truyền video và âm thanh giữa nhiều địa điểm."
+        },
+        {
+          "id": "i6",
+          "label": "Web Services (ứng dụng trao đổi qua Internet)",
+          "colId": "collab",
+          "feedback": "Đúng. Doanh nghiệp dùng Web Services để các ứng dụng tự giao tiếp."
+        }
+      ]
+    },
+    {
+      "id": "predict-w2m",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Gửi tin từ trang web tới điện thoại",
+      "prompt": "Một người mở trang web nhắn tin rồi gửi văn bản đến điện thoại của bạn. Kiểu gửi này gọi là gì?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mobile to Mobile",
+          "feedback": "Sai. Mobile to Mobile là hai điện thoại nhắn trực tiếp cho nhau."
+        },
+        {
+          "id": "b",
+          "label": "Web to Mobile",
+          "feedback": "Đúng. Tin đi từ trang web nhắn tin tới thiết bị di động."
+        },
+        {
+          "id": "c",
+          "label": "Mobile to E-Mail",
+          "feedback": "Sai. Hướng này đi ngược lại, từ điện thoại tới hộp thư điện tử."
+        }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "flip-terms",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT NHANH",
+      "title": "4 cặp dịch vụ hay nhầm",
+      "instruction": "Chạm từng thẻ để lật xem giải thích.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "SMS khác gì MMS?",
+          "back": "SMS (Short Message Service) gửi chữ dưới 300 ký tự; MMS (Multimedia Messaging Service) gửi ảnh và video."
+        },
+        {
+          "id": "c2",
+          "front": "Voice mail khác gì VoIP?",
+          "back": "Voice mail lưu lời nhắn thoại số hóa trong hộp thư đĩa cứng; VoIP gọi thoại trực tiếp qua Internet."
+        },
+        {
+          "id": "c3",
+          "front": "Groupware khác gì Shareware?",
+          "back": "Groupware là phần mềm cộng tác nhóm qua mạng; Shareware là phần mềm cho dùng thử có bản quyền."
+        },
+        {
+          "id": "c4",
+          "front": "Ai dùng Web Services nhiều nhất?",
+          "back": "Doanh nghiệp dùng để các ứng dụng tự giao tiếp và trao đổi dữ liệu qua Internet."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT 1/4",
+      "title": "Cốt lõi Bài 1",
+      "keyIdea": "Truyền thông số luôn cần đủ 5 thành phần từ thiết bị gửi đến thiết bị nhận, làm nền cho nhắn tin, họp video và cộng tác nhóm.",
+      "mantra": "5 khâu nối mạch, gửi đúng kênh.",
+      "points": [
+        "5 thành phần: thiết bị gửi, bộ truyền thông gửi, kênh truyền, bộ truyền thông nhận, thiết bị nhận.",
+        "SMS gửi chữ ngắn (<300 ký tự), MMS gửi ảnh/video, Voice mail lưu thoại số hóa.",
+        "Groupware hỗ trợ làm việc nhóm; Video Conferencing họp hình tiếng; Web Services nối ứng dụng doanh nghiệp."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 5",
+      "title": "10 câu ngân hàng Bài 1",
+      "questionStts": [18, 302, 94, 153, 183, 233, 216, 97, 324, 269],
+      "customExplanations": {
+        "18": {
+          "whyRight": "Computer communications là quá trình hai hoặc nhiều thiết bị truyền dữ liệu, chỉ thị và thông tin.",
+          "distractors": "Networking là kết nối mạng; Multimedia là đa phương tiện; Processing là xử lý."
+        },
+        "94": {
+          "whyRight": "SMS là viết tắt của Short Message Service, dịch vụ tin nhắn văn bản ngắn.",
+          "distractors": "Ba cụm còn lại là tên ghép sai của viết tắt SMS."
+        },
+        "97": {
+          "whyRight": "Groupware là phần mềm giúp các nhóm cùng làm dự án và chia sẻ thông tin qua mạng.",
+          "distractors": "Shareware là phần mềm dùng thử; Project management chỉ lập kế hoạch tiến độ."
+        },
+        "153": {
+          "whyRight": "Text messaging (SMS) gửi và nhận tin nhắn văn bản ngắn, thường dưới 300 ký tự.",
+          "distractors": "MMS gửi ảnh/video; IM trò chuyện thời gian thực; Email gửi thư điện tử dài."
+        },
+        "183": {
+          "whyRight": "MMS là viết tắt của Multimedia Messaging Service, dịch vụ nhắn tin đa phương tiện.",
+          "distractors": "Ba phương án còn lại không đúng tên viết tắt chuẩn của MMS."
+        },
+        "216": {
+          "whyRight": "Voice mail số hóa tin nhắn thoại và lưu trong hộp thư thoại trên đĩa cứng.",
+          "distractors": "VoIP gọi thoại trực tiếp; IM nhắn chữ; Answering Machine là máy trả lời rời."
+        },
+        "233": {
+          "whyRight": "Gửi văn bản từ trang web nhắn tin đến điện thoại thuộc hình thức Web to Mobile.",
+          "distractors": "Mobile to Mobile giữa hai máy di động; Mobile to E-Mail gửi tới hòm thư."
+        },
+        "269": {
+          "whyRight": "Doanh nghiệp dùng Web Services để các ứng dụng tự giao tiếp với nhau qua Internet.",
+          "distractors": "Người dùng duyệt web bằng trình duyệt, không gọi trực tiếp Web Services."
+        },
+        "302": {
+          "whyRight": "Năm thành phần chuẩn gồm thiết bị gửi, bộ truyền thông gửi, kênh truyền, bộ truyền thông nhận và thiết bị nhận.",
+          "distractors": "Các nhóm còn lại thiếu kênh truyền hoặc trộn lẫn linh kiện máy tính với quy trình."
+        },
+        "324": {
+          "whyRight": "Video Conferencing dùng mạng truyền video và âm thanh cho cuộc họp giữa nhiều địa điểm.",
+          "distractors": "IM nhắn tin tức thời; Blogging đăng bài viết; VoIP chỉ nhấn mạnh gọi thoại."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 thuật ngữ chính",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng định nghĩa.",
+      "pairs": [
+        { "id": "p1", "term": "Groupware", "meaning": "Phần mềm hỗ trợ nhóm làm dự án qua mạng" },
+        { "id": "p2", "term": "Voice mail", "meaning": "Tin nhắn thoại số hóa lưu trên đĩa cứng" },
+        { "id": "p3", "term": "Web Services", "meaning": "Giúp ứng dụng doanh nghiệp giao tiếp qua Internet" }
+      ]
+    }
+  ]
+}

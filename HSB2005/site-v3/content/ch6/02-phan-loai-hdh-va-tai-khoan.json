@@ -1,0 +1,219 @@
+{
+  "id": "ch6/02-phan-loai-hdh-va-tai-khoan",
+  "chapter": "ch6",
+  "chapterTitle": "Chương 6: Hệ điều hành",
+  "lessonNumber": 2,
+  "title": "Phân loại hệ điều hành và tài khoản",
+  "subtitle": "Stand-alone, Server, Embedded OS, Windows, UNIX và quyền Admin",
+  "estimatedMinutes": 6,
+  "coveredStts": [108, 109, 158, 159, 217, 238, 239, 281, 325, 336, 369],
+  "questionsSource": "content/questions-ch6.json",
+  "nextLessonId": "ch6/03-chuong-trinh-tien-ich",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "BÀI 2/3",
+      "title": "Laptop, máy chủ và điện thoại chạy cùng một HĐH?",
+      "body": "Mỗi dòng thiết bị có hệ điều hành thiết kế riêng cho phần cứng và quy mô phục vụ. Bên trong máy, tài khoản người dùng chia ranh giới ai được quyền thay đổi hệ thống."
+    },
+    {
+      "id": "concept-os-types",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Ba nhóm hệ điều hành chính",
+      "rigId": "ch6-boot-rig",
+      "body": "Stand-alone OS chạy trọn vẹn trên máy cá nhân không cần máy chủ. Server OS quản lý mạng. Embedded OS nằm sẵn trên chip ROM của thiết bị di động.",
+      "termReveal": {
+        "label": "Phân loại HĐH",
+        "term": "Stand-alone · Server · Embedded",
+        "note": "Ba nhóm tương ứng với máy cá nhân, máy chủ mạng và thiết bị di động."
+      },
+      "optionalDeepDive": {
+        "title": "Dấu mốc Windows và UNIX",
+        "body": "Microsoft ra mắt Windows có GUI vào giữa thập niên 1980. UNIX là HĐH đa nhiệm lâu đời và là nền tảng nguồn gốc của Mac OS X."
+      }
+    },
+    {
+      "id": "sort-os-categories",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Xếp hệ điều hành và tài khoản đúng nhóm",
+      "instruction": "Chạm từng mục rồi chọn cột phù hợp.",
+      "columns": [
+        { "id": "desktop-server", "label": "Độc lập và Máy chủ" },
+        { "id": "mobile-sec", "label": "Nhúng và Phân quyền" }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Windows 10 (chạy độc lập trên PC, không cần máy chủ)",
+          "colId": "desktop-server",
+          "feedback": "Đúng. Đó là lý do nó thuộc nhóm Stand-alone OS."
+        },
+        {
+          "id": "i2",
+          "label": "Windows Server 2008 (hệ điều hành máy chủ)",
+          "colId": "desktop-server",
+          "feedback": "Đúng. Dòng Server OS phục vụ quản trị tài nguyên mạng."
+        },
+        {
+          "id": "i3",
+          "label": "UNIX (đa nhiệm, nền tảng của Mac OS X)",
+          "colId": "desktop-server",
+          "feedback": "Đúng. UNIX vừa chạy được độc lập vừa phổ biến trên máy chủ."
+        },
+        {
+          "id": "i4",
+          "label": "Google Android (HĐH nhúng trên chip ROM di động)",
+          "colId": "mobile-sec",
+          "feedback": "Đúng. Embedded OS nằm sẵn trên chip ROM của điện thoại và thiết bị nhúng."
+        },
+        {
+          "id": "i5",
+          "label": "Administrator (truy cập mọi tệp, cài phần mềm, chỉnh hệ thống)",
+          "colId": "mobile-sec",
+          "feedback": "Đúng. Tài khoản quản trị có toàn quyền cấu hình máy và mạng."
+        },
+        {
+          "id": "i6",
+          "label": "Standard User (không được tự đổi cài đặt hệ thống)",
+          "colId": "mobile-sec",
+          "feedback": "Đúng. Giới hạn này ngăn người dùng vô tình làm hỏng hệ thống."
+        }
+      ]
+    },
+    {
+      "id": "predict-username",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Đặt tên đăng nhập thế nào mới hợp lệ?",
+      "prompt": "Người dùng tên Ta Van Canh muốn tạo user name (user ID). Lựa chọn nào đúng dạng user name?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ta Van Canh",
+          "feedback": "Sai. Chuỗi này có dấu cách nên không dùng làm user ID chuẩn."
+        },
+        {
+          "id": "b",
+          "label": "tavancanh hoặc canhtv",
+          "feedback": "Đúng. User name viết liền, không dấu, giúp hệ thống định danh gọn."
+        },
+        {
+          "id": "c",
+          "label": "tavancanh@hsb.edu.vn",
+          "feedback": "Sai. Đây là địa chỉ email, còn 123456 giống mật khẩu hơn."
+        }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "flip-os-facts",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT NHANH",
+      "title": "4 câu lý thuyết hay gặp trong đề",
+      "instruction": "Chạm từng thẻ để lật xem đáp án.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Vì sao Windows 10 gọi là stand-alone?",
+          "back": "Vì nó hoạt động trọn vẹn trên máy để bàn hoặc laptop mà không cần máy chủ."
+        },
+        {
+          "id": "c2",
+          "front": "Mac OS X có nguồn gốc từ HĐH nào?",
+          "back": "Từ UNIX (không phải Windows, DOS hay Linux)."
+        },
+        {
+          "id": "c3",
+          "front": "HĐH trên hầu hết thiết bị di động nằm ở đâu?",
+          "back": "Là hệ điều hành nhúng (embedded OS) lưu sẵn trên chip ROM."
+        },
+        {
+          "id": "c4",
+          "front": "Administrator khác gì Standard User?",
+          "back": "Administrator đổi được cài đặt hệ thống và cài phần mềm; Standard User thì không."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT 2/3",
+      "title": "Cốt lõi Bài 2",
+      "keyIdea": "Hệ điều hành chia thành Stand-alone, Server và Embedded (trên ROM di động), còn bảo mật nội bộ tách bạch tài khoản Administrator và Standard User.",
+      "mantra": "Đúng nhóm máy, đúng quyền tài khoản.",
+      "points": [
+        "Stand-alone (Windows, UNIX, Mac OS X gốc UNIX) chạy độc lập; Windows Server cho máy chủ.",
+        "Embedded OS như Google Android nằm trên chip ROM của thiết bị di động.",
+        "Administrator toàn quyền cài phần mềm và chỉnh hệ thống; user name viết liền không dấu cách."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 6",
+      "title": "11 câu ngân hàng Bài 2",
+      "questionStts": [217, 325, 238, 239, 159, 109, 336, 108, 158, 369, 281],
+      "customExplanations": {
+        "108": {
+          "whyRight": "Administrator account cho phép truy cập mọi tệp và chương trình trên máy hoặc mạng.",
+          "distractors": "Standard, User và Guest account đều bị giới hạn quyền thay đổi hệ thống."
+        },
+        "109": {
+          "whyRight": "Google Android là ví dụ tiêu biểu về hệ điều hành nhúng trên thiết bị di động.",
+          "distractors": "Windows 10, Mac OS X và Ubuntu đều là HĐH độc lập cho máy tính cá nhân."
+        },
+        "158": {
+          "whyRight": "Để truy cập mọi tệp trên mạng và cài đặt chương trình cần tài khoản Administrator.",
+          "distractors": "Standard user, Guest hay Power user không đủ quyền quản trị toàn diện."
+        },
+        "159": {
+          "whyRight": "Windows Server 2008 là hệ điều hành chuyên dùng cho máy chủ mạng.",
+          "distractors": "Windows 7 và Mac OS X là stand-alone OS; Android là embedded OS."
+        },
+        "217": {
+          "whyRight": "Stand-alone OS là HĐH hoàn chỉnh chạy trên máy để bàn hay laptop không cần máy chủ.",
+          "distractors": "Nó vẫn kết nối mạng, chạy đa nhiệm và có giao diện đồ họa bình thường."
+        },
+        "238": {
+          "whyRight": "UNIX là hệ điều hành đa nhiệm có thể chạy nhiều chương trình cùng lúc.",
+          "distractors": "DOS và các HĐH đời cũ chỉ chạy đơn nhiệm từng chương trình một."
+        },
+        "239": {
+          "whyRight": "Mac OS X được xây dựng dựa trên nền tảng nhân có nguồn gốc từ UNIX.",
+          "distractors": "Mac OS X không phát triển từ Windows, DOS hay Linux."
+        },
+        "281": {
+          "whyRight": "tavancanh hoặc canhtv là dạng user name hợp lệ, viết liền không dấu cách.",
+          "distractors": "123456 giống mật khẩu, tên có dấu cách không hợp lệ, còn chuỗi có @ là email."
+        },
+        "325": {
+          "whyRight": "Microsoft phát hành Windows vào giữa những năm 1980 với giao diện đồ họa GUI.",
+          "distractors": "Mac OS của Apple; DOS chạy dòng lệnh; UNIX không do Microsoft tạo ra."
+        },
+        "336": {
+          "whyRight": "Hầu hết thiết bị di động chạy hệ điều hành nhúng (embedded OS) nằm trên chip ROM.",
+          "distractors": "Nó không phải HĐH máy chủ, đa người dùng hay cài từ đĩa CD."
+        },
+        "369": {
+          "whyRight": "Administrator thay đổi được cài đặt hệ thống và cài phần mềm, Standard User thì không.",
+          "distractors": "Standard User vẫn vào được Internet và Administrator vẫn cần mật khẩu bảo vệ."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 khái niệm phân loại",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng mô tả.",
+      "pairs": [
+        { "id": "p1", "term": "Stand-alone OS", "meaning": "Chạy trọn vẹn trên PC mà không cần máy chủ" },
+        { "id": "p2", "term": "Embedded OS", "meaning": "Nằm trên chip ROM của thiết bị di động" },
+        { "id": "p3", "term": "Administrator", "meaning": "Tài khoản có quyền cài phần mềm và chỉnh hệ thống" }
+      ]
+    }
+  ]
+}

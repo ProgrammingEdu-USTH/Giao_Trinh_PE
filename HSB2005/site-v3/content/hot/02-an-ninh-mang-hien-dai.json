@@ -1,0 +1,145 @@
+{
+  "id": "hot/02-an-ninh-mang-hien-dai",
+  "chapter": "hot",
+  "chapterTitle": "Hot Topics: AI, An ninh mạng và 4.0",
+  "lessonNumber": 2,
+  "title": "An ninh mạng và Zero Trust",
+  "subtitle": "APT, Zero Trust, DDoS, MITM, Ransomware, SQL Injection, IDS/IPS và GDPR",
+  "estimatedMinutes": 6,
+  "coveredStts": [75, 76, 78, 134, 135, 136, 177, 178, 253, 286, 341, 352],
+  "questionsSource": "content/questions-hot.json",
+  "nextLessonId": "hot/03-cntt-xanh-va-cong-nghiep-40",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "HOT TOPICS · BÀI 2/3",
+      "title": "Vào trong mạng công ty rồi có nên tin mặc định?",
+      "body": "Một nhân viên bấm nhầm đường link lạ từ Wi-Fi quán cà phê. Nếu mạng nội bộ tin mặc định mọi thiết bị bên trong, kẻ xấu sẽ đi sâu vào toàn bộ máy chủ.",
+      "rigId": "hot-zerotrust-gate"
+    },
+    {
+      "id": "concept-cyber-threats",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/3",
+      "title": "An ninh mạng và 6 kiểu tấn công hay gặp",
+      "body": "An ninh mạng (Cybersecurity) gồm chiến lược, công nghệ và quy trình ngăn truy cập trái phép. Các mối đe dọa thường nhắm vào con người, kết nối hoặc lỗ hổng ứng dụng.",
+      "termReveal": {
+        "label": "Điểm mặt 6 mối đe dọa",
+        "term": "APT, DDoS, MITM, Ransomware, SQLi, Social Engineering",
+        "note": "APT ẩn náu dài ngày lấy dữ liệu; DDoS dội lưu lượng từ hàng ngàn IP; MITM chặn sửa liên lạc giữa hai bên; Ransomware khóa tệp đòi tiền chuộc; SQL Injection chèn lệnh SQL vào ô nhập web; Social Engineering lừa người tiết lộ bí mật."
+      }
+    },
+    {
+      "id": "concept-zerotrust-defense",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/3",
+      "title": "Zero Trust, IDS/IPS và phòng thủ bằng AI",
+      "body": "Zero Trust giữ nguyên tắc không bao giờ tin tưởng, luôn xác minh mọi yêu cầu truy cập, kể cả từ bên trong mạng nội bộ.",
+      "termReveal": {
+        "label": "Phát hiện sớm xâm nhập",
+        "term": "IDS/IPS & AI-Driven Security",
+        "note": "IDS/IPS là Hệ thống phát hiện và phòng chống xâm nhập (Intrusion Detection/Prevention Systems). AI-Driven Security dùng học máy quét lượng nhật ký lớn nhanh hơn con người."
+      }
+    },
+    {
+      "id": "concept-people-gdpr",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 3/3",
+      "title": "Mắt xích con người và quy định GDPR",
+      "body": "Tường lửa mạnh đến đâu vẫn dễ thủng khi nhân viên bấm vào email lừa đảo. Vì vậy đào tạo nhận thức người dùng (User Awareness Training) luôn là lớp phòng thủ thiết yếu.",
+      "optionalDeepDive": {
+        "title": "Tuân thủ GDPR",
+        "body": "GDPR (General Data Protection Regulation) là bộ quy định của châu Âu về bảo vệ dữ liệu cá nhân và quyền riêng tư mà doanh nghiệp toàn cầu phải tuân thủ."
+      }
+    },
+    {
+      "id": "sort-threats",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Nhận diện nhanh tấn công và lá chắn",
+      "instruction": "Chạm từng mô tả rồi chạm đúng nhóm Tấn công hoặc Phòng thủ.",
+      "columns": [
+        { "id": "atk", "label": "Kiểu tấn công mạng" },
+        { "id": "def", "label": "Cơ chế phòng thủ & Quy định" }
+      ],
+      "items": [
+        { "id": "i1", "label": "Ẩn náu âm thầm nhiều tháng trong mạng để rút dữ liệu (APT)", "colId": "atk", "feedback": "Đúng. Advanced Persistent Threat (APT) bám trụ lâu dài và khó phát hiện." },
+        { "id": "i2", "label": "Chèn truy vấn SQL độc hại vào ô nhập của ứng dụng web", "colId": "atk", "feedback": "Đúng. Đây là tấn công SQL Injection khai thác lỗi kiểm tra đầu vào." },
+        { "id": "i3", "label": "Không tin bất kỳ ai, xác minh lại mọi yêu cầu truy cập", "colId": "def", "feedback": "Đúng. Đó là nguyên tắc nền tảng của Zero Trust." },
+        { "id": "i4", "label": "Phát hiện và chặn lưu lượng xâm nhập trái phép (IDS/IPS)", "colId": "def", "feedback": "Đúng. IDS phát hiện, còn IPS chủ động ngăn chặn xâm nhập." },
+        { "id": "i5", "label": "Dùng học máy đọc hàng triệu dòng log tìm dấu hiệu xâm nhập", "colId": "def", "feedback": "Đúng. Đây là xu hướng AI-Driven Security." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Điểm nhớ Bài 2",
+      "keyIdea": "Phòng thủ hiện đại chuyển từ tin mạng nội bộ sang Zero Trust, kết hợp IDS/IPS, AI phân tích log, luật GDPR và đào tạo con người.",
+      "mantra": "Không tin mặc định, luôn xác minh.",
+      "points": [
+        "Nhận diện đúng: APT (ẩn náu lâu), DDoS (ngập từ nhiều IP), MITM (nghe lén sửa giữa đường), Ransomware (mã hóa đòi tiền), SQLi (chèn SQL), Social Engineering (thao túng tâm lý).",
+        "Zero Trust yêu cầu xác thực mọi lượt truy cập; IDS/IPS phát hiện và ngăn xâm nhập; AI-Driven Security quét log tự động.",
+        "Đào tạo nhận thức giảm lỗi con người; GDPR bảo vệ dữ liệu và quyền riêng tư."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · HOT TOPICS",
+      "title": "12 câu từ ngân hàng Hot Topics",
+      "questionStts": [134, 76, 75, 78, 135, 136, 177, 178, 341, 352, 286, 253],
+      "customExplanations": {
+        "75": {
+          "whyRight": "APT (Advanced Persistent Threat) đặc trưng bởi việc ẩn náu lâu dài để thu thập dữ liệu.",
+          "distractors": "DoS gây sập dịch vụ ngay; Phishing là lừa đảo mồi nhử; MITM chặn giữa hai bên."
+        },
+        "76": {
+          "whyRight": "Zero Trust tuân thủ nguyên tắc không bao giờ tin tưởng, luôn xác minh mọi yêu cầu truy cập.",
+          "distractors": "Zero Trust không tin mặc định mạng nội bộ, xác thực lại mọi yêu cầu thay vì chỉ lúc đăng nhập."
+        },
+        "78": {
+          "whyRight": "Lưu lượng dội từ hàng ngàn địa chỉ IP làm sập máy chủ web là tấn công DDoS.",
+          "distractors": "SQL Injection nhắm vào CSDL; XSS chèn mã trình duyệt; Brute Force dò mật khẩu."
+        },
+        "134": {
+          "whyRight": "Cybersecurity gồm chiến lược, công nghệ và quy trình bảo vệ máy tính, mạng khỏi truy cập trái phép.",
+          "distractors": "Cryptography chỉ là mã hóa; Network Administration lo vận hành; Data Privacy lo quyền riêng tư."
+        },
+        "135": {
+          "whyRight": "Man-in-the-Middle (MITM) âm thầm chặn và có thể sửa đổi liên lạc giữa hai bên.",
+          "distractors": "Phishing giả mạo lừa người; DoS làm nghẽn dịch vụ; SQL Injection chèn lệnh CSDL."
+        },
+        "136": {
+          "whyRight": "Social Engineering dùng thủ đoạn thao túng tâm lý để người khác tự tiết lộ thông tin mật.",
+          "distractors": "Phishing chỉ là một nhánh qua email/link; Spoofing là giả mạo địa chỉ."
+        },
+        "177": {
+          "whyRight": "Ransomware mã hóa dữ liệu nạn nhân rồi đòi tiền chuộc để cấp khóa giải mã.",
+          "distractors": "Spyware theo dõi ngầm; Adware hiện quảng cáo; Trojan ẩn trong phần mềm giả."
+        },
+        "178": {
+          "whyRight": "SQL Injection khai thác lỗ hổng kiểm tra đầu vào web bằng cách chèn truy vấn SQL độc hại.",
+          "distractors": "XSS chèn mã kịch bản vào trang web; DoS gây nghẽn; MITM xen giữa đường truyền."
+        },
+        "253": {
+          "whyRight": "GDPR là bộ quy định chuẩn mực về bảo vệ dữ liệu cá nhân và quyền riêng tư.",
+          "distractors": "GDPR áp dụng rộng cho mọi lĩnh vực xử lý dữ liệu cá nhân, vượt ngoài tài chính hay y tế."
+        },
+        "286": {
+          "whyRight": "Phần lớn sự cố an ninh xuất phát từ lỗi con người như bấm nhầm liên kết lừa đảo.",
+          "distractors": "Đào tạo nhận thức không nhằm biến người dùng phổ thông thành lập trình viên hay kỹ sư tường lửa."
+        },
+        "341": {
+          "whyRight": "IDS/IPS viết tắt của Intrusion Detection/Prevention Systems, phát hiện và ngăn xâm nhập.",
+          "distractors": "Các cụm viết tắt còn lại đều tự ghép sai nghĩa chuẩn trong an ninh mạng."
+        },
+        "352": {
+          "whyRight": "Dùng thuật toán học máy phân tích log khổng lồ phát hiện tấn công nhanh là AI-Driven Security.",
+          "distractors": "Zero Trust là mô hình xác thực; Cloud Security bảo vệ đám mây; Incident Response lo xử lý sự cố."
+        }
+      }
+    }
+  ]
+}

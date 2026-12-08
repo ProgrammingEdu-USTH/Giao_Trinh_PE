@@ -1,0 +1,236 @@
+{
+  "id": "ch11/03-he-thap-luc-phan-hex",
+  "chapter": "ch11",
+  "chapterTitle": "Chương 11: Đổi cơ số",
+  "lessonNumber": 3,
+  "title": "Hệ thập lục phân (Cơ số 16)",
+  "subtitle": "Chữ số 0-9 và A-F, gom 4 bit và đổi nhanh HEX ↔ BIN ↔ OCT",
+  "estimatedMinutes": 6,
+  "coveredStts": [
+    390,
+    391,
+    392,
+    395,
+    396,
+    402,
+    403,
+    405,
+    407,
+    408,
+    411,
+    415
+  ],
+  "questionsSource": "content/questions-ch11.json",
+  "nextLessonId": "hot/01-tri-tue-nhan-tao-va-ml",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 11 · BÀI 3/3",
+      "title": "Vì sao mã màu web và địa chỉ MAC hay có chữ A đến F?",
+      "body": "Một byte có 8 bit. Gom mỗi 4 bit thành một ký tự cần 16 ký hiệu, dùng 0 đến 9 và A đến F để viết gọn bằng 2 ký tự."
+    },
+    {
+      "id": "concept-hex-digits",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Cơ số 16: chữ số 0 đến 9 và A đến F",
+      "body": "Hệ thập lục phân (Hexadecimal) có cơ số (radix) 16, gồm 0 đến 9 và A=10 tới F=15. Trọng số từng hàng tăng theo 1, 16, 256.",
+      "termReveal": {
+        "label": "Giá trị vị trí HEX",
+        "term": "10 (HEX) = 16 · A3 (HEX) = 10×16 + 3 = 163",
+        "note": "Trong hệ 16, chữ số 9 nhỏ hơn A (10), F (15) và 10 (16). Muốn đổi DEC sang HEX, chia liên tiếp cho 16 lấy dư viết ngược."
+      }
+    },
+    {
+      "id": "concept-hex-bin-oct",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "Gom 4 bit để đổi HEX ↔ BIN và bắt cầu sang OCT",
+      "body": "Mỗi ký tự HEX ứng đúng 4 bit theo trọng số 8-4-2-1. Muốn đổi HEX sang OCT, bung từng ký tự HEX ra 4 bit rồi gom lại từ phải sang trái từng cụm 3 bit.",
+      "termReveal": {
+        "label": "Ví dụ bắt cầu qua nhị phân",
+        "term": "FF (HEX) = 1111 1111 (BIN) = 377 (OCT) = 255",
+        "note": "Vì cùng bằng 255 trong hệ thập phân nên hiệu giữa FF (HEX) và 377 (OCT) đúng bằng 0."
+      }
+    },
+    {
+      "id": "converter-hex",
+      "type": "base-converter",
+      "badge": "THỰC HÀNH ĐỔI SỐ",
+      "title": "Luyện đổi nhanh với hệ Thập lục phân",
+      "instruction": "Dùng lưới phím 0 đến F bên dưới để hoàn thành 4 phép đổi thường gặp trong đề thi.",
+      "challenges": [
+        {
+          "prompt": "Đổi số thập phân 150 sang hệ thập lục phân (cơ số 16).",
+          "fromBase": 10,
+          "value": "150",
+          "toBase": 16,
+          "target": "96",
+          "hint": "150 chia 16 được 9 dư 6, viết thành 96."
+        },
+        {
+          "prompt": "Đổi số thập lục phân A3 sang hệ thập phân (cơ số 10).",
+          "fromBase": 16,
+          "value": "A3",
+          "toBase": 10,
+          "target": "163",
+          "hint": "A bằng 10, nên A3 = 10 × 16 + 3 = 163."
+        },
+        {
+          "prompt": "Đổi số nhị phân 101110 sang hệ thập lục phân (cơ số 16).",
+          "fromBase": 2,
+          "value": "101110",
+          "toBase": 16,
+          "target": "2E",
+          "hint": "Tách từ phải sang trái thành 0010 (2) và 1110 (14 = E)."
+        },
+        {
+          "prompt": "Đổi số thập lục phân D5 sang hệ bát phân (cơ số 8).",
+          "fromBase": 16,
+          "value": "D5",
+          "toBase": 8,
+          "target": "325",
+          "hint": "Bung D5 thành 1101 0101, rồi gom 3 bit từ phải: 011 (3), 010 (2), 101 (5)."
+        }
+      ]
+    },
+    {
+      "id": "predict-hex-bridge",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "So sánh FF (HEX) và 377 (OCT)",
+      "prompt": "Số FF trong hệ thập lục phân lớn hơn số 377 trong hệ bát phân bao nhiêu đơn vị thập phân?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0 (hai số bằng nhau)",
+          "feedback": "Đúng. Cả FF (HEX) và 377 (OCT) đều ứng với 8 bit 1 liên tiếp (11111111) bằng 255."
+        },
+        {
+          "id": "b",
+          "label": "16",
+          "feedback": "Sai. Hãy đổi thử cả hai về 8 bit nhị phân: FF là 11111111, còn 377 là 11 111 111."
+        },
+        {
+          "id": "c",
+          "label": "256",
+          "feedback": "Sai. 256 lớn hơn cả giá trị của FF (255)."
+        }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "flip-hex",
+      "type": "flip-cards",
+      "badge": "LẬT THẺ NHỚ NHANH",
+      "title": "4 mốc HEX hay gặp",
+      "instruction": "Chạm từng thẻ để ôn bảng chữ cái và phép đổi.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "A, C, D, E, F bằng bao nhiêu?",
+          "back": "A = 10, B = 11, C = 12, D = 13, E = 14, F = 15."
+        },
+        {
+          "id": "c2",
+          "front": "C0 (HEX) đổi sang OCT thế nào?",
+          "back": "C = 1100, 0 = 0000 thành 11000000; gom 3 bit được 011 000 000 = 300 (OCT)."
+        },
+        {
+          "id": "c3",
+          "front": "1000 (DEC) đổi sang HEX thế nào?",
+          "back": "1000 chia 16 được 62 dư 8; 62 chia 16 được 3 dư 14 (E); đọc ngược là 3E8."
+        },
+        {
+          "id": "c4",
+          "front": "FE (HEX) sang nhị phân ra gì?",
+          "back": "Bung 4 bit: F = 1111, E = 1110, ghép lại đúng 8 bit là 11111110."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Điểm nhớ Bài 3",
+      "keyIdea": "Hệ thập lục phân (cơ số 16) dùng 0-9 và A-F, khớp gọn 4 bit mỗi ký tự và là cầu nối nhanh với nhị phân và bát phân.",
+      "mantra": "Cơ số 16, A là 10, gom 4 bit.",
+      "points": [
+        "Radix của HEX là 16; chữ cái A đến F đại diện 10 đến 15; hàng tăng theo 1, 16, 256.",
+        "Đổi BIN ↔ HEX bằng cách gom hoặc bung từng cụm 4 bit theo trọng số 8-4-2-1.",
+        "Đổi HEX ↔ OCT nhanh nhất là đi qua cầu nhị phân: bung 4 bit rồi gom lại 3 bit."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 11",
+      "title": "12 câu từ ngân hàng Chương 11",
+      "questionStts": [
+        403,
+        405,
+        415,
+        390,
+        411,
+        391,
+        408,
+        392,
+        407,
+        402,
+        395,
+        396
+      ],
+      "customExplanations": {
+        "390": {
+          "whyRight": "25 chia 16 được 1 dư 9, nên 25 thập phân viết sang hệ 16 là 19.",
+          "distractors": "1B là 27, 1F là 31 và 25 hệ 16 bằng 37 thập phân."
+        },
+        "391": {
+          "whyRight": "A bằng 10 nên A3 (HEX) = 10 × 16 + 3 = 163.",
+          "distractors": "179 là B3, 169 là A9 và 173 là AD trong hệ thập lục phân."
+        },
+        "392": {
+          "whyRight": "Tách 101110 thành 0010 (2) và 1110 (14 = E), kết quả là 2E.",
+          "distractors": "3A là 111010, 2D là 101101 và 3C là 111100."
+        },
+        "395": {
+          "whyRight": "D5 = 1101 0101 (BIN), gom 3 bit từ phải thành 011 010 101 = 325 (OCT).",
+          "distractors": "323 là D3, 335 là DD và 341 là E1 trong hệ thập lục phân."
+        },
+        "396": {
+          "whyRight": "FF (HEX) = 15 × 16 + 15 = 255; 377 (OCT) = 3 × 64 + 7 × 8 + 7 = 255; hiệu là 0.",
+          "distractors": "Hai số cùng biểu diễn 8 bit 1 liên tiếp nên không chênh nhau 1, 16 hay 256."
+        },
+        "402": {
+          "whyRight": "C0 = 1100 0000 (BIN), gom 3 bit từ phải thành 011 000 000 = 300 (OCT).",
+          "distractors": "301 là C1, 240 là A0 và 310 là C8 trong hệ thập lục phân."
+        },
+        "403": {
+          "whyRight": "Hệ thập lục phân (Hexadecimal) dùng 16 ký hiệu nên cơ số (radix) là 16.",
+          "distractors": "2 là nhị phân, 8 là bát phân và 10 là hệ thập phân."
+        },
+        "405": {
+          "whyRight": "Chữ số 1 trong 10 (HEX) đứng ở cột 16^1 nên mang giá trị thập phân là 16.",
+          "distractors": "1 là cột 16^0, 10 là nhầm hệ thập phân, 256 là cột 16^2."
+        },
+        "407": {
+          "whyRight": "Bung 4 bit cho từng ký tự: F = 1111 và E = 1110, ghép thành 11111110.",
+          "distractors": "11111100 là FC, 11101111 là EF và 11111011 là FB."
+        },
+        "408": {
+          "whyRight": "1000 = 3 × 256 + 14 × 16 + 8; với 14 là E nên kết quả là 3E8.",
+          "distractors": "3D8 là 984, 3E0 là 992 và 400 (HEX) là 1024."
+        },
+        "411": {
+          "whyRight": "150 chia 16 được 9 dư 6, viết trong hệ thập lục phân là 96.",
+          "distractors": "A6 là 166, 9E là 158 và F0 là 240 trong hệ thập phân."
+        },
+        "415": {
+          "whyRight": "Quy đổi sang thập phân: 9 là 9, A là 10, F là 15, 10 là 16 nên 9 nhỏ nhất.",
+          "distractors": "Các chữ cái A, F và số hai chữ số 10 đều có giá trị từ 10 trở lên."
+        }
+      }
+    }
+  ]
+}

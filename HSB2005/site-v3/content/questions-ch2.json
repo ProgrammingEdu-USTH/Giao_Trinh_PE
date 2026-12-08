@@ -1,0 +1,551 @@
+{
+  "meta": {
+    "source": "416-cau-hoi-cntt.xlsx",
+    "chapter": "Chương 2",
+    "chapterKey": "ch2",
+    "total": 36,
+    "generatedAt": "2026-12-08"
+  },
+  "questions": [
+    {
+      "stt": 7,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Dễ",
+      "question": "Vỏ máy chứa các thành phần điện tử của máy tính được sử dụng để xử lý dữ liệu được gọi là gì?",
+      "correctAnswer": "Đơn vị hệ thống (System unit)",
+      "wrongAnswers": [
+        "Bo mạch chủ (Motherboard)",
+        "Bộ xử lý trung tâm (CPU)",
+        "Bộ nhớ (Memory)"
+      ],
+      "pinpoint": "Trang 12: Định nghĩa về System Unit."
+    },
+    {
+      "stt": 8,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Dễ",
+      "question": "Thành phần nào trong CPU chỉ đạo và điều phối hầu hết các hoạt động trong máy tính?",
+      "correctAnswer": "Khối điều khiển (Control unit)",
+      "wrongAnswers": [
+        "Khối số học/logic (ALU)",
+        "Thanh ghi (Register)",
+        "Bộ nhớ đệm (Cache)"
+      ],
+      "pinpoint": "Trang 13: Các thành phần của Processor."
+    },
+    {
+      "stt": 9,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Dễ",
+      "question": "Hệ thống số chỉ sử dụng hai chữ số duy nhất, 0 và 1, được gọi là gì?",
+      "correctAnswer": "Hệ nhị phân (Binary system)",
+      "wrongAnswers": [
+        "Hệ thập phân (Decimal system)",
+        "Hệ thập lục phân (Hexadecimal system)",
+        "Hệ bát phân (Octal system)"
+      ],
+      "pinpoint": "Trang 14: Data Representation và hệ nhị phân."
+    },
+    {
+      "stt": 10,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Dễ",
+      "question": "Khi 8 bit được nhóm lại thành một đơn vị, chúng tạo thành một ...?",
+      "correctAnswer": "Byte",
+      "wrongAnswers": [
+        "Kilobyte",
+        "Bit",
+        "Gigabyte"
+      ],
+      "pinpoint": "Trang 14: Định nghĩa về Bit và Byte."
+    },
+    {
+      "stt": 11,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Dễ",
+      "question": "Loại bộ nhớ nào lưu trữ vĩnh viễn dữ liệu và chỉ thị, và không bị mất đi khi tắt nguồn?",
+      "correctAnswer": "ROM (Read-Only Memory)",
+      "wrongAnswers": [
+        "RAM (Random Access Memory)",
+        "Cache",
+        "Virtual Memory"
+      ],
+      "pinpoint": "Trang 18: Định nghĩa về Read-Only Memory."
+    },
+    {
+      "stt": 47,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Thành phần nào của bộ xử lý (CPU) thực hiện các phép toán số học, so sánh và các phép toán khác?",
+      "correctAnswer": "Khối số học/logic (ALU)",
+      "wrongAnswers": [
+        "Khối điều khiển (Control Unit)",
+        "Thanh ghi (Registers)",
+        "Bus hệ thống (System Bus)"
+      ],
+      "pinpoint": "Trang 13: Các thành phần của Processor - ALU."
+    },
+    {
+      "stt": 48,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Loại bộ nhớ nào được sử dụng để tăng tốc độ xử lý của máy tính bằng cách lưu trữ các chỉ thị và dữ liệu thường được sử dụng?",
+      "correctAnswer": "Bộ nhớ đệm (Cache)",
+      "wrongAnswers": [
+        "RAM",
+        "ROM",
+        "Flash Memory"
+      ],
+      "pinpoint": "Trang 17: Định nghĩa về Cache."
+    },
+    {
+      "stt": 49,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt chính giữa RAM động (DRAM) và RAM tĩnh (SRAM) là gì?",
+      "correctAnswer": "SRAM nhanh hơn và đắt hơn DRAM, và không cần phải làm mới thường xuyên.",
+      "wrongAnswers": [
+        "DRAM nhanh hơn SRAM.",
+        "SRAM mất dữ liệu khi tắt nguồn, còn DRAM thì không.",
+        "DRAM được sử dụng cho bộ nhớ cache, còn SRAM cho bộ nhớ chính."
+      ],
+      "pinpoint": "Trang 17: Types of Memory - DRAM vs SRAM."
+    },
+    {
+      "stt": 68,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Khó",
+      "question": "Trong bốn bước của một Chu kỳ máy (Machine Cycle), bước nào KHÔNG liên quan trực tiếp đến các thành phần bên trong CPU (Control Unit, ALU)?",
+      "correctAnswer": "Không có bước nào, tất cả đều liên quan đến các thành phần của CPU.",
+      "wrongAnswers": [
+        "Fetch (Nạp lệnh)",
+        "Decode (Giải mã)",
+        "Store (Lưu trữ)"
+      ],
+      "pinpoint": "Trang 14: The Steps in a Machine Cycle."
+    },
+    {
+      "stt": 83,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Dễ",
+      "question": "Một mảnh vật liệu bán dẫn nhỏ, thường là silicon, trên đó các mạch tích hợp được khắc, được gọi là gì?",
+      "correctAnswer": "Computer chip (Chip máy tính)",
+      "wrongAnswers": [
+        "Motherboard (Bo mạch chủ)",
+        "Processor (Bộ xử lý)",
+        "Transistor"
+      ],
+      "pinpoint": "Trang 12: Định nghĩa về Computer chip."
+    },
+    {
+      "stt": 84,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa bộ nhớ 'volatile' và 'nonvolatile' là gì?",
+      "correctAnswer": "Bộ nhớ volatile mất nội dung khi tắt nguồn, trong khi nonvolatile thì không.",
+      "wrongAnswers": [
+        "Bộ nhớ nonvolatile nhanh hơn volatile.",
+        "RAM là nonvolatile, ROM là volatile.",
+        "Bộ nhớ volatile dùng để lưu trữ lâu dài."
+      ],
+      "pinpoint": "Trang 17: Types of Memory - Volatile and Nonvolatile."
+    },
+    {
+      "stt": 85,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Loại bộ nhớ đệm (cache) nào được tích hợp trực tiếp vào chip xử lý và có dung lượng nhỏ nhất?",
+      "correctAnswer": "L1 cache",
+      "wrongAnswers": [
+        "L2 cache",
+        "L3 cache",
+        "RAM cache"
+      ],
+      "pinpoint": "Trang 18: Các loại Memory Cache."
+    },
+    {
+      "stt": 86,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Dễ",
+      "question": "Điểm mà một thiết bị ngoại vi gắn vào hoặc giao tiếp với một đơn vị hệ thống được gọi là gì?",
+      "correctAnswer": "Port (Cổng)",
+      "wrongAnswers": [
+        "Bus",
+        "Slot (Khe cắm)",
+        "Bay (Khay)"
+      ],
+      "pinpoint": "Trang 18: Định nghĩa về Port."
+    },
+    {
+      "stt": 87,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Dễ",
+      "question": "Kênh điện trong mạch máy tính mà các bit truyền đi được gọi là gì?",
+      "correctAnswer": "Bus",
+      "wrongAnswers": [
+        "Port (Cổng)",
+        "Socket",
+        "Trace"
+      ],
+      "pinpoint": "Trang 19: Định nghĩa về Buses."
+    },
+    {
+      "stt": 143,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Loại RAM nào cần được làm mới (re-energized) liên tục để không mất nội dung?",
+      "correctAnswer": "Dynamic RAM (DRAM)",
+      "wrongAnswers": [
+        "Static RAM (SRAM)",
+        "Magnetoresistive RAM (MRAM)",
+        "Flash RAM"
+      ],
+      "pinpoint": "Trang 17: Types of Memory - Dynamic RAM."
+    },
+    {
+      "stt": 144,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Công nghệ CMOS (Complementary Metal-Oxide Semiconductor) được sử dụng trong các chip nhớ vì lý do chính nào?",
+      "correctAnswer": "Nó cung cấp tốc độ cao và tiêu thụ ít năng lượng.",
+      "wrongAnswers": [
+        "Nó rẻ hơn các công nghệ khác.",
+        "Nó có dung lượng lưu trữ lớn nhất.",
+        "Nó không bị mất dữ liệu khi tắt nguồn."
+      ],
+      "pinpoint": "Trang 18: Định nghĩa về CMOS."
+    },
+    {
+      "stt": 145,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Khó",
+      "question": "Tốc độ truy cập bộ nhớ (Memory Access Time) ảnh hưởng trực tiếp đến yếu tố nào của máy tính?",
+      "correctAnswer": "Tốc độ xử lý dữ liệu của máy tính.",
+      "wrongAnswers": [
+        "Dung lượng lưu trữ của đĩa cứng.",
+        "Độ phân giải của màn hình.",
+        "Số lượng cổng kết nối."
+      ],
+      "pinpoint": "Trang 18: Memory Access Times."
+    },
+    {
+      "stt": 180,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Dễ",
+      "question": "1 Gigabyte (GB) xấp xỉ bao nhiêu byte?",
+      "correctAnswer": "1 tỷ byte",
+      "wrongAnswers": [
+        "1 triệu byte",
+        "1 nghìn byte",
+        "1 nghìn tỷ byte"
+      ],
+      "pinpoint": "Trang 16: Bảng Memory Sizes."
+    },
+    {
+      "stt": 191,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Khó",
+      "question": "Một terabyte (TB) xấp xỉ bao nhiêu byte?",
+      "correctAnswer": "1 nghìn tỷ byte",
+      "wrongAnswers": [
+        "1 tỷ byte",
+        "1 triệu byte",
+        "1 nghìn byte"
+      ],
+      "pinpoint": "Trang 16: Bảng Memory Sizes."
+    },
+    {
+      "stt": 202,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Mạch tinh thể thạch anh nhỏ mà bộ xử lý dựa vào để kiểm soát thời gian của tất cả các hoạt động máy tính được gọi là gì?",
+      "correctAnswer": "System clock (Đồng hồ hệ thống)",
+      "wrongAnswers": [
+        "Machine cycle",
+        "Control unit",
+        "BIOS"
+      ],
+      "pinpoint": "Trang 14: The System Clock."
+    },
+    {
+      "stt": 213,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Tiêu chuẩn nào, chẳng hạn như ASCII, cho phép các thành phần trong máy tính giao tiếp thành công với nhau?",
+      "correctAnswer": "Coding scheme (Lược đồ mã hóa)",
+      "wrongAnswers": [
+        "Protocol",
+        "Topology",
+        "Bus standard"
+      ],
+      "pinpoint": "Trang 15: Standards, such as those defined by ASCII..."
+    },
+    {
+      "stt": 225,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Khó",
+      "question": "Thứ tự chính xác của 4 bước trong một Chu kỳ Máy (Machine Cycle) là gì?",
+      "correctAnswer": "Fetch, Decode, Execute, Store",
+      "wrongAnswers": [
+        "Decode, Fetch, Execute, Store",
+        "Fetch, Execute, Decode, Store",
+        "Store, Fetch, Decode, Execute"
+      ],
+      "pinpoint": "Trang 13-14: Machine Cycle và Hình 7."
+    },
+    {
+      "stt": 226,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Loại bộ nhớ nào sử dụng điện tích từ thay vì điện tích điện để lưu trữ dữ liệu?",
+      "correctAnswer": "Magnetoresistive RAM (MRAM)",
+      "wrongAnswers": [
+        "Dynamic RAM (DRAM)",
+        "Static RAM (SRAM)",
+        "Flash memory"
+      ],
+      "pinpoint": "Trang 17: Types of Memory - MRAM."
+    },
+    {
+      "stt": 227,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Loại bộ nhớ không mất dữ liệu nào có thể được xóa bằng điện và ghi lại?",
+      "correctAnswer": "Flash memory",
+      "wrongAnswers": [
+        "RAM",
+        "ROM",
+        "Cache"
+      ],
+      "pinpoint": "Trang 18: Định nghĩa về Flash memory."
+    },
+    {
+      "stt": 255,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Một megabyte (MB) xấp xỉ bao nhiêu byte?",
+      "correctAnswer": "1 triệu byte",
+      "wrongAnswers": [
+        "1 nghìn byte",
+        "1 tỷ byte",
+        "1 nghìn tỷ byte"
+      ],
+      "pinpoint": "Trang 16: Bảng Memory Sizes."
+    },
+    {
+      "stt": 266,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Khó",
+      "question": "Tại sao việc truy cập dữ liệu trong bộ nhớ (RAM) nhanh hơn rất nhiều so với truy cập dữ liệu trên đĩa cứng (HDD)?",
+      "correctAnswer": "Vì RAM là điện tử và không có bộ phận chuyển động cơ học.",
+      "wrongAnswers": [
+        "Vì RAM có dung lượng lớn hơn.",
+        "Vì dữ liệu trên RAM được nén tốt hơn.",
+        "Vì CPU gần RAM hơn."
+      ],
+      "pinpoint": "Trang 18: Memory Access Times."
+    },
+    {
+      "stt": 277,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Dễ",
+      "question": "Đơn vị đo thời gian nào sau đây là nhanh nhất?",
+      "correctAnswer": "Picosecond",
+      "wrongAnswers": [
+        "Nanosecond",
+        "Microsecond",
+        "Millisecond"
+      ],
+      "pinpoint": "Trang 18: Memory Access Times."
+    },
+    {
+      "stt": 288,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Loại bộ nhớ đệm (cache) nào có dung lượng lớn hơn nhưng chậm hơn L1 cache một chút?",
+      "correctAnswer": "L2 cache",
+      "wrongAnswers": [
+        "L1 cache",
+        "L3 cache",
+        "Disk cache"
+      ],
+      "pinpoint": "Trang 18: Các loại Memory Cache."
+    },
+    {
+      "stt": 299,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "ASCII là một ví dụ về điều gì?",
+      "correctAnswer": "Một lược đồ mã hóa (coding scheme) để biểu diễn các ký tự.",
+      "wrongAnswers": [
+        "Một loại bộ nhớ máy tính.",
+        "Một giao thức mạng.",
+        "Một loại bus hệ thống."
+      ],
+      "pinpoint": "Trang 15: Standards, such as those defined by ASCII..."
+    },
+    {
+      "stt": 310,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Khó",
+      "question": "Tại sao bộ xử lý (CPU) được coi là 'bộ não' của máy tính?",
+      "correctAnswer": "Vì nó diễn giải và thực hiện hầu hết các chỉ thị để vận hành máy tính.",
+      "wrongAnswers": [
+        "Vì nó lưu trữ tất cả dữ liệu của máy tính.",
+        "Vì nó kết nối tất cả các thành phần lại với nhau.",
+        "Vì nó hiển thị thông tin cho người dùng."
+      ],
+      "pinpoint": "Trang 13: The processor... interprets and carries out the basic instructions..."
+    },
+    {
+      "stt": 321,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Khó",
+      "question": "Khi một người dùng nhấn phím 'A' trên bàn phím, điều gì xảy ra với mã quét (scan code) của phím đó?",
+      "correctAnswer": "Nó được gửi đến đơn vị hệ thống để chuyển đổi thành mã nhị phân ASCII.",
+      "wrongAnswers": [
+        "Nó được gửi trực tiếp đến màn hình để hiển thị.",
+        "Nó được lưu trữ vĩnh viễn trong ROM.",
+        "Nó được gửi đến máy in."
+      ],
+      "pinpoint": "Trang 16: Hình 9, 'How a Letter Is Converted to Binary Form and Back'."
+    },
+    {
+      "stt": 332,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Khó",
+      "question": "Nếu một máy tính có bus hệ thống 64-bit, điều này có nghĩa là gì?",
+      "correctAnswer": "Nó có thể truyền 64 bit dữ liệu cùng một lúc.",
+      "wrongAnswers": [
+        "Nó có 64 cổng kết nối.",
+        "Bộ xử lý của nó có 64 lõi.",
+        "Nó chỉ có thể chạy hệ điều hành 64-bit."
+      ],
+      "pinpoint": "Trang 19: Buses (suy luận từ định nghĩa)."
+    },
+    {
+      "stt": 343,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Dễ",
+      "question": "Khoảng 1 tỷ byte được gọi là gì?",
+      "correctAnswer": "Gigabyte (GB)",
+      "wrongAnswers": [
+        "Megabyte (MB)",
+        "Kilobyte (KB)",
+        "Terabyte (TB)"
+      ],
+      "pinpoint": "Trang 16: Bảng Memory Sizes."
+    },
+    {
+      "stt": 354,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Trung bình",
+      "question": "Tại sao bo mạch chủ (motherboard) được coi là thành phần cốt lõi của đơn vị hệ thống?",
+      "correctAnswer": "Vì nó là bo mạch chính kết nối tất cả các thành phần điện tử lại với nhau.",
+      "wrongAnswers": [
+        "Vì nó xử lý tất cả các phép tính.",
+        "Vì nó lưu trữ hệ điều hành.",
+        "Vì nó hiển thị đồ họa ra màn hình."
+      ],
+      "pinpoint": "Trang 12: The motherboard... is the main circuit board of the system unit."
+    },
+    {
+      "stt": 365,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Khó",
+      "question": "Tại sao một byte (8 bit) có thể biểu diễn được 256 ký tự khác nhau?",
+      "correctAnswer": "Vì 2 mũ 8 bằng 256.",
+      "wrongAnswers": [
+        "Vì hệ thống ASCII chỉ có 256 ký tự.",
+        "Vì máy tính chỉ có thể xử lý 256 lệnh cùng lúc.",
+        "Vì đó là một tiêu chuẩn ngẫu nhiên được đặt ra."
+      ],
+      "pinpoint": "Trang 14: 'A byte provides enough different combinations of 0s and 1s to represent 256 individual characters.'"
+    },
+    {
+      "stt": 376,
+      "chapter": "Chương 2",
+      "chapterKey": "ch2",
+      "session": "Chương 2",
+      "difficulty": "Dễ",
+      "question": "Các khe cắm trên bo mạch chủ được sử dụng để làm gì?",
+      "correctAnswer": "Để lắp các card mở rộng (adapter cards).",
+      "wrongAnswers": [
+        "Để lắp CPU.",
+        "Để lắp RAM.",
+        "Để kết nối các thiết bị ngoại vi."
+      ],
+      "pinpoint": "Trang 13: Hình 6 - The motherboard."
+    }
+  ]
+}

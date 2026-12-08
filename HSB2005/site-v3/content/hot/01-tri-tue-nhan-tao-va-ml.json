@@ -1,0 +1,212 @@
+{
+  "id": "hot/01-tri-tue-nhan-tao-va-ml",
+  "chapter": "hot",
+  "chapterTitle": "Hot Topics: AI, An ninh mạng và 4.0",
+  "lessonNumber": 1,
+  "title": "Trí tuệ nhân tạo và Học máy",
+  "subtitle": "AI, ML, Deep Learning, ANI/AGI, NLP, Computer Vision và Robotics",
+  "estimatedMinutes": 6,
+  "coveredStts": [
+    80,
+    131,
+    132,
+    133,
+    175,
+    176,
+    200,
+    211,
+    252,
+    264,
+    275,
+    297,
+    308,
+    374
+  ],
+  "questionsSource": "content/questions-hot.json",
+  "nextLessonId": "hot/02-an-ninh-mang-hien-dai",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "HOT TOPICS · BÀI 1/3",
+      "title": "Trợ lý giọng nói và máy quét gian lận hoạt động ra sao?",
+      "body": "Bạn hỏi điện thoại xem trời có mưa, cùng lúc ngân hàng tự chặn một giao dịch thẻ lạ. Hai việc đó dùng các tầng khác nhau của AI.",
+      "rigId": "hot-ai-stack"
+    },
+    {
+      "id": "concept-layers-types",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/3",
+      "title": "Ba lớp lồng nhau: AI, Machine Learning và Deep Learning",
+      "body": "Trí tuệ nhân tạo (AI) là lĩnh vực rộng mô phỏng trí thông minh con người. Học máy (Machine Learning, ML) là tập con của AI, còn Học sâu (Deep Learning) là tập con của ML.",
+      "termReveal": {
+        "label": "Phân loại năng lực AI",
+        "term": "ANI vs AGI",
+        "note": "ANI (Artificial Narrow Intelligence) làm giỏi một việc hẹp như Siri, Alexa. AGI (Artificial General Intelligence) hướng tới trí thông minh ngang người trên nhiều nhiệm vụ."
+      }
+    },
+    {
+      "id": "concept-ml-paradigms",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/3",
+      "title": "Máy học bằng nhãn hay bằng thưởng phạt?",
+      "body": "Học có giám sát (Supervised Learning) học từ dữ liệu đã gắn nhãn. Học tăng cường (Reinforcement Learning) dạy máy qua cơ chế thưởng đúng, phạt sai.",
+      "termReveal": {
+        "label": "Ứng dụng thực tế",
+        "term": "Phát hiện gian lận & Xe tự lái",
+        "note": "Tổ chức tài chính dùng Machine Learning gắn cờ giao dịch gian lận; xe tự lái dùng Reinforcement Learning phản ứng trước tình huống giao thông phức tạp."
+      }
+    },
+    {
+      "id": "concept-subfields",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 3/3",
+      "title": "Ba nhánh ứng dụng quen mặt: NLP, Thị giác và Robot",
+      "body": "NLP (Natural Language Processing) giúp chatbot đọc, hiểu và tạo ngôn ngữ người. Thị giác máy tính (Computer Vision) đọc ảnh MRI, X-quang. Robotics điều khiển cánh tay lắp ráp ô tô.",
+      "optionalDeepDive": {
+        "title": "AI theo ngành",
+        "body": "Ngân hàng dùng AI chống gian lận thẻ thuộc ngành Tài chính (Finance); nền tảng tự chấm điểm và gợi ý bài học cho sinh viên thuộc ngành Giáo dục (Education)."
+      }
+    },
+    {
+      "id": "sort-ai",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Ghép đúng nhánh AI cho từng bài toán",
+      "instruction": "Chạm từng ví dụ đời thực rồi chạm đúng nhánh AI xử lý.",
+      "columns": [
+        {
+          "id": "nlp",
+          "label": "Ngôn ngữ (NLP)"
+        },
+        {
+          "id": "cv",
+          "label": "Hình ảnh (Computer Vision)"
+        },
+        {
+          "id": "rl",
+          "label": "Quyết định & Robot (RL / Robotics)"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Chatbot đọc và trả lời câu hỏi của khách hàng",
+          "colId": "nlp",
+          "feedback": "Đúng. NLP xử lý ngôn ngữ tự nhiên của con người."
+        },
+        {
+          "id": "i2",
+          "label": "Phần mềm soi ảnh X-quang và MRI hỗ trợ bác sĩ",
+          "colId": "cv",
+          "feedback": "Đúng. Computer Vision phân tích hình ảnh y tế."
+        },
+        {
+          "id": "i3",
+          "label": "Xe tự lái chọn cách rẽ và phanh theo cơ chế thưởng phạt",
+          "colId": "rl",
+          "feedback": "Đúng. Đây là bài toán của Reinforcement Learning."
+        },
+        {
+          "id": "i4",
+          "label": "Robot hàn khung trên dây chuyền nhà máy ô tô",
+          "colId": "rl",
+          "feedback": "Đúng. Thuộc nhánh Robotics and Autonomous Systems."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Điểm nhớ Bài 1",
+      "keyIdea": "AI chứa ML và ML chứa Deep Learning; mỗi nhánh như NLP, Computer Vision, Reinforcement Learning và Robotics giải một bài toán riêng.",
+      "mantra": "AI rộng, ML học mẫu, đúng nhánh đúng việc.",
+      "points": [
+        "AI là lĩnh vực rộng nhất; ML là tập con của AI; Deep Learning là tập con của ML.",
+        "ANI chuyên một tác vụ (Siri, Alexa); AGI thông minh ngang người trên nhiều nhiệm vụ.",
+        "Supervised học từ dữ liệu gắn nhãn; Reinforcement học qua thưởng phạt (xe tự lái); NLP xử lý chữ; CV xử lý ảnh; Robotics điều khiển máy tự hành."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · HOT TOPICS",
+      "title": "14 câu từ ngân hàng Hot Topics",
+      "questionStts": [
+        131,
+        374,
+        132,
+        200,
+        133,
+        252,
+        297,
+        80,
+        175,
+        308,
+        211,
+        275,
+        176,
+        264
+      ],
+      "customExplanations": {
+        "80": {
+          "whyRight": "Phân tích mẫu giao dịch để gắn cờ gian lận là ứng dụng điển hình của Machine Learning.",
+          "distractors": "NLP xử lý văn bản, Computer Vision xử lý ảnh, Robotics điều khiển cơ khí."
+        },
+        "131": {
+          "whyRight": "Artificial Intelligence (AI) tập trung tạo hệ thống mô phỏng trí thông minh con người.",
+          "distractors": "ML và Deep Learning là nhánh con của AI; Data Science rộng về phân tích dữ liệu."
+        },
+        "132": {
+          "whyRight": "Siri và Alexa chuyên xử lý lệnh giọng nói hẹp nên thuộc Artificial Narrow Intelligence (ANI).",
+          "distractors": "AGI ngang người trên mọi việc; ASI vượt xa người và hiện chưa tồn tại."
+        },
+        "133": {
+          "whyRight": "Supervised Learning huấn luyện mô hình trên các cặp đầu vào và đầu ra đã gắn nhãn.",
+          "distractors": "Unsupervised dùng dữ liệu không nhãn; Reinforcement học qua phần thưởng và hình phạt."
+        },
+        "175": {
+          "whyRight": "Natural Language Processing (NLP) giúp máy tính đọc, hiểu và tạo ngôn ngữ con người.",
+          "distractors": "Computer Vision xử lý ảnh, ML là nền học chung, Robotics điều khiển robot vật lý."
+        },
+        "176": {
+          "whyRight": "Ngân hàng phát hiện gian lận thẻ tín dụng thuộc ứng dụng AI trong ngành Tài chính (Finance).",
+          "distractors": "Giáo dục lo học tập, Y tế lo khám chữa bệnh, Sản xuất lo dây chuyền nhà máy."
+        },
+        "200": {
+          "whyRight": "Artificial General Intelligence (AGI) đạt mức thông minh tương đương người trên nhiều tác vụ.",
+          "distractors": "ANI chỉ giỏi một việc hẹp; ASI vượt trí tuệ con người; Deep Learning là kỹ thuật mạng nơ-ron."
+        },
+        "211": {
+          "whyRight": "Phân tích hình ảnh MRI và X-quang thuộc nhánh Computer Vision (Thị giác máy tính).",
+          "distractors": "NLP làm việc với chữ và giọng nói; Robotics điều khiển máy; RL học chuỗi quyết định."
+        },
+        "252": {
+          "whyRight": "Reinforcement Learning học chuỗi quyết định qua việc thưởng hành vi đúng và phạt hành vi sai.",
+          "distractors": "Supervised học từ nhãn sẵn; Unsupervised tự gom cụm; Deep Learning là kiến trúc mạng."
+        },
+        "264": {
+          "whyRight": "Tự chấm điểm, gợi ý nội dung học và phân tích sinh viên thuộc lĩnh vực Giáo dục (Education).",
+          "distractors": "Tài chính lo tiền tệ, Y tế lo bệnh nhân, Giao thông lo phương tiện di chuyển."
+        },
+        "275": {
+          "whyRight": "Robot trên dây chuyền lắp ráp ô tô thuộc nhánh Robotics and Autonomous Systems.",
+          "distractors": "NLP xử lý ngôn ngữ, Computer Vision xử lý ảnh, Deep Learning là thuật toán học."
+        },
+        "297": {
+          "whyRight": "Xe tự lái học cách phản ứng trong giao thông phức tạp qua Reinforcement Learning.",
+          "distractors": "Supervised và Unsupervised không học theo vòng phản hồi thưởng phạt theo thời gian."
+        },
+        "308": {
+          "whyRight": "Chatbot hiểu và trả lời câu hỏi người dùng bằng Natural Language Processing (NLP).",
+          "distractors": "Computer Vision xử lý hình ảnh; Reinforcement Learning học qua tương tác thưởng phạt."
+        },
+        "374": {
+          "whyRight": "AI là vòng tròn lớn nhất, ML là tập con của AI và Deep Learning nằm trong ML.",
+          "distractors": "Ba khái niệm lồng nhau theo cấp độ, không tách rời và không đối lập nhau."
+        }
+      }
+    }
+  ]
+}

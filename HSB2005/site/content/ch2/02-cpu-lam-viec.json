@@ -1,0 +1,238 @@
+{
+  "id": "ch2/02-cpu-lam-viec",
+  "chapter": "ch2",
+  "chapterTitle": "Chương 2: System Unit",
+  "lessonNumber": 2,
+  "title": "CPU làm việc",
+  "subtitle": "Control unit, ALU, chu kỳ máy và đồng hồ hệ thống",
+  "estimatedMinutes": 7,
+  "storyContext": "Quán Cà Phê Sách — Minh gõ hóa đơn 2 ly × 35.000đ và xem con chip CPU xử lý phép tính trong 1 phần tỷ giây.",
+  "coveredStts": [8, 47, 68, 202, 225, 310],
+  "questionsSource": "content/questions-ch2.json",
+  "nextLessonId": "ch2/03-bit-byte-ascii",
+  "screens": [
+    {
+      "id": "story",
+      "type": "story",
+      "badge": "BÀI 2/4 · MỞ ĐẦU",
+      "title": "Một phép nhân trong 1 phần tỷ giây",
+      "illustration": "minh-order-calc",
+      "body": "Giả sử bạn là Minh. Khách gọi 2 ly cà phê sữa, giá 35.000đ mỗi ly. Bạn bấm 2 × 35 trên máy thu ngân và số 70 hiện ra gần như tức thì.",
+      "callout": "Câu hỏi của Minh: bên trong con chip CPU, bộ phận nào nhận lệnh và máy đã đi qua mấy bước để ra số 70?"
+    },
+    {
+      "id": "concept-cpu-parts",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/3",
+      "title": "Bộ não của máy chia làm hai vai",
+      "illustration": "cpu-kitchen",
+      "body": "CPU được ví như bộ não vì nó diễn giải và thực hiện hầu hết chỉ thị vận hành máy — không phải vì nó chứa hết tệp tin. Giống một quầy bếp nhỏ, CPU chia việc rõ ràng cho hai bộ phận chính.",
+      "termReveal": {
+        "label": "Hai bộ phận cốt lõi bên trong CPU là",
+        "term": "Control Unit & ALU",
+        "note": "Một bên chỉ đạo, điều phối lệnh; bên kia trực tiếp tính toán và so sánh."
+      },
+      "compare": [
+        {
+          "leftTitle": "Khối điều khiển (Control unit)",
+          "leftText": "Như bếp trưởng: chỉ đạo, điều phối hầu hết hoạt động và dịch phiếu lệnh.",
+          "rightTitle": "Khối số học/logic (ALU)",
+          "rightText": "Như đầu bếp: thực hiện phép cộng trừ nhân chia, so sánh và phép toán logic."
+        }
+      ],
+      "optionalDeepDive": {
+        "title": "Đào sâu từ sách (không bắt buộc)",
+        "body": "Ngay cạnh Control Unit và ALU còn có các thanh ghi (registers) — giống mẩu giấy nhớ cực nhanh nằm trong CPU để giữ tạm số 2, số 35 và kết quả 70 trong lúc tính."
+      }
+    },
+    {
+      "id": "predict-cycle",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "CPU làm 4 việc theo thứ tự nào?",
+      "prompt": "Để tính 2 × 35, CPU cần: lấy lệnh từ bộ nhớ (Fetch), dịch lệnh (Decode), tính toán (Execute), và cất kết quả (Store). Thứ tự hợp lý là gì?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Decode → Fetch → Execute → Store",
+          "feedback": "Chưa hợp lý. Bạn không thể dịch tờ phiếu lệnh trước khi lấy tờ phiếu đó về tay."
+        },
+        {
+          "id": "b",
+          "label": "Fetch → Decode → Execute → Store",
+          "feedback": "Đúng. Lấy lệnh về, dịch xem cần làm gì, thực hiện phép tính, rồi cất kết quả. Sách gọi vòng 4 bước này là Chu kỳ máy (Machine cycle)."
+        },
+        {
+          "id": "c",
+          "label": "Fetch → Execute → Decode → Store",
+          "feedback": "Chưa khớp. Nếu chưa dịch lệnh, ALU sẽ không biết phải cộng hay nhân hai con số."
+        }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "stepper-machine-cycle",
+      "type": "stepper",
+      "badge": "MÔ PHỎNG CHU KỲ MÁY",
+      "title": "Chạy từng bước phép tính 2 × 35 = 70",
+      "instruction": "Bấm 'Bước tiếp' để theo dõi gói dữ liệu đi qua đủ 4 bước của một Machine Cycle.",
+      "problemBanner": "Hóa đơn của Minh: 2 ly × 35 nghìn đồng = ?",
+      "steps": [
+        {
+          "num": 1,
+          "code": "Fetch",
+          "title": "Nạp lệnh",
+          "activeNode": "ram-to-cu",
+          "packet": "Lệnh: 2 × 35",
+          "ramState": "Giữ lệnh 2 × 35",
+          "cuState": "Nhận lệnh từ RAM",
+          "aluState": "Đang chờ lệnh",
+          "summary": "Control Unit lấy lệnh 'nhân 2 với 35' và dữ liệu từ bộ nhớ RAM nạp vào bên trong CPU."
+        },
+        {
+          "num": 2,
+          "code": "Decode",
+          "title": "Giải mã",
+          "activeNode": "cu",
+          "packet": "Tín hiệu: NHÂN",
+          "ramState": "Chờ kết quả",
+          "cuState": "Dịch: nhân 2 với 35",
+          "aluState": "Nhận lệnh NHÂN",
+          "summary": "Control Unit dịch lệnh thành tín hiệu mà máy hiểu được, rồi gửi lệnh và hai con số sang ALU."
+        },
+        {
+          "num": 3,
+          "code": "Execute",
+          "title": "Thực thi",
+          "activeNode": "alu",
+          "packet": "2 × 35 = 70",
+          "ramState": "Chờ kết quả",
+          "cuState": "Giám sát nhịp",
+          "aluState": "Tính 2 × 35 → 70",
+          "summary": "Khối số học/logic (ALU) thực hiện phép nhân số học và tạo ra kết quả 70 trên thanh ghi."
+        },
+        {
+          "num": 4,
+          "code": "Store",
+          "title": "Lưu trữ",
+          "activeNode": "alu-to-ram",
+          "packet": "Kết quả: 70",
+          "ramState": "Ghi kết quả 70",
+          "cuState": "Điều phối lưu",
+          "aluState": "Chuyển 70 ra RAM",
+          "summary": "Kết quả 70 được ghi ra bộ nhớ RAM dưới sự điều phối của Control Unit. Cả 4 bước đều có sự tham gia của CPU."
+        }
+      ]
+    },
+    {
+      "id": "naive-pipeline",
+      "type": "naive-fail",
+      "badge": "THỬ CÁCH NGÂY THƠ",
+      "title": "Pha 3 ly cà phê theo kiểu chờ xong từng ly",
+      "illustration": "pipeline-coffee",
+      "naiveLabel": "Cách ngây thơ",
+      "naiveText": "Mỗi ly cần 4 công đoạn: nhận đơn, xay hạt, chiết suất, rót ly — mỗi bước mất 1 phút. Thử làm xong hẳn ly 1 mới bắt đầu nhận đơn ly 2.",
+      "failStat": "3 ly mất 3 × 4 = 12 phút. Trong lúc rót ly 1, cả máy xay lẫn máy chiết đều đứng không.",
+      "fixButton": "Vậy cách sửa là gì?",
+      "fixLabel": "Cách sửa",
+      "fixText": "Xếp gối đầu: vừa đẩy ly 1 sang xay hạt là nhận ngay đơn ly 2. 3 ly chỉ còn 6 phút. CPU dùng đúng cách này: nạp lệnh sau trước khi lệnh trước hoàn tất.",
+      "termName": "Pipelining (Xử lý đường ống)"
+    },
+    {
+      "id": "concept-clock",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 3/3",
+      "title": "Thứ gì giữ nhịp cho mọi hoạt động?",
+      "illustration": "clock-metronome",
+      "body": "Hàng tỷ phép tính mỗi giây cần một nhịp chung để không giẫm chân nhau. Trên bo mạch có một mạch tinh thể thạch anh nhỏ rung đều đặn, phát xung điện kiểm soát thời gian cho toàn bộ máy tính.",
+      "termReveal": {
+        "label": "Mạch tinh thể thạch anh giữ nhịp đó gọi là",
+        "term": "Đồng hồ hệ thống (System clock)",
+        "note": "Đo bằng Gigahertz (GHz): 3 GHz nghĩa là 3 tỷ nhịp tích-tắc mỗi giây."
+      },
+      "compare": [
+        {
+          "leftTitle": "Xung nhịp (GHz)",
+          "leftText": "Tốc độ gõ nhịp của đồng hồ: 3 GHz = 3 tỷ nhịp mỗi giây.",
+          "rightTitle": "Đa nhân (Multi-core)",
+          "rightText": "Dual-core hoặc Quad-core: đặt 2–4 nhân xử lý chạy song song trong 1 chip."
+        }
+      ],
+      "optionalDeepDive": {
+        "title": "Đào sâu từ sách — chỗ dễ nhầm (không bắt buộc)",
+        "body": "GHz cao hơn không phải yếu tố duy nhất quyết định máy nhanh. Một chip nhiều nhân, thiết kế mới và có quạt/tấm tản nhiệt (heat sink) tốt vẫn có thể vượt chip GHz cao hơn. Nhiệt quá cao sẽ làm chip phải tự giảm nhịp để bảo vệ mạch."
+      }
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "ĐÚC KẾT BÀI 2/4",
+      "title": "Ý cốt lõi của CPU",
+      "keyIdea": "CPU là bộ não diễn giải và thực thi lệnh bằng Control Unit và ALU, lặp chu kỳ 4 bước theo nhịp của đồng hồ hệ thống.",
+      "mantra": "Nạp, dịch, tính, lưu.",
+      "points": [
+        "Control Unit điều phối và giải mã; ALU tính toán và so sánh.",
+        "Chu kỳ máy gồm 4 bước: Fetch → Decode → Execute → Store (cả 4 đều liên quan CPU).",
+        "System clock là mạch tinh thể thạch anh kiểm soát nhịp toàn máy."
+      ],
+      "bridge": "Bài 2/4 xong. Minh đã thấy CPU tính 2 × 35 = 70 qua 4 bước đều nhịp. Nhưng dây mạch chỉ có hai trạng thái Bật và Tắt — máy lưu chữ 'A' thế nào? Bài sau: 0 và 1."
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 2",
+      "title": "6 câu CPU từ ngân hàng Chương 2",
+      "questionStts": [310, 8, 47, 225, 68, 202],
+      "customExplanations": {
+        "310": {
+          "whyRight": "CPU được ví như bộ não vì nó diễn giải và thực hiện hầu hết các chỉ thị để vận hành máy tính.",
+          "distractors": "Lưu trữ lâu dài là việc của ổ lưu trữ; kết nối linh kiện là việc của bo mạch chủ; hiển thị là việc của thiết bị đầu ra."
+        },
+        "8": {
+          "whyRight": "Khối điều khiển (Control unit) giữ vai trò chỉ đạo và điều phối hầu hết mọi hoạt động bên trong máy tính.",
+          "distractors": "ALU chỉ thực hiện tính toán và so sánh; Register là vùng nhớ tạm siêu nhỏ; Cache là bộ nhớ đệm tăng tốc."
+        },
+        "47": {
+          "whyRight": "Khối số học/logic (ALU) đảm nhận các phép toán số học (cộng, trừ, nhân, chia), so sánh và phép toán logic.",
+          "distractors": "Control Unit chỉ điều phối; Registers giữ tạm dữ liệu; System Bus chỉ làm nhiệm vụ vận chuyển bit."
+        },
+        "225": {
+          "whyRight": "Một Chu kỳ máy (Machine Cycle) luôn đi đúng thứ tự: Fetch (nạp lệnh) → Decode (giải mã) → Execute (thực thi) → Store (lưu trữ).",
+          "distractors": "Không thể giải mã hoặc thực thi trước khi nạp lệnh từ bộ nhớ, và không thể lưu kết quả trước khi tính."
+        },
+        "68": {
+          "whyRight": "Cả 4 bước của Chu kỳ máy đều có sự tham gia của CPU: Control Unit điều phối Fetch, Decode, Store còn ALU làm Execute.",
+          "distractors": "Nhiều người dễ chọn nhầm Store vì kết quả ghi ra bộ nhớ, nhưng bước này vẫn do thành phần trong CPU trực tiếp thực hiện và điều phối."
+        },
+        "202": {
+          "whyRight": "Đồng hồ hệ thống (System clock) là mạch tinh thể thạch anh nhỏ giúp CPU kiểm soát thời gian mọi hoạt động.",
+          "distractors": "Machine cycle là vòng 4 bước xử lý; Control unit là khối điều phối; BIOS là phần mềm khởi động lưu trên chip nhớ."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "CHỐT KHÁI NIỆM",
+      "title": "Ghép 3 cặp thuật ngữ CPU",
+      "instruction": "Chạm một thuật ngữ, rồi chạm đúng vai trò của nó.",
+      "pairs": [
+        {
+          "id": "p1",
+          "term": "Control unit",
+          "meaning": "Chỉ đạo và điều phối hoạt động"
+        },
+        {
+          "id": "p2",
+          "term": "ALU",
+          "meaning": "Thực hiện phép tính và so sánh"
+        },
+        {
+          "id": "p3",
+          "term": "System clock",
+          "meaning": "Tinh thể thạch anh giữ nhịp máy"
+        }
+      ]
+    }
+  ]
+}

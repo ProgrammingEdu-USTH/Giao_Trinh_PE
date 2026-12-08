@@ -1,0 +1,209 @@
+{
+  "id": "hot/03-cntt-xanh-va-cong-nghiep-40",
+  "chapter": "hot",
+  "chapterTitle": "Hot Topics: AI, An ninh mạng và 4.0",
+  "lessonNumber": 3,
+  "title": "CNTT Xanh và Công nghiệp 4.0",
+  "subtitle": "Green IT, IoT, Edge Computing, Digital Twin, Blockchain và AR/VR",
+  "estimatedMinutes": 6,
+  "coveredStts": [
+    67,
+    74,
+    77,
+    79,
+    137,
+    138,
+    139,
+    189,
+    222,
+    319,
+    330,
+    363,
+    385
+  ],
+  "questionsSource": "content/questions-hot.json",
+  "nextLessonId": null,
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "HOT TOPICS · BÀI 3/3",
+      "title": "Cảm biến nhà thông minh xử lý ngay tại chỗ hay gửi lên mây?",
+      "body": "Cảm biến báo khói phát hiện nhiệt tăng đột ngột: nếu gửi dữ liệu ra máy chủ cách nửa vòng Trái Đất mới bật còi thì đã trễ. Đó là lúc điện toán biên vào cuộc.",
+      "rigId": "hot-iot-edge-rig"
+    },
+    {
+      "id": "concept-green-it",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/3",
+      "title": "CNTT Xanh (Green IT) và phần mềm bền vững",
+      "body": "Green Computing giúp giảm điện năng tiêu thụ và rác thải điện tử. Nguyên tắc gồm kéo dài vòng đời thiết bị, tái chế, dùng CPU tiết kiệm điện và ảo hóa gộp máy chủ.",
+      "termReveal": {
+        "label": "Xanh từ phần mềm đến trung tâm dữ liệu",
+        "term": "Sustainable Software & Green Data Centers",
+        "note": "Viết thuật toán gọn nhẹ giảm tải CPU là Phát triển phần mềm bền vững. Trung tâm dữ liệu chạy điện mặt trời hoặc điện gió gọi là Green Data Centers. Ngược lại, chạy linh kiện mạnh nhất bất chấp điện năng không phải Green IT."
+      }
+    },
+    {
+      "id": "concept-ind40-iot-edge",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/3",
+      "title": "Công nghiệp 4.0, IoT và Điện toán biên (Edge)",
+      "body": "Công nghiệp 4.0 hội tụ công nghệ số, vật lý và sinh học. Internet of Things (IoT) nối hàng tỷ thiết bị lên mạng để thu và chia sẻ dữ liệu.",
+      "termReveal": {
+        "label": "Xử lý gần nguồn dữ liệu",
+        "term": "Edge Computing vs Cloud",
+        "note": "So với Cloud, Edge Computing xử lý dữ liệu ngay gần cảm biến để giảm độ trễ, rất quan trọng với xe tự lái và dây chuyền tự động."
+      }
+    },
+    {
+      "id": "concept-twin-chain-arvr",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 3/3",
+      "title": "Bản sao số, Blockchain, AR/VR và thách thức nhân lực",
+      "body": "Digital Twin tạo bản sao ảo dây chuyền để mô phỏng và dự đoán lỗi. Blockchain cung cấp sổ cái phi tập trung ghi nhận giao dịch chuỗi cung ứng.",
+      "termReveal": {
+        "label": "AR khác VR và bài toán con người",
+        "term": "AR vs VR · Workforce Upskilling",
+        "note": "AR phủ thông tin số lên cảnh thật, còn VR dựng hẳn môi trường ảo. Thách thức lớn nhất khi áp dụng 4.0 là nâng cao kỹ năng lực lượng lao động (Workforce Upskilling)."
+      }
+    },
+    {
+      "id": "sort-40",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Phân nhóm CNTT Xanh và Công nghiệp 4.0",
+      "instruction": "Chạm từng giải pháp rồi chạm đúng cột trụ tương ứng.",
+      "columns": [
+        {
+          "id": "green",
+          "label": "CNTT Xanh (Green IT)"
+        },
+        {
+          "id": "ind40",
+          "label": "Công nghiệp 4.0"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Chạy nhiều máy ảo trên một máy chủ vật lý và kéo dài tuổi thọ máy",
+          "colId": "green",
+          "feedback": "Đúng. Ảo hóa và kéo dài vòng đời phần cứng giúp giảm điện và rác thải điện tử."
+        },
+        {
+          "id": "i2",
+          "label": "Dùng thuật toán tối ưu giảm tải CPU và chạy trung tâm dữ liệu điện gió",
+          "colId": "green",
+          "feedback": "Đúng. Đây là Sustainable Software Development và Green Data Centers."
+        },
+        {
+          "id": "i3",
+          "label": "Tạo bản sao ảo dây chuyền sản xuất để dự đoán lỗi trước khi xảy ra",
+          "colId": "ind40",
+          "feedback": "Đúng. Đó là Digital Twin (Bản sao số)."
+        },
+        {
+          "id": "i4",
+          "label": "Ghi giao dịch chuỗi cung ứng lên sổ cái phi tập trung an toàn",
+          "colId": "ind40",
+          "feedback": "Đúng. Blockchain giữ sổ cái phân tán minh bạch."
+        },
+        {
+          "id": "i5",
+          "label": "Phủ chỉ dẫn số lên cảnh thật (AR) và xử lý dữ liệu sát cảm biến (Edge)",
+          "colId": "ind40",
+          "feedback": "Đúng. AR và Edge Computing là hai trụ cột công nghệ 4.0."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Điểm nhớ Bài 3",
+      "keyIdea": "Công nghệ bền vững (Green IT) đi đôi với Công nghiệp 4.0 (IoT, Edge, Digital Twin, Blockchain, AR/VR), đòi hỏi doanh nghiệp liên tục nâng kỹ năng nhân sự.",
+      "mantra": "Tiết kiệm năng lượng, xử lý gần nguồn, nâng kỹ năng người dùng.",
+      "points": [
+        "Green IT giảm điện và rác điện tử qua ảo hóa, kéo dài vòng đời, tái chế, phần mềm bền vững và trung tâm dữ liệu năng lượng tái tạo.",
+        "Industry 4.0 hội tụ số, vật lý và sinh học: IoT kết nối vạn vật, Edge giảm độ trễ, Digital Twin mô phỏng dự báo lỗi, Blockchain giữ sổ cái phi tập trung.",
+        "AR phủ lớp số lên thế giới thực, VR tạo thế giới ảo hoàn toàn; thách thức lớn nhất là Workforce Upskilling."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · HOT TOPICS",
+      "title": "13 câu từ ngân hàng Hot Topics",
+      "questionStts": [
+        67,
+        137,
+        189,
+        319,
+        330,
+        363,
+        74,
+        138,
+        79,
+        77,
+        139,
+        222,
+        385
+      ],
+      "customExplanations": {
+        "67": {
+          "whyRight": "Mục tiêu chính của Green Computing là giảm tiêu thụ điện năng và chất thải môi trường.",
+          "distractors": "Điện toán xanh không nhằm ép hiệu suất tối đa, tăng bảo mật mạng hay chỉ để máy rẻ hơn."
+        },
+        "74": {
+          "whyRight": "Công nghiệp 4.0 đánh dấu sự hội tụ của ba mảng: kỹ thuật số, vật lý và sinh học.",
+          "distractors": "Hơi nước là 1.0, điện và sản xuất hàng loạt là 2.0, tự động hóa CNTT là 3.0."
+        },
+        "77": {
+          "whyRight": "Digital Twin (Bản sao số) tạo bản sao ảo dây chuyền để mô phỏng và dự đoán lỗi.",
+          "distractors": "AR phủ đồ họa lên cảnh thật, VR tạo không gian ảo, Blockchain là sổ cái giao dịch."
+        },
+        "79": {
+          "whyRight": "Edge Computing xử lý dữ liệu ngay gần nguồn phát sinh, giúp giảm rõ rệt độ trễ.",
+          "distractors": "Edge không có lưu trữ vô hạn, không luôn rẻ hơn Cloud và không bảo mật tuyệt đối."
+        },
+        "137": {
+          "whyRight": "Kéo dài vòng đời phần cứng và tái chế thiết bị là nguyên tắc cốt yếu của Green IT.",
+          "distractors": "Đổi phần cứng liên tục, bật máy 24/7 hay in mọi tài liệu đều gây lãng phí."
+        },
+        "138": {
+          "whyRight": "IoT chỉ hàng tỷ đối tượng vật lý kết nối Internet để thu thập và chia sẻ dữ liệu.",
+          "distractors": "IoT không phải mạng xã hội, không phải chuẩn Wi-Fi mới hay tiền điện tử."
+        },
+        "139": {
+          "whyRight": "Blockchain cung cấp sổ cái phi tập trung, an toàn để ghi nhận giao dịch chuỗi cung ứng.",
+          "distractors": "Data Warehouse và ERP lưu tập trung; AI chuyên phân tích và suy luận."
+        },
+        "189": {
+          "whyRight": "Chạy nhiều máy ảo trên một máy chủ vật lý giúp giảm phần cứng và điện năng theo Green IT.",
+          "distractors": "Cybersecurity lo bảo mật, AI lo trí tuệ nhân tạo, Digital Transformation rộng về đổi mô hình."
+        },
+        "222": {
+          "whyRight": "AR phủ thông tin số lên thế giới thực, còn VR đưa người dùng vào môi trường hoàn toàn ảo.",
+          "distractors": "AR và VR phục vụ hai trải nghiệm khác nhau, không đồng nghĩa và không giới hạn thiết bị."
+        },
+        "319": {
+          "whyRight": "Chạy phần cứng mạnh nhất bất chấp mức tiêu thụ điện trái ngược hoàn toàn với Green IT.",
+          "distractors": "Dùng CPU tiết kiệm điện, nâng cấp kéo dài tuổi thọ và ảo hóa đều là nguyên tắc Green IT."
+        },
+        "330": {
+          "whyRight": "Viết thuật toán hiệu quả giảm tải bộ xử lý và năng lượng thuộc Sustainable Software Development.",
+          "distractors": "Các phương án còn lại nói về bảo mật, đạo đức AI và bảo vệ dữ liệu."
+        },
+        "363": {
+          "whyRight": "Trung tâm dữ liệu vận hành bằng năng lượng tái tạo như mặt trời, gió là Green Data Centers.",
+          "distractors": "Cloud và Edge nói về mô hình tính toán; AI-Driven Security thuộc lĩnh vực an ninh mạng."
+        },
+        "385": {
+          "whyRight": "Nâng cao kỹ năng lực lượng lao động (Workforce Upskilling) là thách thức lớn nhất khi chuyển đổi 4.0.",
+          "distractors": "Phần cứng, băng thông hay chi phí phần mềm dễ khắc phục hơn chuyển đổi kỹ năng con người."
+        }
+      }
+    }
+  ]
+}

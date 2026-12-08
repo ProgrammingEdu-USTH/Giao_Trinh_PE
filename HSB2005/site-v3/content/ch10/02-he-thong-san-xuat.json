@@ -1,0 +1,143 @@
+{
+  "id": "ch10/02-he-thong-san-xuat",
+  "chapter": "ch10",
+  "chapterTitle": "Chương 10: Điện toán doanh nghiệp",
+  "lessonNumber": 2,
+  "title": "Hệ thống sản xuất và quy trình",
+  "subtitle": "CAE, CAM, CIM, MRP, kiểm soát chất lượng và workflow",
+  "estimatedMinutes": 5,
+  "coveredStts": [128, 172, 188, 199, 210, 318, 362, 373],
+  "questionsSource": "content/questions-ch10.json",
+  "nextLessonId": "ch10/03-tps-mis-dss-va-erp",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 10 · BÀI 2/4",
+      "title": "Từ bản vẽ trên màn hình đến 1.000 khung xe",
+      "body": "Trước khi cắt một tấm thép, nhà máy thử độ bền trên máy tính, tính đủ vật tư tuần tới, rồi cho máy tiện tự cắt theo bản vẽ."
+    },
+    {
+      "id": "concept-cad-cae-cam-cim",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Bộ tứ thiết kế và chế tạo: CAD, CAE, CAM, CIM",
+      "body": "CAD vẽ bản thiết kế, CAE kiểm tra độ bền bản thiết kế, CAM điều khiển máy gia công, còn CIM nối tất cả thành một dây chuyền.",
+      "termReveal": {
+        "label": "Tích hợp xưởng sản xuất",
+        "term": "Computer-Integrated Manufacturing (CIM)",
+        "note": "Đừng nhầm với CIM ở Bài 1 (chăm sóc khách hàng). Trong nhà máy, CIM là hệ thống tích hợp CAD, CAE và CAM."
+      }
+    },
+    {
+      "id": "concept-mrp-qc-workflow",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "Đủ vật tư, đúng chuẩn và rõ từng bước",
+      "body": "Có bản vẽ tốt nhưng thiếu ốc vít thì dây chuyền vẫn dừng. Nhà máy cần MRP để tính vật tư, Quality Control để giữ chất lượng và Workflow để rõ trình tự.",
+      "termReveal": {
+        "label": "Hoạch định vật tư & Quy trình",
+        "term": "MRP, Quality Control & Workflow",
+        "note": "MRP theo dõi sản xuất và đảm bảo đủ nguyên vật liệu; Quality Control giữ chất lượng sản phẩm; Workflow định nghĩa các bước hoàn thành dự án."
+      }
+    },
+    {
+      "id": "sort-mfg",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Phân biệt CAE, CAM, MRP và Quality Control",
+      "instruction": "Chạm từng tình huống ở xưởng rồi chạm đúng hệ thống phụ trách.",
+      "columns": [
+        { "id": "tech", "label": "Kỹ thuật & Máy móc (CAE / CAM / CIM)" },
+        { "id": "plan", "label": "Vật tư & Kiểm định (MRP / QC / Workflow)" }
+      ],
+      "items": [
+        { "id": "i1", "label": "Chạy mô phỏng kiểm tra thiết kế cánh quạt trên máy tính", "colId": "tech", "feedback": "Đúng. Computer-aided engineering (CAE) dùng máy tính kiểm tra thiết kế." },
+        { "id": "i2", "label": "Truyền lệnh cho máy cắt CNC điều khiển dây chuyền gia công", "colId": "tech", "feedback": "Đúng. Computer-aided manufacturing (CAM) điều khiển thiết bị sản xuất." },
+        { "id": "i3", "label": "Tính xem kho có đủ nguyên liệu làm 1.000 sản phẩm tuần tới", "colId": "plan", "feedback": "Đúng. Material Requirements Planning (MRP) hoạch định nhu cầu nguyên vật liệu." },
+        { "id": "i4", "label": "Đo lỗi bề mặt để duy trì và cải thiện chất lượng thành phẩm", "colId": "plan", "feedback": "Đúng. Đây là nhiệm vụ của Quality Control system." },
+        { "id": "i5", "label": "Quy định rõ 5 bước duyệt từ lúc nhận yêu cầu đến lúc xuất xưởng", "colId": "plan", "feedback": "Đúng. Workflow xác định các bước cụ thể hoàn thành quy trình kinh doanh." }
+      ]
+    },
+    {
+      "id": "predict-cim",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Nhìn chữ cái cuối để không chọn nhầm",
+      "prompt": "Kỹ sư dùng máy tính để kiểm tra xem cầu thép trong bản vẽ có chịu được gió bão hay không. Hệ thống nào đang chạy?",
+      "options": [
+        { "id": "a", "label": "Computer-aided manufacturing (CAM)", "feedback": "Sai. CAM điều khiển thiết bị sản xuất ngoài xưởng, không dùng để kiểm tra thiết kế." },
+        { "id": "b", "label": "Computer-aided engineering (CAE)", "feedback": "Đúng. Chữ Engineering gắn với việc kiểm thử và phân tích thiết kế sản phẩm." },
+        { "id": "c", "label": "Material Requirements Planning (MRP)", "feedback": "Sai. MRP theo dõi và hoạch định nguyên vật liệu cho sản xuất." }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "flip-terms",
+      "type": "flip-cards",
+      "badge": "LẬT THẺ NHỚ NHANH",
+      "title": "4 cặp dễ nhầm trong xưởng",
+      "instruction": "Chạm từng thẻ để kiểm tra cách phân biệt ngắn gọn.",
+      "cards": [
+        { "id": "c1", "front": "CAE khác CAM ở đâu?", "back": "CAE kiểm tra thiết kế (Engineering); CAM điều khiển máy sản xuất (Manufacturing)." },
+        { "id": "c2", "front": "CIM tích hợp những gì?", "back": "Computer-integrated manufacturing (CIM) gộp CAD, CAE và CAM vào một quy trình liền mạch." },
+        { "id": "c3", "front": "MRP giải bài toán nào?", "back": "Theo dõi sản xuất và đảm bảo đủ nguyên vật liệu đúng hạn cho số lượng đơn đặt." },
+        { "id": "c4", "front": "Workflow là gì?", "back": "Quy trình xác định rõ từng bước cụ thể để hoàn thành một dự án hay tác vụ kinh doanh." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Điểm nhớ Bài 2",
+      "keyIdea": "Sản xuất hiện đại tách rõ khâu kiểm tra thiết kế (CAE), chạy máy (CAM), gom chuỗi (CIM), tính vật tư (MRP), giữ chất lượng (QC) và định bước (Workflow).",
+      "mantra": "Vẽ, thử, chạy máy, đủ hàng, đạt chuẩn.",
+      "points": [
+        "CAE kiểm tra thiết kế; CAM điều khiển thiết bị sản xuất; CIM tích hợp CAD, CAE và CAM.",
+        "MRP kiểm soát sản xuất và tính đủ nguyên vật liệu cho đơn hàng sắp tới.",
+        "Quality Control duy trì và nâng chất lượng; Workflow định rõ các bước hoàn thành quy trình."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 10",
+      "title": "8 câu từ ngân hàng Chương 10",
+      "questionStts": [128, 172, 318, 362, 210, 373, 188, 199],
+      "customExplanations": {
+        "128": {
+          "whyRight": "Computer-aided engineering (CAE) dùng máy tính để kiểm tra và phân tích thiết kế sản phẩm.",
+          "distractors": "CAD dùng để vẽ thiết kế; CAM điều khiển máy sản xuất; CIM tích hợp tất cả."
+        },
+        "172": {
+          "whyRight": "Computer-aided manufacturing (CAM) dùng máy tính điều khiển trực tiếp thiết bị sản xuất.",
+          "distractors": "CAD vẽ thiết kế, CAE kiểm thử thiết kế, MRP hoạch định nguyên vật liệu."
+        },
+        "188": {
+          "whyRight": "Quality Control system giúp tổ chức duy trì hoặc cải thiện chất lượng sản phẩm, dịch vụ.",
+          "distractors": "MRP tính nguyên liệu, Marketing IS lo tiếp thị, Distribution lo giao hàng."
+        },
+        "199": {
+          "whyRight": "Workflow là quy trình xác định các bước cụ thể để hoàn thành dự án hoặc nghiệp vụ.",
+          "distractors": "Portal là cổng web, Extranet là mạng đối tác, Web service là dịch vụ phần mềm."
+        },
+        "210": {
+          "whyRight": "Material Requirements Planning (MRP) dùng phần mềm theo dõi và kiểm soát quy trình sản xuất.",
+          "distractors": "Quality Control lo chất lượng, CAD lo bản vẽ, SFA lo nhân viên bán hàng."
+        },
+        "318": {
+          "whyRight": "Computer-integrated manufacturing (CIM) tích hợp các hoạt động sản xuất như CAD, CAE, CAM.",
+          "distractors": "MRP chỉ hoạch định vật tư; Quality Control lo chất lượng; MaaS không phải chuẩn giáo trình."
+        },
+        "362": {
+          "whyRight": "CIM kết nối liền mạch nhiều khâu sản xuất dựa trên các công nghệ CAD, CAE và CAM.",
+          "distractors": "ERP tích hợp toàn doanh nghiệp, SCM lo chuỗi cung ứng, QC chỉ lo kiểm tra chất lượng."
+        },
+        "373": {
+          "whyRight": "MRP tính toán và đảm bảo đủ nguyên vật liệu đúng hạn cho lô 1.000 sản phẩm.",
+          "distractors": "CIM (khách hàng) lo giao tiếp, QC kiểm tra lỗi, DSS phân tích quyết định quản lý."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "meta": {
+    "source": "416-cau-hoi-cntt.xlsx",
+    "chapter": "Chương 11",
+    "chapterKey": "ch11",
+    "total": 31,
+    "generatedAt": "2026-12-08"
+  },
+  "questions": [
+    {
+      "stt": 386,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Dễ",
+      "question": "Số thập phân 22 tương ứng trong hệ nhị phân là:",
+      "correctAnswer": "10110",
+      "wrongAnswers": [
+        "11010",
+        "10101",
+        "11000"
+      ],
+      "pinpoint": "Thập phân sang Nhị phân"
+    },
+    {
+      "stt": 387,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Dễ",
+      "question": "Số nhị phân 11100 bằng bao nhiêu trong hệ thập phân?",
+      "correctAnswer": "28",
+      "wrongAnswers": [
+        "30",
+        "27",
+        "29"
+      ],
+      "pinpoint": "Nhị phân sang Thập phân"
+    },
+    {
+      "stt": 388,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số thập phân 120 bằng bao nhiêu trong hệ bát phân?",
+      "correctAnswer": "170",
+      "wrongAnswers": [
+        "160",
+        "150",
+        "148"
+      ],
+      "pinpoint": "Thập phân sang Bát phân"
+    },
+    {
+      "stt": 389,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số bát phân 45 bằng bao nhiêu trong hệ thập phân?",
+      "correctAnswer": "37",
+      "wrongAnswers": [
+        "35",
+        "45",
+        "42"
+      ],
+      "pinpoint": "Bát phân sang Thập phân"
+    },
+    {
+      "stt": 390,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số thập phân 25 bằng bao nhiêu trong hệ thập lục phân?",
+      "correctAnswer": "19",
+      "wrongAnswers": [
+        "1B",
+        "1F",
+        "25"
+      ],
+      "pinpoint": "Thập phân sang Thập lục phân"
+    },
+    {
+      "stt": 391,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số thập lục phân A3 bằng bao nhiêu trong hệ thập phân?",
+      "correctAnswer": "163",
+      "wrongAnswers": [
+        "179",
+        "169",
+        "173"
+      ],
+      "pinpoint": "Thập lục phân sang Thập phân"
+    },
+    {
+      "stt": 392,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Khó",
+      "question": "Số nhị phân 101110 tương ứng trong hệ thập lục phân là:",
+      "correctAnswer": "2E",
+      "wrongAnswers": [
+        "3A",
+        "2D",
+        "3C"
+      ],
+      "pinpoint": "Nhị phân sang Thập lục phân"
+    },
+    {
+      "stt": 393,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số nhị phân 101101 bằng bao nhiêu trong hệ bát phân?",
+      "correctAnswer": "55",
+      "wrongAnswers": [
+        "53",
+        "61",
+        "65"
+      ],
+      "pinpoint": "Nhị phân sang Bát phân"
+    },
+    {
+      "stt": 394,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số bát phân 23 tương ứng trong hệ nhị phân là:",
+      "correctAnswer": "10011",
+      "wrongAnswers": [
+        "11011",
+        "10101",
+        "10001"
+      ],
+      "pinpoint": "Bát phân sang Nhị phân"
+    },
+    {
+      "stt": 395,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Khó",
+      "question": "Số thập lục phân D5 tương ứng trong hệ bát phân là:",
+      "correctAnswer": "325",
+      "wrongAnswers": [
+        "323",
+        "335",
+        "341"
+      ],
+      "pinpoint": "Thập lục phân sang Bát phân"
+    },
+    {
+      "stt": 396,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Khó",
+      "question": "Số FF (thập lục phân) lớn hơn số 377 (bát phân) bao nhiêu trong hệ thập phân?",
+      "correctAnswer": "0",
+      "wrongAnswers": [
+        "1",
+        "16",
+        "256"
+      ],
+      "pinpoint": "Thập lục phân & Bát phân sang Thập phân"
+    },
+    {
+      "stt": 397,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Dễ",
+      "question": "Số thập phân lớn nhất có thể biểu diễn bằng 5 bit nhị phân là:",
+      "correctAnswer": "31",
+      "wrongAnswers": [
+        "32",
+        "16",
+        "63"
+      ],
+      "pinpoint": "Phạm vi biểu diễn 2^n-1"
+    },
+    {
+      "stt": 398,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số thập phân 50 tương ứng trong hệ nhị phân là:",
+      "correctAnswer": "110010",
+      "wrongAnswers": [
+        "110001",
+        "100110",
+        "111100"
+      ],
+      "pinpoint": "Thập phân sang Nhị phân"
+    },
+    {
+      "stt": 399,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số nhị phân 10111 bằng bao nhiêu trong hệ thập phân?",
+      "correctAnswer": "23",
+      "wrongAnswers": [
+        "21",
+        "25",
+        "27"
+      ],
+      "pinpoint": "Nhị phân sang Thập phân"
+    },
+    {
+      "stt": 400,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số thập phân 30 bằng bao nhiêu trong hệ bát phân?",
+      "correctAnswer": "36",
+      "wrongAnswers": [
+        "42",
+        "38",
+        "28"
+      ],
+      "pinpoint": "Thập phân sang Bát phân"
+    },
+    {
+      "stt": 401,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Khó",
+      "question": "Giá trị của chữ số 5 trong số 256 (bát phân) là bao nhiêu trong hệ thập phân?",
+      "correctAnswer": "40",
+      "wrongAnswers": [
+        "5",
+        "32",
+        "50"
+      ],
+      "pinpoint": "Giá trị vị trí (Bát phân sang Thập phân)"
+    },
+    {
+      "stt": 402,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số thập lục phân C0 bằng bao nhiêu trong hệ bát phân?",
+      "correctAnswer": "300",
+      "wrongAnswers": [
+        "301",
+        "240",
+        "310"
+      ],
+      "pinpoint": "Thập lục phân sang Bát phân"
+    },
+    {
+      "stt": 403,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Dễ",
+      "question": "Cơ số (radix) của hệ thập lục phân là:",
+      "correctAnswer": "16",
+      "wrongAnswers": [
+        "2",
+        "8",
+        "10"
+      ],
+      "pinpoint": "Khái niệm Cơ số (Radix)"
+    },
+    {
+      "stt": 404,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Trong hệ nhị phân, giá trị của 1000 là:",
+      "correctAnswer": "8",
+      "wrongAnswers": [
+        "10",
+        "4",
+        "16"
+      ],
+      "pinpoint": "Nhị phân sang Thập phân"
+    },
+    {
+      "stt": 405,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Chữ số 1 trong số 10 (thập lục phân) có giá trị thập phân là:",
+      "correctAnswer": "16",
+      "wrongAnswers": [
+        "1",
+        "10",
+        "256"
+      ],
+      "pinpoint": "Giá trị vị trí (Thập lục phân sang Thập phân)"
+    },
+    {
+      "stt": 406,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Khó",
+      "question": "Số thập phân 43 tương ứng trong hệ nhị phân là:",
+      "correctAnswer": "101011",
+      "wrongAnswers": [
+        "101101",
+        "110001",
+        "100101"
+      ],
+      "pinpoint": "Thập phân sang Nhị phân"
+    },
+    {
+      "stt": 407,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số FE (thập lục phân) bằng bao nhiêu trong hệ nhị phân?",
+      "correctAnswer": "11111110",
+      "wrongAnswers": [
+        "11111100",
+        "11101111",
+        "11111011"
+      ],
+      "pinpoint": "Thập lục phân sang Nhị phân"
+    },
+    {
+      "stt": 408,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số thập phân 1000 bằng bao nhiêu trong hệ thập lục phân?",
+      "correctAnswer": "3E8",
+      "wrongAnswers": [
+        "3D8",
+        "3E0",
+        "400"
+      ],
+      "pinpoint": "Thập phân sang Thập lục phân"
+    },
+    {
+      "stt": 409,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Dễ",
+      "question": "Số bát phân 100 bằng bao nhiêu trong hệ thập phân?",
+      "correctAnswer": "64",
+      "wrongAnswers": [
+        "8",
+        "100",
+        "512"
+      ],
+      "pinpoint": "Bát phân sang Thập phân"
+    },
+    {
+      "stt": 410,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số thập phân 60 tương ứng trong hệ bát phân là:",
+      "correctAnswer": "74",
+      "wrongAnswers": [
+        "70",
+        "76",
+        "60"
+      ],
+      "pinpoint": "Thập phân sang Bát phân"
+    },
+    {
+      "stt": 411,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số thập phân 150 tương ứng trong hệ thập lục phân là:",
+      "correctAnswer": "96",
+      "wrongAnswers": [
+        "A6",
+        "9E",
+        "F0"
+      ],
+      "pinpoint": "Thập phân sang Thập lục phân"
+    },
+    {
+      "stt": 412,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Khó",
+      "question": "Trong hệ nhị phân, số 20 (thập phân) có thể được biểu diễn dưới dạng tổng của các giá trị vị trí nào của 2?",
+      "correctAnswer": "16 + 4",
+      "wrongAnswers": [
+        "16 + 2",
+        "8 + 4 + 2",
+        "32 - 4"
+      ],
+      "pinpoint": "Phân tích Thập phân sang Nhị phân"
+    },
+    {
+      "stt": 413,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số thập phân 16 trong hệ nhị phân có bao nhiêu bit 0 và bao nhiêu bit 1?",
+      "correctAnswer": "4 bit 0 và 1 bit 1",
+      "wrongAnswers": [
+        "3 bit 0 và 1 bit 1",
+        "5 bit 0 và 1 bit 1",
+        "1 bit 0 và 4 bit 1"
+      ],
+      "pinpoint": "Thập phân sang Nhị phân và đếm bit"
+    },
+    {
+      "stt": 414,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Khó",
+      "question": "Số nhị phân 1101010 bằng bao nhiêu trong hệ thập phân?",
+      "correctAnswer": "106",
+      "wrongAnswers": [
+        "98",
+        "102",
+        "110"
+      ],
+      "pinpoint": "Nhị phân sang Thập phân"
+    },
+    {
+      "stt": 415,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số thập lục phân nào sau đây có giá trị nhỏ nhất?",
+      "correctAnswer": "9",
+      "wrongAnswers": [
+        "A",
+        "F",
+        "10"
+      ],
+      "pinpoint": "So sánh Thập lục phân"
+    },
+    {
+      "stt": 416,
+      "chapter": "Chương 11",
+      "chapterKey": "ch11",
+      "session": "Chương 11",
+      "difficulty": "Trung bình",
+      "question": "Số bát phân 144 bằng bao nhiêu trong hệ nhị phân?",
+      "correctAnswer": "1100100",
+      "wrongAnswers": [
+        "1010100",
+        "1110100",
+        "1101010"
+      ],
+      "pinpoint": "Bát phân sang Nhị phân"
+    }
+  ]
+}

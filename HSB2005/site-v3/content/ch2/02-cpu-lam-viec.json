@@ -1,0 +1,158 @@
+{
+  "id": "ch2/02-cpu-lam-viec",
+  "chapter": "ch2",
+  "chapterTitle": "Chương 2: Đơn vị hệ thống",
+  "lessonNumber": 2,
+  "title": "CPU làm việc",
+  "subtitle": "Control unit, ALU, chu kỳ máy và đồng hồ hệ thống",
+  "estimatedMinutes": 6,
+  "coveredStts": [8, 47, 68, 202, 225, 310],
+  "questionsSource": "content/questions-ch2.json",
+  "nextLessonId": "ch2/03-bit-byte-ascii",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 2 · BÀI 2/4",
+      "title": "Một phép tính trong phần tỷ giây",
+      "body": "Gõ 2 × 35 trên bảng tính, CPU trả về 70 trong phần tỷ giây theo nhịp đồng hồ hệ thống.",
+      "rigId": "ch2-clock-rig"
+    },
+    {
+      "id": "concept-cpu",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Hai bộ phận cốt lõi của CPU",
+      "body": "CPU được gọi là bộ não vì nó diễn giải và thực hiện hầu hết chỉ thị vận hành máy tính, chia việc cho hai khối chính.",
+      "termReveal": {
+        "label": "Bên trong bộ xử lý",
+        "term": "Control Unit & ALU",
+        "note": "Control unit chỉ đạo và điều phối hoạt động; ALU làm phép toán số học, so sánh và logic."
+      }
+    },
+    {
+      "id": "stepper-cycle",
+      "type": "stepper",
+      "badge": "CHU KỲ MÁY",
+      "title": "4 bước xử lý phép tính 2 × 35",
+      "instruction": "Bấm Bước tiếp để xem từng bước trong một Chu kỳ máy (Machine Cycle).",
+      "problemBanner": "Phép tính mẫu: 2 × 35 = ?",
+      "steps": [
+        {
+          "num": 1,
+          "code": "Fetch",
+          "title": "Nạp lệnh",
+          "activeNode": "ram-to-cu",
+          "packet": "Lệnh: 2 × 35",
+          "ramState": "Giữ lệnh 2 × 35",
+          "cuState": "Nhận lệnh từ RAM",
+          "aluState": "Đang chờ",
+          "summary": "Control Unit lấy lệnh 2 × 35 từ bộ nhớ RAM nạp vào CPU."
+        },
+        {
+          "num": 2,
+          "code": "Decode",
+          "title": "Giải mã",
+          "activeNode": "cu",
+          "packet": "Tín hiệu: NHÂN",
+          "ramState": "Chờ kết quả",
+          "cuState": "Dịch: nhân 2 với 35",
+          "aluState": "Nhận lệnh NHÂN",
+          "summary": "Control Unit dịch lệnh thành tín hiệu máy rồi gửi dữ liệu sang ALU."
+        },
+        {
+          "num": 3,
+          "code": "Execute",
+          "title": "Thực thi",
+          "activeNode": "alu",
+          "packet": "2 × 35 = 70",
+          "ramState": "Chờ kết quả",
+          "cuState": "Giữ nhịp",
+          "aluState": "Tính 2 × 35 → 70",
+          "summary": "ALU thực hiện phép nhân số học và tạo ra kết quả 70."
+        },
+        {
+          "num": 4,
+          "code": "Store",
+          "title": "Lưu trữ",
+          "activeNode": "alu-to-ram",
+          "packet": "Kết quả: 70",
+          "ramState": "Ghi kết quả 70",
+          "cuState": "Điều phối lưu",
+          "aluState": "Gửi 70 ra RAM",
+          "summary": "Control Unit điều phối ghi 70 ra RAM. Cả 4 bước đều liên quan CPU."
+        }
+      ]
+    },
+    {
+      "id": "concept-clock",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "Đồng hồ hệ thống giữ nhịp",
+      "body": "Mọi thao tác trong CPU cần một nhịp chung. Mạch tinh thể thạch anh nhỏ phát xung điện đều đặn để kiểm soát thời gian toàn máy.",
+      "termReveal": {
+        "label": "Mạch tinh thể thạch anh",
+        "term": "System clock (Đồng hồ hệ thống)",
+        "note": "Tốc độ đo bằng GHz (3 GHz = 3 tỷ nhịp mỗi giây)."
+      }
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Cốt lõi Bài 2",
+      "keyIdea": "CPU diễn giải và thực thi lệnh bằng Control Unit và ALU, lặp 4 bước Fetch, Decode, Execute, Store theo nhịp System clock.",
+      "mantra": "Nạp, dịch, tính, lưu.",
+      "points": [
+        "Control Unit chỉ đạo và điều phối; ALU làm phép toán số học và so sánh.",
+        "Chu kỳ máy: Fetch → Decode → Execute → Store (cả 4 bước đều liên quan CPU).",
+        "System clock là mạch tinh thể thạch anh kiểm soát thời gian hoạt động máy."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 2",
+      "title": "6 câu về CPU và Chu kỳ máy",
+      "questionStts": [310, 8, 47, 225, 68, 202],
+      "customExplanations": {
+        "8": {
+          "whyRight": "Control unit chỉ đạo và điều phối hầu hết các hoạt động trong máy tính.",
+          "distractors": "ALU làm phép tính, Register giữ tạm dữ liệu nhỏ, Cache là bộ nhớ đệm."
+        },
+        "47": {
+          "whyRight": "ALU thực hiện các phép toán số học, so sánh và phép toán logic.",
+          "distractors": "Control Unit điều phối, Registers nhớ tạm, System Bus truyền bit."
+        },
+        "68": {
+          "whyRight": "Cả 4 bước đều liên quan thành phần CPU: Control Unit điều phối, ALU thực thi.",
+          "distractors": "Bước Store ghi ra RAM nhưng vẫn do Control Unit trong CPU điều phối."
+        },
+        "202": {
+          "whyRight": "System clock là mạch tinh thể thạch anh nhỏ kiểm soát thời gian hoạt động.",
+          "distractors": "Machine cycle là 4 bước, Control unit điều phối, BIOS khởi động máy."
+        },
+        "225": {
+          "whyRight": "Thứ tự chuẩn của Chu kỳ máy: Fetch, Decode, Execute, Store.",
+          "distractors": "Không thể dịch hay tính trước khi nạp lệnh, không thể lưu trước khi tính."
+        },
+        "310": {
+          "whyRight": "CPU diễn giải và thực hiện hầu hết chỉ thị để vận hành máy tính.",
+          "distractors": "Ổ đĩa lưu dữ liệu, bo mạch chủ kết nối linh kiện, màn hình xuất thông tin."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 thuật ngữ CPU",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng vai trò.",
+      "pairs": [
+        { "id": "p1", "term": "Control unit", "meaning": "Chỉ đạo và điều phối hoạt động" },
+        { "id": "p2", "term": "ALU", "meaning": "Thực hiện phép tính và so sánh" },
+        { "id": "p3", "term": "System clock", "meaning": "Tinh thể thạch anh giữ nhịp máy" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "meta": {
+    "source": "416-cau-hoi-cntt.xlsx",
+    "chapter": "Chương 6",
+    "chapterKey": "ch6",
+    "total": 37,
+    "generatedAt": "2026-12-08"
+  },
+  "questions": [
+    {
+      "stt": 20,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Một tập hợp các chương trình chứa các chỉ thị hoạt động cùng nhau để điều phối tất cả các hoạt động giữa các tài nguyên phần cứng máy tính là gì?",
+      "correctAnswer": "Hệ điều hành (Operating System)",
+      "wrongAnswers": [
+        "Phần mềm ứng dụng (Application Software)",
+        "Chương trình tiện ích (Utility Program)",
+        "Trình điều khiển thiết bị (Device Driver)"
+      ],
+      "pinpoint": "Trang 46: Định nghĩa về Operating System."
+    },
+    {
+      "stt": 21,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Quá trình khởi động hoặc khởi động lại máy tính được gọi là gì?",
+      "correctAnswer": "Booting",
+      "wrongAnswers": [
+        "Formatting",
+        "Installing",
+        "Executing"
+      ],
+      "pinpoint": "Trang 47: Chức năng của HĐH - Starting and Shutting Down a Computer."
+    },
+    {
+      "stt": 22,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Loại giao diện người dùng nào cho phép bạn tương tác với menu và hình ảnh trực quan?",
+      "correctAnswer": "Giao diện đồ họa người dùng (GUI)",
+      "wrongAnswers": [
+        "Giao diện dòng lệnh (Command-line interface)",
+        "Giao diện văn bản (Text interface)",
+        "Giao diện menu (Menu-driven interface)"
+      ],
+      "pinpoint": "Trang 47: Chức năng của HĐH - Providing a User Interface."
+    },
+    {
+      "stt": 23,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Một chương trình nhỏ cho hệ điều hành biết cách giao tiếp với một thiết bị cụ thể được gọi là gì?",
+      "correctAnswer": "Trình điều khiển (Driver)",
+      "wrongAnswers": [
+        "Tiện ích (Utility)",
+        "Kernel",
+        "Registry"
+      ],
+      "pinpoint": "Trang 50: Chức năng của HĐH - Configuring Devices."
+    },
+    {
+      "stt": 24,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Loại tiện ích nào xóa một chương trình, cũng như bất kỳ mục nhập liên quan nào trong các tệp hệ thống?",
+      "correctAnswer": "Trình gỡ cài đặt (Uninstaller)",
+      "wrongAnswers": [
+        "Trình quản lý tệp (File manager)",
+        "Trình dọn dẹp đĩa (Disk cleanup)",
+        "Trình sao lưu (Backup utility)"
+      ],
+      "pinpoint": "Trang 56: Các loại Utility Programs - Uninstaller."
+    },
+    {
+      "stt": 54,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa khởi động nguội (cold boot) và khởi động ấm (warm boot) là gì?",
+      "correctAnswer": "Khởi động nguội là bật máy tính từ trạng thái tắt hoàn toàn, trong khi khởi động ấm là khởi động lại máy tính đang chạy.",
+      "wrongAnswers": [
+        "Khởi động ấm nhanh hơn khởi động nguội.",
+        "Khởi động nguội an toàn hơn khởi động ấm.",
+        "Không có sự khác biệt nào."
+      ],
+      "pinpoint": "Trang 47: Functions of OS - Cold boot vs Warm boot."
+    },
+    {
+      "stt": 55,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Hệ điều hành thực hiện chức năng quản lý bộ nhớ (memory management) để làm gì?",
+      "correctAnswer": "Tối ưu hóa việc sử dụng RAM.",
+      "wrongAnswers": [
+        "Tăng tốc độ CPU.",
+        "Bảo vệ dữ liệu trên đĩa cứng.",
+        "Quản lý các thiết bị ngoại vi."
+      ],
+      "pinpoint": "Trang 49: Functions of OS - Managing Memory."
+    },
+    {
+      "stt": 56,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Tiện ích nào giúp tổ chức lại các tệp và không gian trống trên đĩa cứng để hệ thống truy cập dữ liệu nhanh hơn?",
+      "correctAnswer": "Chống phân mảnh đĩa (Disk Defragmenter)",
+      "wrongAnswers": [
+        "Dọn dẹp đĩa (Disk Cleanup)",
+        "Quét đĩa (Disk Scanner)",
+        "Sao lưu (Backup)"
+      ],
+      "pinpoint": "Trang 56: Utility Programs - Disk Defragmenter."
+    },
+    {
+      "stt": 104,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa chế độ 'Sleep' và 'Hibernate' là gì?",
+      "correctAnswer": "Sleep lưu công việc vào RAM, trong khi Hibernate lưu vào đĩa cứng và tắt nguồn.",
+      "wrongAnswers": [
+        "Hibernate nhanh hơn Sleep.",
+        "Sleep tắt hoàn toàn máy tính.",
+        "Hibernate chỉ có trên máy tính xách tay."
+      ],
+      "pinpoint": "Trang 47: Sleep mode vs Hibernate."
+    },
+    {
+      "stt": 105,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Loại hệ điều hành nào cho phép hai hoặc nhiều người dùng chạy chương trình đồng thời?",
+      "correctAnswer": "Multiuser",
+      "wrongAnswers": [
+        "Multitasking",
+        "Multiprocessing",
+        "Single user"
+      ],
+      "pinpoint": "Trang 49: Managing Programs."
+    },
+    {
+      "stt": 106,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Hệ điều hành sử dụng bộ nhớ ảo (virtual memory) để làm gì?",
+      "correctAnswer": "Bù đắp cho sự thiếu hụt RAM bằng cách sử dụng không gian đĩa cứng.",
+      "wrongAnswers": [
+        "Tăng tốc độ của bộ nhớ cache.",
+        "Lưu trữ vĩnh viễn các tệp hệ thống.",
+        "Bảo vệ RAM khỏi virus."
+      ],
+      "pinpoint": "Kiến thức chung về chức năng của Virtual Memory, liên quan đến Managing Memory (Trang 49)."
+    },
+    {
+      "stt": 107,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Tính năng nào của hệ điều hành tự động cấu hình các thiết bị mới khi bạn cài đặt chúng?",
+      "correctAnswer": "Plug and Play",
+      "wrongAnswers": [
+        "Automatic Update",
+        "Device Manager",
+        "Driver Installer"
+      ],
+      "pinpoint": "Trang 50: Configuring Devices - Plug and Play."
+    },
+    {
+      "stt": 108,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Tài khoản nào trong hệ điều hành cho phép truy cập tất cả các tệp và chương trình trên máy tính hoặc mạng?",
+      "correctAnswer": "Administrator account (Tài khoản quản trị viên)",
+      "wrongAnswers": [
+        "User account",
+        "Guest account",
+        "Standard account"
+      ],
+      "pinpoint": "Trang 52: Administering Security."
+    },
+    {
+      "stt": 109,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Đâu là ví dụ về một hệ điều hành nhúng (embedded operating system)?",
+      "correctAnswer": "Google Android",
+      "wrongAnswers": [
+        "Windows 10",
+        "Mac OS X",
+        "Linux Ubuntu"
+      ],
+      "pinpoint": "Trang 55: Embedded Operating Systems."
+    },
+    {
+      "stt": 110,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Loại tiện ích nào tìm kiếm và loại bỏ các tệp không cần thiết như tệp Internet tạm thời?",
+      "correctAnswer": "Disk Cleanup (Dọn dẹp đĩa)",
+      "wrongAnswers": [
+        "Disk Defragmenter",
+        "Uninstaller",
+        "Backup Utility"
+      ],
+      "pinpoint": "Trang 56: Utility Programs - Disk Cleanup."
+    },
+    {
+      "stt": 111,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Một email lừa đảo cảnh báo người dùng về một loại virus không tồn tại được gọi là gì?",
+      "correctAnswer": "Virus hoax",
+      "wrongAnswers": [
+        "Phishing",
+        "Spam",
+        "Spyware"
+      ],
+      "pinpoint": "Trang 66: Định nghĩa về Virus hoax."
+    },
+    {
+      "stt": 157,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Trong hệ điều hành, một 'job' hoặc 'task' là gì?",
+      "correctAnswer": "Một hoạt động mà bộ xử lý quản lý, chẳng hạn như nhận dữ liệu hoặc xử lý chỉ thị.",
+      "wrongAnswers": [
+        "Một chương trình ứng dụng đang chạy.",
+        "Một tệp đang được mở.",
+        "Một thiết bị đang được sử dụng."
+      ],
+      "pinpoint": "Trang 49: Coordinating Tasks."
+    },
+    {
+      "stt": 158,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Khó",
+      "question": "Một người dùng cần truy cập tất cả các tệp trên mạng và cài đặt chương trình. Loại tài khoản nào là phù hợp nhất?",
+      "correctAnswer": "Administrator account",
+      "wrongAnswers": [
+        "Standard user account",
+        "Guest account",
+        "Power user account"
+      ],
+      "pinpoint": "Trang 52: Administering Security."
+    },
+    {
+      "stt": 159,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Đâu là một ví dụ về một hệ điều hành máy chủ (server operating system)?",
+      "correctAnswer": "Windows Server 2008",
+      "wrongAnswers": [
+        "Windows 7",
+        "Mac OS X",
+        "Google Android"
+      ],
+      "pinpoint": "Trang 54: Categories of Operating Systems."
+    },
+    {
+      "stt": 184,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Tiện ích nào của Windows cho phép người dùng xem các tệp và thư mục trên máy tính của họ?",
+      "correctAnswer": "File Explorer (trước đây là Windows Explorer)",
+      "wrongAnswers": [
+        "Control Panel",
+        "Task Manager",
+        "Disk Management"
+      ],
+      "pinpoint": "Trang 56: Utility Programs - File Manager."
+    },
+    {
+      "stt": 195,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Khó",
+      "question": "Sự khác biệt giữa hệ điều hành 'multitasking' và 'multiprocessing' là gì?",
+      "correctAnswer": "Multitasking cho phép một CPU xử lý nhiều tác vụ, trong khi multiprocessing sử dụng nhiều CPU để chạy các chương trình.",
+      "wrongAnswers": [
+        "Chúng là một.",
+        "Multiprocessing chỉ dành cho máy chủ, multitasking dành cho máy tính cá nhân.",
+        "Multitasking nhanh hơn multiprocessing."
+      ],
+      "pinpoint": "Trang 49: Managing Programs."
+    },
+    {
+      "stt": 206,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Loại tiện ích nào bảo vệ một máy tính cá nhân khỏi sự xâm nhập và giám sát các đường truyền?",
+      "correctAnswer": "Personal Firewall",
+      "wrongAnswers": [
+        "Antivirus Program",
+        "Spyware Remover",
+        "Adware Remover"
+      ],
+      "pinpoint": "Trang 56: Utility Programs - Personal Firewall."
+    },
+    {
+      "stt": 217,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Khó",
+      "question": "Một hệ điều hành 'client' như Windows 10 được gọi là hệ điều hành độc lập (stand-alone) vì lý do gì?",
+      "correctAnswer": "Nó là một hệ điều hành hoàn chỉnh có thể hoạt động trên một máy tính để bàn hoặc xách tay mà không cần máy chủ.",
+      "wrongAnswers": [
+        "Nó không thể kết nối mạng.",
+        "Nó chỉ có thể chạy một chương trình tại một thời điểm.",
+        "Nó không có giao diện đồ họa."
+      ],
+      "pinpoint": "Trang 54: Stand-Alone Operating Systems."
+    },
+    {
+      "stt": 238,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Hệ điều hành nào sau đây là một hệ điều hành đa nhiệm?",
+      "correctAnswer": "UNIX",
+      "wrongAnswers": [
+        "DOS",
+        "Hệ điều hành đơn nhiệm cũ",
+        "Hệ điều hành trên các thiết bị đơn giản"
+      ],
+      "pinpoint": "Trang 54: Stand-Alone Operating Systems - UNIX."
+    },
+    {
+      "stt": 239,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Khó",
+      "question": "Hệ điều hành Mac OS X có nguồn gốc từ hệ điều hành nào?",
+      "correctAnswer": "UNIX",
+      "wrongAnswers": [
+        "Windows",
+        "DOS",
+        "Linux"
+      ],
+      "pinpoint": "Kiến thức chung liên quan đến Mac OS X (Trang 55)."
+    },
+    {
+      "stt": 259,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Loại tiện ích nào phát hiện và bảo vệ máy tính khỏi các chương trình được cài đặt mà không có kiến thức của người dùng và thu thập thông tin một cách bí mật?",
+      "correctAnswer": "Spyware remover (Trình gỡ bỏ phần mềm gián điệp)",
+      "wrongAnswers": [
+        "Antivirus program",
+        "Adware remover",
+        "Personal firewall"
+      ],
+      "pinpoint": "Trang 57: Spyware and Adware Removers."
+    },
+    {
+      "stt": 270,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Khó",
+      "question": "Tại sao giao diện dòng lệnh (command-line interface) vẫn được sử dụng bởi các quản trị viên mạng và người dùng nâng cao?",
+      "correctAnswer": "Để cấu hình thiết bị, quản lý tài nguyên hệ thống và khắc phục sự cố mạng một cách chi tiết.",
+      "wrongAnswers": [
+        "Vì nó dễ sử dụng hơn giao diện đồ họa.",
+        "Vì nó có đồ họa đẹp hơn.",
+        "Vì nó là giao diện duy nhất có sẵn trên máy chủ."
+      ],
+      "pinpoint": "Trang 48: Command-Line Interface."
+    },
+    {
+      "stt": 281,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Khó",
+      "question": "Một người dùng tên là 'Ta Van Canh' muốn tạo một user name. Lựa chọn nào sau đây là một ví dụ về user name (hoặc user ID)?",
+      "correctAnswer": "tavancanh hoặc canhtv",
+      "wrongAnswers": [
+        "123456 (đây có thể là mật khẩu)",
+        "Ta Van Canh (chứa dấu cách)",
+        "tavancanh@hsb.edu.vn (đây là địa chỉ email)"
+      ],
+      "pinpoint": "Trang 52: Administering Security - User name."
+    },
+    {
+      "stt": 292,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Loại tiện ích nào của hệ điều hành thực hiện các chức năng liên quan đến quản lý tệp?",
+      "correctAnswer": "File manager (Trình quản lý tệp)",
+      "wrongAnswers": [
+        "Disk cleanup",
+        "Disk defragmenter",
+        "Uninstaller"
+      ],
+      "pinpoint": "Trang 56: Utility Programs - File Manager."
+    },
+    {
+      "stt": 303,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Một tiện ích chặn các quảng cáo Internet đột ngột xuất hiện trong các cửa sổ mới được gọi là gì?",
+      "correctAnswer": "Pop-up blocker",
+      "wrongAnswers": [
+        "Adware remover",
+        "Phishing filter",
+        "Web filter"
+      ],
+      "pinpoint": "Trang 57: Internet Filters - Pop-Up Blockers."
+    },
+    {
+      "stt": 314,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Tiện ích nào cảnh báo hoặc chặn bạn khỏi các trang web có khả năng lừa đảo hoặc đáng ngờ?",
+      "correctAnswer": "Phishing filter",
+      "wrongAnswers": [
+        "Pop-up blocker",
+        "Web filter",
+        "Firewall"
+      ],
+      "pinpoint": "Trang 57: Internet Filters - Phishing Filters."
+    },
+    {
+      "stt": 325,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Hệ điều hành nào được phát hành lần đầu vào giữa những năm 1980 bởi Microsoft và cung cấp một giao diện đồ họa người dùng (GUI)?",
+      "correctAnswer": "Windows",
+      "wrongAnswers": [
+        "Mac OS",
+        "UNIX",
+        "DOS"
+      ],
+      "pinpoint": "Trang 54: Stand-Alone Operating Systems - Windows."
+    },
+    {
+      "stt": 336,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Dễ",
+      "question": "Đặc điểm của hệ điều hành trên hầu hết các thiết bị di động là gì?",
+      "correctAnswer": "Nó là một hệ điều hành nhúng (embedded OS) nằm trên chip ROM.",
+      "wrongAnswers": [
+        "Nó là một hệ điều hành máy chủ.",
+        "Nó là một hệ điều hành đa người dùng.",
+        "Nó yêu cầu cài đặt từ đĩa CD."
+      ],
+      "pinpoint": "Trang 55: Embedded Operating Systems."
+    },
+    {
+      "stt": 347,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Khó",
+      "question": "Tại sao một hệ điều hành đa người dùng (multiuser) không phải lúc nào cũng xử lý các tác vụ theo thứ tự 'đến trước, phục vụ trước'?",
+      "correctAnswer": "Vì một số người dùng hoặc tác vụ có thể có độ ưu tiên cao hơn những người khác.",
+      "wrongAnswers": [
+        "Vì hệ điều hành xử lý tác vụ một cách ngẫu nhiên.",
+        "Vì nó luôn xử lý tác vụ nhỏ nhất trước.",
+        "Vì nó luôn xử lý tác vụ lớn nhất trước."
+      ],
+      "pinpoint": "Trang 49: Coordinating Tasks."
+    },
+    {
+      "stt": 358,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Khó",
+      "question": "Tại sao việc chống phân mảnh đĩa (disk defragmentation) lại giúp máy tính chạy nhanh hơn?",
+      "correctAnswer": "Vì nó sắp xếp lại các phần của tệp nằm rải rác thành các khối liền kề, giúp đầu đọc truy cập nhanh hơn.",
+      "wrongAnswers": [
+        "Vì nó xóa các tệp không cần thiết.",
+        "Vì nó giải phóng không gian RAM.",
+        "Vì nó tăng tốc độ quay của đĩa cứng."
+      ],
+      "pinpoint": "Trang 56: Disk Defragmenter."
+    },
+    {
+      "stt": 369,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa tài khoản 'Administrator' và 'Standard User' là gì?",
+      "correctAnswer": "Administrator có thể thay đổi cài đặt hệ thống và cài đặt phần mềm, trong khi Standard User thì không.",
+      "wrongAnswers": [
+        "Standard User không thể truy cập Internet.",
+        "Administrator không cần mật khẩu.",
+        "Không có sự khác biệt nào."
+      ],
+      "pinpoint": "Trang 52: Administering Security."
+    },
+    {
+      "stt": 380,
+      "chapter": "Chương 6",
+      "chapterKey": "ch6",
+      "session": "Chương 6",
+      "difficulty": "Trung bình",
+      "question": "Loại tiện ích nào tìm kiếm và xóa các chương trình được cài đặt bí mật để thu thập thông tin về người dùng?",
+      "correctAnswer": "Spyware remover",
+      "wrongAnswers": [
+        "Adware remover",
+        "Antivirus program",
+        "Disk cleanup"
+      ],
+      "pinpoint": "Trang 57: Spyware and Adware Removers."
+    }
+  ]
+}

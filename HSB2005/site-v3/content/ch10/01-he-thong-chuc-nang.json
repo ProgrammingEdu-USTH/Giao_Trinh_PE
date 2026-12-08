@@ -1,0 +1,155 @@
+{
+  "id": "ch10/01-he-thong-chuc-nang",
+  "chapter": "ch10",
+  "chapterTitle": "Chương 10: Điện toán doanh nghiệp",
+  "lessonNumber": 1,
+  "title": "Hệ thống thông tin theo phòng ban",
+  "subtitle": "Enterprise vs SMB, HRIS, Marketing, SFA, phân phối, CIM, OIS và BPM",
+  "estimatedMinutes": 6,
+  "coveredStts": [40, 127, 171, 173, 221, 250, 263, 296, 329, 340],
+  "questionsSource": "content/questions-ch10.json",
+  "nextLessonId": "ch10/02-he-thong-san-xuat",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 10 · BÀI 1/4",
+      "title": "Một đơn hàng đi qua bao nhiêu bộ phận?",
+      "body": "Khách đặt 500 áo đồng phục: bán hàng chốt đơn, kho kiểm tồn, nhân sự xếp ca, giao vận lên tuyến. Mỗi phòng dùng một hệ thống riêng.",
+      "rigId": "ch10-erp-hub"
+    },
+    {
+      "id": "concept-enterprise",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/3",
+      "title": "Hệ thống thông tin và quy mô doanh nghiệp",
+      "body": "Hệ thống thông tin (Information System) ghép 5 yếu tố: phần cứng, phần mềm, dữ liệu, con người và quy trình để tạo ra thông tin.",
+      "termReveal": {
+        "label": "Điện toán doanh nghiệp",
+        "term": "Enterprise Computing & SMB",
+        "note": "Enterprise computing nối nhiều HĐH, giao thức và kiến trúc mạng. Doanh nghiệp nhỏ và vừa (SMB) có quy mô gọn hơn và thường chưa phủ quốc tế."
+      },
+      "optionalDeepDive": {
+        "title": "Tối ưu quy trình bằng BPM",
+        "body": "Quản trị quy trình kinh doanh (Business Process Management, BPM) là tập hợp hoạt động giúp công ty rà soát và tinh gọn các bước vận hành."
+      }
+    },
+    {
+      "id": "concept-depts",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/3",
+      "title": "Phần mềm chuyên biệt cho từng phòng ban",
+      "body": "Phòng nhân sự dùng HRIS quản lý hồ sơ và lương. Phòng tiếp thị dùng Marketing Information System làm kho lưu chiến dịch trung tâm.",
+      "termReveal": {
+        "label": "Văn phòng điện tử",
+        "term": "Office Information System (OIS)",
+        "note": "OIS giúp nhân viên xử lý giấy tờ, lịch họp và thư từ bằng máy tính thay vì làm thủ công."
+      }
+    },
+    {
+      "id": "concept-sales-logistics",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 3/3",
+      "title": "Bán hàng lưu động, chăm sóc khách và giao vận",
+      "body": "Nhân viên đi thị trường cầm máy bảng chạy SFA để gửi đơn ngay. Bộ phận tổng đài và vận chuyển dùng CIM và hệ thống phân phối.",
+      "termReveal": {
+        "label": "Ba công cụ tuyến đầu",
+        "term": "SFA, CIM & Distribution System",
+        "note": "SFA hỗ trợ nhân viên bán hàng lưu động; CIM quản lý gọi điện, email, chat hàng ngày; Distribution dự báo tồn kho và theo dõi vận chuyển."
+      }
+    },
+    {
+      "id": "sort-depts",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Chọn đúng hệ thống cho từng phòng",
+      "instruction": "Chạm từng nhiệm vụ rồi chạm đúng nhóm hệ thống phụ trách.",
+      "columns": [
+        { "id": "back", "label": "Nội bộ (HRIS / OIS / BPM)" },
+        { "id": "front", "label": "Khách hàng & Kho (SFA / CIM / Distribution)" }
+      ],
+      "items": [
+        { "id": "i1", "label": "Quản lý bảng lương và hồ sơ nhân viên", "colId": "back", "feedback": "Đúng. HRIS phụ trách các chức năng nhân sự nội bộ." },
+        { "id": "i2", "label": "Trang bị công cụ điện tử cho nhân viên bán hàng lưu động", "colId": "front", "feedback": "Đúng. Đây là nhiệm vụ của Sales Force Automation (SFA)." },
+        { "id": "i3", "label": "Quản lý cuộc gọi, email và chat với khách hàng", "colId": "front", "feedback": "Đúng. Customer Interaction Management (CIM) xử lý tương tác hàng ngày." },
+        { "id": "i4", "label": "Dự báo hàng tồn kho và theo dõi lộ trình giao vận", "colId": "front", "feedback": "Đúng. Hệ thống phân phối (Distribution system) điều phối tồn kho và giao hàng." },
+        { "id": "i5", "label": "Số hóa việc văn phòng và tinh gọn quy trình kinh doanh", "colId": "back", "feedback": "Đúng. OIS số hóa tác vụ văn phòng, còn BPM tối ưu quy trình." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Điểm nhớ Bài 1",
+      "keyIdea": "Mỗi phòng ban có hệ thống riêng phục vụ đúng nghiệp vụ, gắn kết trong hạ tầng điện toán doanh nghiệp nhiều kiến trúc.",
+      "mantra": "Đúng phòng, đúng việc, đúng công cụ.",
+      "points": [
+        "Information System gồm 5 yếu tố: phần cứng, phần mềm, dữ liệu, con người, quy trình.",
+        "Enterprise computing chạy trên mạng đa HĐH; SMB nhỏ hơn và không phủ quốc tế.",
+        "HRIS (nhân sự), OIS (văn phòng), BPM (quy trình), Marketing IS, SFA (bán hàng lưu động), CIM (chăm sóc khách), Distribution (tồn kho, vận chuyển)."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 10",
+      "title": "10 câu từ ngân hàng Chương 10",
+      "questionStts": [40, 340, 171, 329, 127, 250, 296, 173, 263, 221],
+      "customExplanations": {
+        "40": {
+          "whyRight": "Enterprise computing vận hành mạng gồm nhiều HĐH, giao thức và kiến trúc khác nhau.",
+          "distractors": "Cloud cung cấp dịch vụ qua Internet; Grid gộp nhiều máy tính thành một."
+        },
+        "127": {
+          "whyRight": "HRIS (Human Resources Information System) chuyên quản lý các chức năng nhân sự.",
+          "distractors": "CRM quản lý khách hàng, SCM lo chuỗi cung ứng, FIS lo tài chính."
+        },
+        "171": {
+          "whyRight": "SMB có quy mô nhỏ hơn doanh nghiệp lớn và thường chưa hiện diện quốc tế.",
+          "distractors": "SMB vẫn dùng máy tính, quản lý thông tin và hoạt động đa ngành nghề."
+        },
+        "173": {
+          "whyRight": "Sales Force Automation (SFA) trang bị công cụ điện tử cho nhân viên bán hàng lưu động.",
+          "distractors": "CIM lo tương tác chăm sóc khách; Distribution lo tồn kho và giao vận."
+        },
+        "221": {
+          "whyRight": "Distribution system dự báo nhu cầu tồn kho, quản lý và theo dõi vận chuyển hàng.",
+          "distractors": "SFA hỗ trợ đội bán hàng; CIM lo cuộc gọi và email khách hàng."
+        },
+        "250": {
+          "whyRight": "Office Information System (OIS) giúp nhân viên xử lý công việc văn phòng bằng máy tính.",
+          "distractors": "TPS ghi giao dịch, MIS tạo báo cáo quản lý, DSS hỗ trợ phân tích."
+        },
+        "263": {
+          "whyRight": "Customer Interaction Management (CIM) quản lý cuộc gọi, email và chat hàng ngày với khách.",
+          "distractors": "SFA dành cho bán hàng lưu động; HRIS lo nhân sự; ERP tích hợp toàn công ty."
+        },
+        "296": {
+          "whyRight": "Marketing Information System làm kho lưu trữ trung tâm cho nhiệm vụ bộ phận tiếp thị.",
+          "distractors": "SFA và CIM phục vụ bán hàng và chăm sóc khách; DSS hỗ trợ ra quyết định."
+        },
+        "329": {
+          "whyRight": "Business Process Management (BPM) là tập hoạt động tối ưu hóa các quy trình kinh doanh.",
+          "distractors": "BI phân tích dữ liệu ra quyết định; ERP là phần mềm tích hợp toàn doanh nghiệp."
+        },
+        "340": {
+          "whyRight": "Hệ thống thông tin gồm phần cứng, phần mềm, dữ liệu, con người và quy trình.",
+          "distractors": "Computer System, Network hay Database chỉ là một phần trong 5 thành phần đó."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 4 viết tắt hay nhầm",
+      "instruction": "Chạm ký hiệu rồi chạm đúng nhiệm vụ tương ứng.",
+      "pairs": [
+        { "id": "p1", "term": "HRIS", "meaning": "Quản lý các chức năng nhân sự" },
+        { "id": "p2", "term": "SFA", "meaning": "Công cụ điện tử cho bán hàng lưu động" },
+        { "id": "p3", "term": "CIM (Khách hàng)", "meaning": "Quản lý điện thoại, email, chat với khách" },
+        { "id": "p4", "term": "BPM", "meaning": "Hoạt động tối ưu hóa quy trình kinh doanh" }
+      ]
+    }
+  ]
+}

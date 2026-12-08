@@ -1,0 +1,121 @@
+{
+  "id": "ch1/02-mang-va-internet",
+  "chapter": "ch1",
+  "chapterTitle": "Chương 1: Nhập môn máy tính",
+  "lessonNumber": 2,
+  "title": "Mạng máy tính và Internet",
+  "subtitle": "Online, chia sẻ tài nguyên, Internet và World Wide Web",
+  "estimatedMinutes": 5,
+  "coveredStts": [5, 46, 141, 201, 223, 265, 320],
+  "questionsSource": "content/questions-ch1.json",
+  "nextLessonId": "ch1/03-phan-mem-va-lap-trinh",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 1 · BÀI 2/4",
+      "title": "Vì sao 20 máy chỉ cần 1 máy in?",
+      "body": "Một văn phòng nối 20 máy tính vào chung mạng để dùng chung máy in và tệp tin, thay vì mua 20 máy in riêng.",
+      "rigId": "ch1-net-rig"
+    },
+    {
+      "id": "concept-network",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Online và chia sẻ tài nguyên",
+      "body": "Khi máy tính kết nối vào mạng qua thiết bị truyền thông như modem, nó ở trạng thái online và chia sẻ tài nguyên.",
+      "termReveal": {
+        "label": "Lợi ích cốt lõi",
+        "term": "Sharing Resources",
+        "note": "Chia sẻ phần cứng, phần mềm, dữ liệu và thông tin giúp tiết kiệm thời gian và tiền bạc."
+      }
+    },
+    {
+      "id": "concept-internet-web",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "Internet không phải là World Wide Web",
+      "body": "Internet là hạ tầng mạng toàn cầu nối hàng triệu tổ chức và cá nhân. Web (WWW) chỉ là một dịch vụ chạy trên đó.",
+      "termReveal": {
+        "label": "Kết nối giữa các trang",
+        "term": "Hyperlinks (Siêu liên kết)",
+        "note": "Các liên kết tích hợp trên trang web dẫn tới tài liệu, hình ảnh hoặc trang web khác."
+      }
+    },
+    {
+      "id": "predict-web",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Internet và WWW khác nhau thế nào?",
+      "prompt": "Nhiều người hay nói hai từ này như một. Câu nào mô tả đúng quan hệ giữa Internet và WWW?",
+      "options": [
+        { "id": "a", "label": "Hai tên gọi khác nhau cho cùng một thứ", "feedback": "Sai. Internet còn chạy email, gọi thoại, truyền tệp chứ không chỉ có web." },
+        { "id": "b", "label": "Internet là hạ tầng mạng; WWW là một dịch vụ chạy trên đó", "feedback": "Đúng. Hạ tầng đường xá là Internet, còn các trang web là một dịch vụ đi trên đó." },
+        { "id": "c", "label": "WWW là phiên bản cũ của Internet", "feedback": "Sai. Internet có trước, còn World Wide Web được xây dựng trên nền Internet." }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Cốt lõi Bài 2",
+      "keyIdea": "Kết nối mạng (online) giúp chia sẻ tài nguyên để tiết kiệm thời gian và chi phí; Internet là hạ tầng, Web là dịch vụ.",
+      "mantra": "Kết nối, chia sẻ, liên kết.",
+      "points": [
+        "Online nghĩa là máy tính đang kết nối với một mạng (dùng thiết bị như modem).",
+        "Chia sẻ tài nguyên trên mạng giúp tiết kiệm thời gian và tiền bạc.",
+        "Internet là mạng toàn cầu; WWW là dịch vụ truy cập trang web qua hyperlinks."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 1",
+      "title": "7 câu Mạng và Internet",
+      "questionStts": [223, 141, 265, 320, 5, 46, 201],
+      "customExplanations": {
+        "5": {
+          "whyRight": "Internet là tập hợp toàn cầu các mạng kết nối doanh nghiệp, chính phủ và cá nhân.",
+          "distractors": "WWW là một dịch vụ trên Internet; LAN và Intranet chỉ là mạng nội bộ phạm vi nhỏ."
+        },
+        "46": {
+          "whyRight": "Internet là cơ sở hạ tầng mạng toàn cầu; WWW là một dịch vụ chạy trên đó.",
+          "distractors": "Chúng không đồng nghĩa, Internet không chỉ cho email và WWW không phải bản cũ."
+        },
+        "141": {
+          "whyRight": "Modem là thiết bị truyền thông giúp gửi và nhận tín hiệu qua đường truyền mạng.",
+          "distractors": "Printer và Speaker là thiết bị xuất; Scanner là thiết bị nhập."
+        },
+        "201": {
+          "whyRight": "Hyperlinks (Siêu liên kết) là các kết nối tích hợp dẫn sang tài liệu hay trang web khác.",
+          "distractors": "Buttons, Menus và Icons là thành phần giao diện, không phải tên gọi liên kết web."
+        },
+        "223": {
+          "whyRight": "Online trong tin học nghĩa là máy tính đang kết nối với một mạng.",
+          "distractors": "Chỉ bật nguồn, chạy phần mềm hay sạc pin chưa đồng nghĩa với online."
+        },
+        "265": {
+          "whyRight": "Lợi ích chính của mạng là chia sẻ phần cứng, phần mềm, dữ liệu và thông tin.",
+          "distractors": "Nối mạng không tự làm tăng tốc CPU, tăng ổ cứng hay miễn nhiễm virus."
+        },
+        "320": {
+          "whyRight": "Chia sẻ tài nguyên giúp tránh mua trùng thiết bị và gửi tệp nhanh, tiết kiệm thời gian, tiền bạc.",
+          "distractors": "Chia sẻ mạng không tự tăng tốc máy, không đảm bảo an toàn tuyệt đối hay ép chung HĐH."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 thuật ngữ mạng",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng nghĩa.",
+      "pairs": [
+        { "id": "p1", "term": "Online", "meaning": "Máy đang kết nối với một mạng" },
+        { "id": "p2", "term": "Modem", "meaning": "Ví dụ thiết bị truyền thông" },
+        { "id": "p3", "term": "Hyperlinks", "meaning": "Liên kết giữa các trang web" }
+      ]
+    }
+  ]
+}

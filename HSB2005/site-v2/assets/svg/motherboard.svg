@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 276" role="img" aria-label="Sơ đồ chi tiết bên trong thùng máy tính và bo mạch chủ">
+<defs><style>.t{font:700 10.5px system-ui,sans-serif;fill:var(--illu-ink,#F3F5F7);pointer-events:none}.s{font:600 9px system-ui,sans-serif;fill:var(--illu-muted,#939CA6);pointer-events:none}.hs-check{opacity:0;transition:opacity .2s ease;pointer-events:none}</style></defs>
+<g data-hotspot="system-unit" role="button" tabindex="0" aria-label="Thùng máy (System Unit)">
+<rect x="11" y="11" width="342" height="256" rx="16" fill="rgba(0,0,0,0.22)"/>
+<rect class="hs-outline" x="8" y="8" width="342" height="256" rx="16" fill="var(--svg-case,#1A1E24)" stroke="var(--svg-case-stroke,#6A7480)" stroke-width="2"/>
+<circle cx="19" cy="19" r="2.4" fill="var(--svg-case-stroke,#6A7480)"/><circle cx="19" cy="253" r="2.4" fill="var(--svg-case-stroke,#6A7480)"/><circle cx="339" cy="253" r="2.4" fill="var(--svg-case-stroke,#6A7480)"/>
+<path d="M204 21h28m10 0h28m10 0h26" stroke="var(--svg-case-stroke,#6A7480)" stroke-width="1.5" stroke-linecap="round" opacity=".65"/>
+<circle cx="332" cy="23" r="7" fill="var(--accent-soft,#10241A)" stroke="var(--accent,#38C97E)" stroke-width="1.8"/>
+<line x1="332" y1="18" x2="332" y2="23" stroke="var(--accent,#38C97E)" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="28" y="13" width="144" height="22" rx="6" fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--svg-case-stroke,#6A7480)"/>
+<text class="t" x="36" y="28">Thùng máy · System Unit</text>
+<g class="hs-check" transform="translate(176,15)"><circle cx="9" cy="9" r="8" fill="var(--accent,#38C97E)"/><path d="M5.5 9.2l2.3 2.3 4.7-4.7" fill="none" stroke="var(--accent-ink,#061A0F)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g data-hotspot="motherboard" role="button" tabindex="0" aria-label="Bo mạch chủ (Motherboard)">
+<rect class="hs-outline" x="22" y="42" width="246" height="210" rx="12" fill="var(--svg-pcb,#0F231A)" stroke="var(--svg-pcb-stroke,#38C97E)" stroke-width="2"/>
+<g fill="var(--svg-case,#1A1E24)" stroke="var(--svg-pcb-stroke,#38C97E)" stroke-width="1.1"><circle cx="31" cy="51" r="3"/><circle cx="259" cy="51" r="3"/><circle cx="31" cy="243" r="3"/><circle cx="259" cy="243" r="3"/></g>
+<rect x="196" y="54" width="13" height="72" rx="2.5" fill="var(--svg-slot,#222830)" stroke="var(--svg-pcb-stroke,#38C97E)" stroke-width="1.3"/>
+<rect x="216" y="54" width="13" height="72" rx="2.5" fill="var(--svg-slot,#222830)" stroke="var(--svg-pcb-stroke,#38C97E)" stroke-width="1.3"/>
+<path d="M199 61h7v10h-7zm0 15h7v10h-7zm0 15h7v10h-7zm0 15h7v10h-7zm20-45h7v10h-7zm0 15h7v10h-7zm0 15h7v10h-7zm0 15h7v10h-7z" fill="var(--svg-case-stroke,#6A7480)"/>
+<rect x="194" y="50" width="17" height="4" rx="1.5" fill="var(--illu-ink,#F3F5F7)" opacity=".55"/>
+<rect x="214" y="50" width="17" height="4" rx="1.5" fill="var(--illu-ink,#F3F5F7)" opacity=".55"/>
+<text class="s" x="212" y="138" text-anchor="middle">RAM</text>
+<circle cx="242" cy="216" r="12" fill="var(--svg-slot,#222830)" stroke="var(--svg-case-stroke,#6A7480)" stroke-width="1.5"/>
+<circle cx="242" cy="216" r="8" fill="none" stroke="var(--svg-case-stroke,#6A7480)" stroke-dasharray="2 2"/>
+<text class="s" x="242" y="219" text-anchor="middle" font-size="7">3V</text>
+<rect x="38" y="48" width="136" height="22" rx="6" fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--svg-pcb-stroke,#38C97E)" stroke-width="1.2"/>
+<text class="t" x="46" y="63">Bo mạch chủ (Main)</text>
+<g class="hs-check" transform="translate(177,50)"><circle cx="9" cy="9" r="8" fill="var(--accent,#38C97E)"/><path d="M5.5 9.2l2.3 2.3 4.7-4.7" fill="none" stroke="var(--accent-ink,#061A0F)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g data-hotspot="bus" role="button" tabindex="0" aria-label="Kênh truyền (Bus)">
+<rect x="44" y="142" width="234" height="40" rx="8" fill="transparent"/>
+<path class="hs-outline" d="M110 144v12l8 6h162" fill="none" stroke="var(--svg-bus,#58A6FF)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 144v8l6 5h156M102 144v18l10 8h52l8 8v10M142 112h36l8-8h10" fill="none" stroke="var(--svg-bus,#58A6FF)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--svg-bus,#58A6FF)" stroke-width="1.7"><circle cx="118" cy="162" r="3"/><circle cx="164" cy="170" r="3"/><circle cx="268" cy="162" r="3"/></g>
+<rect x="172" y="148" width="76" height="22" rx="6" fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--svg-bus,#58A6FF)" stroke-width="1.4"/>
+<text class="t" x="181" y="163">Kênh Bus</text>
+<g class="hs-check" transform="translate(251,150)"><circle cx="9" cy="9" r="8" fill="var(--accent,#38C97E)"/><path d="M5.5 9.2l2.3 2.3 4.7-4.7" fill="none" stroke="var(--accent-ink,#061A0F)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g data-hotspot="chip" role="button" tabindex="0" aria-label="Chip máy tính (Computer chip)">
+<path d="M88 78v7m11-7v7m11-7v7m11-7v7M88 139v7m11-7v7m11-7v7m11-7v7M70 95h7m-7 12h7m-7 12h7m-7 12h7m58-36h7m-7 12h7m-7 12h7m-7 12h7" stroke="var(--accent,#38C97E)" stroke-width="2" stroke-linecap="round"/>
+<path d="M140 85v53h6" fill="none" stroke="var(--svg-case-stroke,#6A7480)" stroke-width="2" stroke-linecap="round"/>
+<rect class="hs-outline" x="77" y="85" width="58" height="54" rx="8" fill="var(--svg-chip,#1F252C)" stroke="var(--accent,#38C97E)" stroke-width="2"/>
+<rect x="87" y="95" width="38" height="34" rx="5" fill="var(--accent-soft,#10241A)" stroke="var(--accent,#38C97E)" stroke-width="1.2"/>
+<polygon points="82,90 88,90 82,96" fill="var(--accent,#38C97E)"/>
+<text class="t" x="106" y="111" text-anchor="middle">Chip</text>
+<text class="s" x="106" y="123" text-anchor="middle">CPU</text>
+<g class="hs-check" transform="translate(125,77)"><circle cx="9" cy="9" r="8" fill="var(--accent,#38C97E)"/><path d="M5.5 9.2l2.3 2.3 4.7-4.7" fill="none" stroke="var(--accent-ink,#061A0F)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g data-hotspot="slots" role="button" tabindex="0" aria-label="Khe mở rộng (Expansion slots)">
+<rect class="hs-outline" x="36" y="186" width="184" height="58" rx="9" fill="var(--svg-slot,#222830)" stroke="var(--svg-case-stroke,#6A7480)" stroke-width="1.8"/>
+<rect x="46" y="195" width="128" height="10" rx="2.5" fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--accent,#38C97E)" stroke-width="1.4"/>
+<rect x="52" y="198" width="46" height="4" rx="1" fill="var(--accent,#38C97E)"/><rect x="104" y="198" width="64" height="4" rx="1" fill="var(--accent,#38C97E)"/>
+<rect x="176" y="196" width="10" height="8" rx="2" fill="var(--accent,#38C97E)" opacity=".65"/>
+<rect x="46" y="211" width="110" height="9" rx="2.5" fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--svg-case-stroke,#6A7480)" stroke-width="1.3"/>
+<line x1="88" y1="211" x2="88" y2="220" stroke="var(--svg-case-stroke,#6A7480)" stroke-width="2"/>
+<text class="t" x="46" y="236">Khe mở rộng (Slots)</text>
+<g class="hs-check" transform="translate(204,180)"><circle cx="9" cy="9" r="8" fill="var(--accent,#38C97E)"/><path d="M5.5 9.2l2.3 2.3 4.7-4.7" fill="none" stroke="var(--accent-ink,#061A0F)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g data-hotspot="ports" role="button" tabindex="0" aria-label="Cổng kết nối (Ports)">
+<rect class="hs-outline" x="280" y="50" width="60" height="196" rx="10" fill="var(--svg-port-bg,#1D2229)" stroke="var(--illu-ink,#F3F5F7)" stroke-width="1.8"/>
+<rect x="291" y="62" width="38" height="14" rx="2.5" fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--accent,#38C97E)" stroke-width="1.5"/>
+<rect x="295" y="66" width="30" height="4.5" rx="1" fill="var(--accent,#38C97E)"/>
+<rect x="291" y="82" width="38" height="14" rx="2.5" fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--svg-bus,#58A6FF)" stroke-width="1.5"/>
+<rect x="295" y="86" width="30" height="4.5" rx="1" fill="var(--svg-bus,#58A6FF)"/>
+<polygon points="291,106 329,106 329,115 324,121 296,121 291,115" fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--illu-ink,#F3F5F7)" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="298" y1="113" x2="322" y2="113" stroke="var(--illu-muted,#939CA6)" stroke-width="2"/>
+<circle cx="301" cy="138" r="7.5" fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--accent,#38C97E)" stroke-width="1.6"/><circle cx="301" cy="138" r="3.2" fill="var(--illu-ink,#F3F5F7)"/>
+<circle cx="319" cy="138" r="7.5" fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--error,#F06A6A)" stroke-width="1.6"/><circle cx="319" cy="138" r="3.2" fill="var(--illu-ink,#F3F5F7)"/>
+<path d="M296 156h28v22h-8v4h-12v-4h-8z" fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--illu-ink,#F3F5F7)" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="301" y="161" width="18" height="11" rx="1.5" fill="var(--svg-case-stroke,#6A7480)" opacity=".6"/>
+<rect x="285" y="196" width="50" height="38" rx="6" fill="var(--svg-label-bg,#0B0D0E)" stroke="var(--svg-case-stroke,#6A7480)"/>
+<text class="t" x="310" y="212" text-anchor="middle">Cổng</text>
+<text class="s" x="310" y="226" text-anchor="middle">Ports</text>
+<g class="hs-check" transform="translate(326,44)"><circle cx="9" cy="9" r="8" fill="var(--accent,#38C97E)"/><path d="M5.5 9.2l2.3 2.3 4.7-4.7" fill="none" stroke="var(--accent-ink,#061A0F)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>

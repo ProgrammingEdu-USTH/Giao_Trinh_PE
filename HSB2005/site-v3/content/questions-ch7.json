@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "source": "416-cau-hoi-cntt.xlsx",
+    "chapter": "Chương 7",
+    "chapterKey": "ch7",
+    "total": 27,
+    "generatedAt": "2026-12-08"
+  },
+  "questions": [
+    {
+      "stt": 25,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Dễ",
+      "question": "Vật phẩm phần cứng nào giữ dữ liệu, chỉ thị và thông tin để sử dụng trong tương lai?",
+      "correctAnswer": "Thiết bị lưu trữ (Storage device)",
+      "wrongAnswers": [
+        "Thiết bị đầu vào (Input device)",
+        "Thiết bị đầu ra (Output device)",
+        "Bộ nhớ (Memory)"
+      ],
+      "pinpoint": "Trang 59: Định nghĩa về Storage."
+    },
+    {
+      "stt": 26,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Dễ",
+      "question": "Thiết bị lưu trữ nào chứa một hoặc nhiều đĩa tròn, không linh hoạt sử dụng các hạt từ tính để lưu trữ dữ liệu?",
+      "correctAnswer": "Ổ đĩa cứng (Hard disk)",
+      "wrongAnswers": [
+        "Ổ đĩa flash USB (USB flash drive)",
+        "Ổ đĩa quang (Optical disc)",
+        "Thẻ nhớ (Memory card)"
+      ],
+      "pinpoint": "Trang 59: Định nghĩa về Hard Disks."
+    },
+    {
+      "stt": 27,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Dễ",
+      "question": "Loại lưu trữ nào là một dịch vụ Internet cung cấp không gian lưu trữ cho người dùng máy tính?",
+      "correctAnswer": "Lưu trữ đám mây (Cloud storage)",
+      "wrongAnswers": [
+        "Lưu trữ mạng (Network storage)",
+        "Lưu trữ doanh nghiệp (Enterprise storage)",
+        "Lưu trữ ngoài (External storage)"
+      ],
+      "pinpoint": "Trang 63: Định nghĩa về Cloud Storage."
+    },
+    {
+      "stt": 57,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Trung bình",
+      "question": "Tại sao ổ đĩa thể rắn (SSD) thường có tốc độ truy cập nhanh hơn ổ đĩa cứng (HDD)?",
+      "correctAnswer": "Vì SSD sử dụng bộ nhớ flash và không có bộ phận cơ khí chuyển động.",
+      "wrongAnswers": [
+        "Vì SSD có dung lượng lớn hơn.",
+        "Vì SSD sử dụng công nghệ la-de.",
+        "Vì SSD rẻ hơn để sản xuất."
+      ],
+      "pinpoint": "Trang 60: Solid State Drives (SSD)."
+    },
+    {
+      "stt": 112,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Dễ",
+      "question": "Một ổ đĩa cứng độc lập, riêng biệt kết nối với máy tính qua cổng USB được gọi là gì?",
+      "correctAnswer": "External hard disk (Ổ cứng ngoài)",
+      "wrongAnswers": [
+        "Internal hard disk",
+        "Removable hard disk",
+        "Solid state drive"
+      ],
+      "pinpoint": "Trang 59: External and Removable Hard Disks."
+    },
+    {
+      "stt": 113,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Dễ",
+      "question": "Loại thẻ có một dải chứa thông tin nhận dạng bạn và thẻ được gọi là gì?",
+      "correctAnswer": "Magnetic stripe card (Thẻ từ)",
+      "wrongAnswers": [
+        "Smart card (Thẻ thông minh)",
+        "Memory card (Thẻ nhớ)",
+        "Credit card"
+      ],
+      "pinpoint": "Trang 62: Magnetic Stripe Cards and Smart Cards."
+    },
+    {
+      "stt": 114,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt chính giữa thẻ từ (magnetic stripe card) và thẻ thông minh (smart card) là gì?",
+      "correctAnswer": "Thẻ thông minh chứa một bộ xử lý và có khả năng xử lý, trong khi thẻ từ thì không.",
+      "wrongAnswers": [
+        "Thẻ từ an toàn hơn thẻ thông minh.",
+        "Thẻ thông minh không có dải từ.",
+        "Thẻ từ có thể lưu trữ nhiều dữ liệu hơn."
+      ],
+      "pinpoint": "Trang 62: Magnetic Stripe Cards and Smart Cards."
+    },
+    {
+      "stt": 160,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Dễ",
+      "question": "Một thiết bị lưu trữ bộ nhớ flash cắm vào cổng USB được gọi là gì?",
+      "correctAnswer": "USB flash drive (Ổ đĩa flash USB)",
+      "wrongAnswers": [
+        "Memory card (Thẻ nhớ)",
+        "External hard disk (Ổ cứng ngoài)",
+        "SSD"
+      ],
+      "pinpoint": "Trang 61: USB Flash Drives."
+    },
+    {
+      "stt": 161,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Trung bình",
+      "question": "Loại phương tiện lưu trữ nào là một dải băng nhựa được phủ từ tính, có khả năng lưu trữ lượng lớn dữ liệu với chi phí thấp?",
+      "correctAnswer": "Tape (Băng từ)",
+      "wrongAnswers": [
+        "Hard disk (Đĩa cứng)",
+        "Optical disc (Đĩa quang)",
+        "Microfilm"
+      ],
+      "pinpoint": "Trang 61: Other Types of Storage - Tape."
+    },
+    {
+      "stt": 185,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Dễ",
+      "question": "Đâu là một ví dụ về đĩa quang (Optical Disc)?",
+      "correctAnswer": "DVD",
+      "wrongAnswers": [
+        "Hard Disk",
+        "USB Flash Drive",
+        "Memory Card"
+      ],
+      "pinpoint": "Trang 59: Hình 40, Computer Storage Devices."
+    },
+    {
+      "stt": 196,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Khó",
+      "question": "Công nghệ RFID có ưu điểm gì so với mã vạch truyền thống?",
+      "correctAnswer": "Không cần đường ngắm trực tiếp và có thể đọc nhiều thẻ cùng một lúc.",
+      "wrongAnswers": [
+        "Rẻ hơn để triển khai.",
+        "An toàn hơn.",
+        "Lưu trữ được ít thông tin hơn."
+      ],
+      "pinpoint": "Trang 63: Định nghĩa và hoạt động của RFID."
+    },
+    {
+      "stt": 207,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Trung bình",
+      "question": "Theo tài liệu, phương tiện lưu trữ nào có tuổi thọ tiềm năng (potential life expectancy) lâu nhất?",
+      "correctAnswer": "Microfilm",
+      "wrongAnswers": [
+        "Solid state drives",
+        "Optical discs",
+        "Magnetic disks"
+      ],
+      "pinpoint": "Trang 63: Bảng Media Life Expectancies."
+    },
+    {
+      "stt": 218,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Trung bình",
+      "question": "Loại thẻ nào tương tự về kích thước với thẻ tín dụng nhưng chứa một bộ xử lý và có khả năng nhập, xử lý, xuất và lưu trữ?",
+      "correctAnswer": "Smart card (Thẻ thông minh)",
+      "wrongAnswers": [
+        "Magnetic stripe card",
+        "Memory card",
+        "Gift card"
+      ],
+      "pinpoint": "Trang 62: Định nghĩa về Smart Card."
+    },
+    {
+      "stt": 240,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Dễ",
+      "question": "Phương tiện lưu trữ nào sử dụng các hố (pits) và vùng đất (lands) cực nhỏ để lưu trữ dữ liệu dưới dạng nhị phân?",
+      "correctAnswer": "Đĩa quang (Optical Disc)",
+      "wrongAnswers": [
+        "Đĩa cứng (Hard Disk)",
+        "Băng từ (Tape)",
+        "Ổ đĩa flash (Flash Drive)"
+      ],
+      "pinpoint": "Kiến thức chung về cách hoạt động của đĩa quang, liên quan đến trang 59."
+    },
+    {
+      "stt": 241,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Khó",
+      "question": "Một công ty lớn cần lưu trữ và quản lý khối lượng dữ liệu khổng lồ về khách hàng và nhân viên. Họ nên sử dụng giải pháp lưu trữ nào?",
+      "correctAnswer": "Enterprise Storage",
+      "wrongAnswers": [
+        "Cloud Storage for consumers",
+        "External Hard Disks",
+        "Network Attached Storage (NAS) for home use"
+      ],
+      "pinpoint": "Trang 62: Định nghĩa về Enterprise Storage."
+    },
+    {
+      "stt": 260,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Dễ",
+      "question": "Một ổ đĩa cứng mà bạn có thể lắp vào và tháo ra khỏi một ổ đĩa được gọi là gì?",
+      "correctAnswer": "Removable hard disk (Ổ cứng di động)",
+      "wrongAnswers": [
+        "External hard disk",
+        "Internal hard disk",
+        "Flash drive"
+      ],
+      "pinpoint": "Trang 59: External and Removable Hard Disks."
+    },
+    {
+      "stt": 271,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Khó",
+      "question": "Thư viện và các tổ chức lớn thường sử dụng phương tiện lưu trữ nào để lưu trữ các số báo cũ, tạp chí và các hồ sơ không hoạt động?",
+      "correctAnswer": "Microfilm and microfiche",
+      "wrongAnswers": [
+        "Solid State Drives (SSDs)",
+        "Cloud Storage",
+        "Tape"
+      ],
+      "pinpoint": "Trang 62: Microfilm and microfiche."
+    },
+    {
+      "stt": 282,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Khó",
+      "question": "Tại sao việc phá hủy vật lý (ví dụ như băm nhỏ) các đĩa quang chứa dữ liệu nhạy cảm lại được khuyến nghị?",
+      "correctAnswer": "Vì việc xóa tệp thông thường không thực sự loại bỏ dữ liệu khỏi đĩa.",
+      "wrongAnswers": [
+        "Để tái chế vật liệu.",
+        "Để giải phóng không gian lưu trữ.",
+        "Vì đĩa quang dễ bị virus."
+      ],
+      "pinpoint": "Kiến thức chung về an toàn dữ liệu, liên quan đến Digital Storage (Chương 7)."
+    },
+    {
+      "stt": 293,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Trung bình",
+      "question": "Đâu là một nhược điểm tiềm ẩn của việc chỉ dựa vào lưu trữ đám mây (cloud storage)?",
+      "correctAnswer": "Cần có kết nối Internet để truy cập dữ liệu.",
+      "wrongAnswers": [
+        "Dữ liệu ít an toàn hơn so với lưu trữ cục bộ.",
+        "Dung lượng lưu trữ bị hạn chế.",
+        "Chi phí luôn cao hơn lưu trữ cục bộ."
+      ],
+      "pinpoint": "Trang 63 và kiến thức chung về Cloud Storage."
+    },
+    {
+      "stt": 304,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Trung bình",
+      "question": "Đâu là một ví dụ về việc sử dụng microfilm hoặc microfiche?",
+      "correctAnswer": "Thư viện lưu trữ các số báo cũ.",
+      "wrongAnswers": [
+        "Lưu trữ các bộ phim HD mới nhất.",
+        "Chạy hệ điều hành của một máy tính.",
+        "Chơi game trên một thiết bị di động."
+      ],
+      "pinpoint": "Trang 62: Microfilm and microfiche."
+    },
+    {
+      "stt": 315,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Khó",
+      "question": "Thẻ nhớ (Memory cards) thường sử dụng loại bộ nhớ nào?",
+      "correctAnswer": "Flash memory",
+      "wrongAnswers": [
+        "DRAM",
+        "SRAM",
+        "Magnetic storage"
+      ],
+      "pinpoint": "Trang 61 & 60: Memory cards và Flash Memory Storage."
+    },
+    {
+      "stt": 326,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Khó",
+      "question": "Một doanh nghiệp lớn có hàng nghìn nhân viên ở nhiều văn phòng. Loại giải pháp lưu trữ nào phù hợp nhất để quản lý khối lượng dữ liệu khổng lồ của họ?",
+      "correctAnswer": "Enterprise Storage",
+      "wrongAnswers": [
+        "Một mảng các ổ cứng ngoài (External Hard Disks)",
+        "Dịch vụ lưu trữ đám mây cá nhân (Personal Cloud Storage)",
+        "Nhiều USB Flash Drives"
+      ],
+      "pinpoint": "Trang 62: Enterprise Storage."
+    },
+    {
+      "stt": 337,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt chính giữa một ổ cứng ngoài (external hard disk) và một ổ cứng di động (removable hard disk) là gì?",
+      "correctAnswer": "Ổ cứng ngoài là một thiết bị độc lập, trong khi ổ cứng di động được lắp vào và tháo ra khỏi một ổ đĩa.",
+      "wrongAnswers": [
+        "Ổ cứng ngoài nhanh hơn.",
+        "Ổ cứng di động có dung lượng lớn hơn.",
+        "Không có sự khác biệt nào."
+      ],
+      "pinpoint": "Trang 59: External and Removable Hard Disks."
+    },
+    {
+      "stt": 348,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Trung bình",
+      "question": "Ưu điểm chính của việc sử dụng băng từ (tape) để lưu trữ là gì?",
+      "correctAnswer": "Chi phí thấp để lưu trữ một lượng lớn dữ liệu.",
+      "wrongAnswers": [
+        "Tốc độ truy cập rất nhanh.",
+        "Kích thước vật lý nhỏ gọn.",
+        "Độ bền cao trong sử dụng hàng ngày."
+      ],
+      "pinpoint": "Trang 61: Tape."
+    },
+    {
+      "stt": 359,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Dễ",
+      "question": "Đơn vị đo lường nào sau đây là lớn nhất?",
+      "correctAnswer": "Terabyte (TB)",
+      "wrongAnswers": [
+        "Gigabyte (GB)",
+        "Megabyte (MB)",
+        "Kilobyte (KB)"
+      ],
+      "pinpoint": "Trang 17: Bảng Memory Sizes."
+    },
+    {
+      "stt": 370,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Khó",
+      "question": "Đâu là một nhược điểm của việc sử dụng băng từ (tape) cho việc sao lưu?",
+      "correctAnswer": "Truy cập tuần tự (sequential access), làm cho việc khôi phục một tệp cụ thể trở nên chậm chạp.",
+      "wrongAnswers": [
+        "Chi phí cao.",
+        "Dung lượng lưu trữ thấp.",
+        "Tuổi thọ ngắn."
+      ],
+      "pinpoint": "Kiến thức chung về băng từ, liên quan đến trang 61."
+    },
+    {
+      "stt": 381,
+      "chapter": "Chương 7",
+      "chapterKey": "ch7",
+      "session": "Chương 7",
+      "difficulty": "Khó",
+      "question": "Theo bảng Media Life Expectancies, một ổ đĩa thể rắn (SSD) có tuổi thọ được đảm bảo là bao nhiêu năm?",
+      "correctAnswer": "50 năm",
+      "wrongAnswers": [
+        "5-10 năm",
+        "3-5 năm",
+        "100 năm"
+      ],
+      "pinpoint": "Trang 63: Bảng Media Life Expectancies."
+    }
+  ]
+}

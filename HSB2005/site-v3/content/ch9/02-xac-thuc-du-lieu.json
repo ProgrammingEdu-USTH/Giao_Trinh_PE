@@ -1,0 +1,184 @@
+{
+  "id": "ch9/02-xac-thuc-du-lieu",
+  "chapter": "ch9",
+  "chapterTitle": "Chương 9: Cơ sở dữ liệu",
+  "lessonNumber": 2,
+  "title": "Khóa chính và xác thực dữ liệu",
+  "subtitle": "Primary key và các phép kiểm tra alphabetic, range, completeness, consistency",
+  "estimatedMinutes": 6,
+  "coveredStts": [
+    38,
+    39,
+    63,
+    71,
+    169,
+    198,
+    262,
+    273,
+    339,
+    383
+  ],
+  "questionsSource": "content/questions-ch9.json",
+  "nextLessonId": "ch9/03-dbms-va-quan-tri-csdl",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 9 · BÀI 2/3",
+      "title": "Chặn đơn hàng ghi tuổi 200 và ngày giao trước ngày đặt",
+      "body": "Dữ liệu rác lọt vào bảng sẽ làm hỏng cả báo cáo. Xác thực (validation) so sánh dữ liệu nhập với tập quy tắc định sẵn để chặn lỗi ngay từ cửa."
+    },
+    {
+      "id": "concept-validation",
+      "type": "concept",
+      "badge": "MÔ HÌNH TƯƠNG TÁC",
+      "title": "4 bộ lọc xác thực phổ biến nhất",
+      "rigId": "ch9-validation-gate",
+      "body": "Alphabetic check chỉ nhận chữ cái, Range check giới hạn miền số, Completeness check cấm bỏ trống ô bắt buộc và Consistency check kiểm tra logic chéo.",
+      "termReveal": {
+        "label": "Kiểm tra tính nhất quán và mẫu",
+        "term": "Consistency / Pattern check",
+        "note": "Chặn lỗi ngày giao sớm hơn ngày đặt hàng và ép đúng khuôn dạng ký tự quy định."
+      }
+    },
+    {
+      "id": "concept-keys",
+      "type": "concept",
+      "badge": "ĐỊNH DANH BẢN GHI",
+      "title": "Khóa chính và Số kiểm tra tránh gõ nhầm",
+      "body": "Trường định danh duy nhất mỗi bản ghi là khóa chính (primary key). Số kiểm tra (check digit) gắn cuối khóa giúp phát hiện lỗi gõ tay.",
+      "termReveal": {
+        "label": "Số kiểm tra chống gõ sai",
+        "term": "Check digit",
+        "note": "Chữ số hoặc ký tự phụ gắn vào giá trị khóa chính giúp hệ thống phát hiện lỗi nhập liệu."
+      }
+    },
+    {
+      "id": "predict-range",
+      "type": "predict",
+      "badge": "CHỌN ĐÚNG QUY TẮC",
+      "title": "Khách hàng nhập tuổi là 200 vào biểu mẫu",
+      "prompt": "Ô Tuổi chỉ chấp nhận từ 1 đến 120. Phép kiểm tra xác thực nào bắt được giá trị 200 ngay lập tức?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Range check (Kiểm tra phạm vi)",
+          "feedback": "Đúng. Range check xác minh giá trị số có nằm trong khoảng cho phép hay không."
+        },
+        {
+          "id": "b",
+          "label": "Completeness check (Kiểm tra tính đầy đủ)",
+          "feedback": "Chưa đúng. Completeness check chỉ kiểm tra xem ô có bị bỏ trống hay không."
+        },
+        {
+          "id": "c",
+          "label": "Alphabetic check (Kiểm tra chữ cái)",
+          "feedback": "Chưa đúng. Alphabetic check chỉ cho phép ký tự chữ cái, dùng cho ô như Họ tên."
+        }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TÓM TẮT BÀI 2",
+      "title": "Bộ quy tắc giữ bảng luôn sạch",
+      "keyIdea": "Khóa chính định danh bản ghi, còn bộ kiểm tra xác thực lọc sạch lỗi ngay khi nhập.",
+      "mantra": "Độc nhất là Primary key, không trống là Completeness, đúng khoảng là Range, hợp logic và mẫu là Consistency.",
+      "points": [
+        "Primary key xác định duy nhất từng bản ghi; Check digit gắn kèm khóa chính để phát hiện lỗi gõ tay.",
+        "Alphabetic check chỉ nhận chữ cái; Range check chặn số ngoài khoảng như tuổi 200; Completeness check cấm bỏ trống.",
+        "Consistency check (gồm kiểm tra mẫu Format/Pattern) bắt lỗi ngày giao trước ngày đặt, mã NV-1234 hay mã bưu chính 5 số."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · 10 CÂU CHƯƠNG 9",
+      "title": "Chốt kiến thức khóa chính và xác thực dữ liệu",
+      "questionStts": [
+        38,
+        39,
+        63,
+        71,
+        169,
+        198,
+        262,
+        273,
+        339,
+        383
+      ],
+      "customExplanations": {
+        "38": {
+          "whyRight": "Primary key là trường xác định duy nhất mỗi bản ghi trong tệp hoặc bảng.",
+          "distractors": "Khóa ngoại dùng nối bảng khác; chỉ mục tăng tốc tìm; trường phụ không định danh duy nhất."
+        },
+        "39": {
+          "whyRight": "Validation so sánh dữ liệu nhập với tập quy tắc hoặc giá trị để kiểm tính đúng.",
+          "distractors": "Xác minh, chuẩn hóa và sắp xếp không phải định nghĩa của quy trình lọc quy tắc này."
+        },
+        "63": {
+          "whyRight": "Alphabetic check đảm bảo người dùng chỉ nhập các ký tự chữ cái vào trường.",
+          "distractors": "Numeric check kiểm tra số; range check kiểm khoảng; completeness check cấm bỏ trống."
+        },
+        "71": {
+          "whyRight": "Khuôn dạng mã nhân viên 'NV-1234' cần Consistency check hoặc Pattern check theo mẫu.",
+          "distractors": "Range check và numeric check chỉ cho số; completeness check chỉ cấm để trống."
+        },
+        "169": {
+          "whyRight": "Range check kiểm tra một con số có nằm trong giới hạn dưới và trên định sẵn không.",
+          "distractors": "Numeric check chỉ xem có phải số; completeness và consistency kiểm khía cạnh khác."
+        },
+        "198": {
+          "whyRight": "Completeness check bắt buộc trường phải có dữ liệu và không được phép để trống.",
+          "distractors": "Range kiểm khoảng số, consistency kiểm logic chéo, alphabetic kiểm chữ cái."
+        },
+        "262": {
+          "whyRight": "So sánh ngày giao hàng phải sau ngày đặt hàng là Consistency check giữa hai trường.",
+          "distractors": "Range check xét một khoảng cố định; completeness kiểm ô trống; check digit gắn mã."
+        },
+        "273": {
+          "whyRight": "Check digit là số hoặc ký tự thêm vào khóa chính nhằm phát hiện lỗi nhập liệu.",
+          "distractors": "Primary key là mã gốc; index tăng tốc truy vấn; validation rule là tên chung."
+        },
+        "339": {
+          "whyRight": "Ép mã bưu chính đúng khuôn 5 chữ số dùng Format/Pattern check (nhánh consistency check).",
+          "distractors": "Range check kiểm trị số lớn nhỏ; completeness cấm trống; alphabetic chỉ nhận chữ."
+        },
+        "383": {
+          "whyRight": "Giá trị tuổi '200' vượt ngoài giới hạn hợp lệ nên bị Range check phát hiện.",
+          "distractors": "Ô đã có dữ liệu nên qua completeness; không phải ô chữ hay so sánh hai trường."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Nối 4 công cụ giữ sạch dữ liệu",
+      "instruction": "Chạm thuật ngữ bên trái rồi chọn mô tả đúng bên phải.",
+      "pairs": [
+        {
+          "id": "p1",
+          "term": "Primary key",
+          "meaning": "Trường xác định duy nhất mỗi bản ghi"
+        },
+        {
+          "id": "p2",
+          "term": "Completeness check",
+          "meaning": "Bắt buộc nhập dữ liệu, không được bỏ trống"
+        },
+        {
+          "id": "p3",
+          "term": "Consistency check",
+          "meaning": "Kiểm logic ngày đặt-giao hoặc khuôn mẫu mã"
+        },
+        {
+          "id": "p4",
+          "term": "Check digit",
+          "meaning": "Ký tự gắn vào khóa chính để bắt lỗi gõ nhầm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "ch8/02-tan-cong-mang-va-tuong-lua",
+  "chapter": "ch8",
+  "chapterTitle": "Chương 8: Bảo mật và Đạo đức số",
+  "lessonNumber": 2,
+  "title": "Tấn công mạng và kiểm soát truy cập",
+  "subtitle": "Botnet, DoS, spoofing, tường lửa, WPA2 và xác thực 2 yếu tố",
+  "estimatedMinutes": 6,
+  "coveredStts": [
+    31,
+    32,
+    59,
+    60,
+    116,
+    117,
+    163,
+    164,
+    166,
+    244,
+    245,
+    283,
+    338
+  ],
+  "questionsSource": "content/questions-ch8.json",
+  "nextLessonId": "ch8/03-ma-hoa-sao-luu-va-phan-cung",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 8 · BÀI 2/4",
+      "title": "Ai đang gõ cửa tài khoản ngân hàng của bạn?",
+      "body": "Dùng máy hay mạng không xin phép là truy cập trái phép (unauthorized access). Dùng máy cho việc cấm hoặc phi pháp là sử dụng trái phép (unauthorized use)."
+    },
+    {
+      "id": "concept-firewall-access",
+      "type": "concept",
+      "badge": "MÔ HÌNH TƯƠNG TÁC",
+      "title": "Tường lửa canh cổng, xác thực giữ chìa",
+      "rigId": "ch8-firewall-lock",
+      "body": "Tường lửa (firewall) chặn truy cập trái phép vào ra mạng, còn tường lửa cá nhân bảo vệ từng máy. Access control quyết định ai vào và được làm gì.",
+      "termReveal": {
+        "label": "Xác thực 2 yếu tố và Wi-Fi",
+        "term": "2FA & WPA2 (802.11i)",
+        "note": "2FA kết hợp 2 trong 3 yếu tố: thứ bạn biết (PIN), thứ bạn có (vật sở hữu) và thứ bạn là. WPA2 là chuẩn mạnh nhất trong 4 lựa chọn giáo trình."
+      }
+    },
+    {
+      "id": "flip-attacks",
+      "type": "flip-cards",
+      "badge": "4 KIỂU TẤN CÔNG MẠNG",
+      "title": "Khi máy tính bị biến thành công cụ tấn công",
+      "instruction": "Lật từng thẻ để nhớ đúng tên từng kỹ thuật tấn công mạng.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Zombie",
+          "back": "Một máy tính bị xâm nhập mà chủ sở hữu không hay biết, chịu điều khiển từ xa."
+        },
+        {
+          "id": "c2",
+          "front": "Botnet",
+          "back": "Nhóm nhiều máy tính bị xâm nhập nối mạng, dùng đồng loạt tấn công mạng khác."
+        },
+        {
+          "id": "c3",
+          "front": "Denial of Service (DoS)",
+          "back": "Cuộc tấn công làm nghẽn và gián đoạn quyền truy cập vào dịch vụ Web hay email."
+        },
+        {
+          "id": "c4",
+          "front": "Spoofing (Giả mạo)",
+          "back": "Kỹ thuật làm cho các gói tin truyền tải trên mạng trông có vẻ hợp pháp."
+        }
+      ]
+    },
+    {
+      "id": "predict-2fa",
+      "type": "predict",
+      "badge": "TÌNH HUỐNG THỰC TẾ",
+      "title": "Đăng nhập bằng thẻ khóa và mã PIN",
+      "prompt": "Nhân viên quẹt thẻ ra vào rồi nhập mã PIN 6 số. Hai thứ này tương ứng yếu tố xác thực nào?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Thẻ là Vật sở hữu (Possessed object), mã PIN là Thứ bạn biết.",
+          "feedback": "Đúng. Kết hợp 2 trong 3 yếu tố (biết, có, là) tạo nên xác thực hai yếu tố."
+        },
+        {
+          "id": "b",
+          "label": "Cả thẻ và mã PIN đều là Thứ bạn biết.",
+          "feedback": "Chưa đúng. Thẻ phải mang theo người nên thuộc nhóm vật sở hữu (something you have)."
+        },
+        {
+          "id": "c",
+          "label": "Thẻ là sinh trắc học, mã PIN là Vật sở hữu.",
+          "feedback": "Chưa đúng. Sinh trắc học là đặc điểm cơ thể như vân tay, còn PIN nằm trong trí nhớ."
+        }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TÓM TẮT BÀI 2",
+      "title": "Lá chắn 3 lớp trước tấn công mạng",
+      "keyIdea": "Tấn công mạng đánh vào kết nối và danh tính; phòng thủ dựa vào tường lửa, mã hóa Wi-Fi và xác thực nhiều lớp.",
+      "mantra": "Zombie gom thành Botnet đánh DoS; Tường lửa, WPA2 và 2FA chặn cửa.",
+      "points": [
+        "Zombie là từng máy bị kiểm soát ngầm; Botnet là cả mạng zombie; DoS làm gián đoạn dịch vụ; Spoofing giả mạo đường truyền.",
+        "Firewall chặn truy cập trái phép vào/ra mạng; personal firewall bảo vệ một máy cá nhân; WPA2 (802.11i) bảo vệ Wi-Fi tốt nhất trong nhóm sách nêu.",
+        "Access control định rõ ai, khi nào, làm gì; 2FA đòi hỏi 2 trong 3 yếu tố (biết như PIN, có như vật sở hữu, là như sinh trắc)."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · 13 CÂU CHƯƠNG 8",
+      "title": "Chốt kiến thức tấn công mạng và tường lửa",
+      "questionStts": [
+        31,
+        32,
+        59,
+        60,
+        116,
+        117,
+        163,
+        164,
+        166,
+        244,
+        245,
+        283,
+        338
+      ],
+      "customExplanations": {
+        "31": {
+          "whyRight": "Unauthorized access là hành vi dùng máy tính hoặc mạng khi không được phép.",
+          "distractors": "Unauthorized use là dùng sai mục đích; trộm phần cứng và vi phạm bản quyền thuộc nhóm khác."
+        },
+        "32": {
+          "whyRight": "Access control quy định ai được vào, khi nào được vào và được làm gì.",
+          "distractors": "Xác thực chỉ kiểm tra danh tính; kiểm toán ghi nhật ký theo dõi."
+        },
+        "59": {
+          "whyRight": "Chức năng chính của tường lửa là chặn truy cập trái phép vào hoặc ra mạng.",
+          "distractors": "Tường lửa không diệt virus đã nhiễm, không nén tệp hay lọc thư rác chính."
+        },
+        "60": {
+          "whyRight": "Xác thực hai yếu tố yêu cầu 2 trong 3 nhóm: biết, có và là.",
+          "distractors": "Hai mật khẩu hay câu hỏi bí mật đều chỉ thuộc một yếu tố là thứ bạn biết."
+        },
+        "116": {
+          "whyRight": "Botnet là tập hợp nhiều máy tính bị xâm nhập nối mạng để tấn công nơi khác.",
+          "distractors": "Zombie chỉ một máy đơn lẻ; DDoS là tên kiểu tấn công; Trojan là mã độc."
+        },
+        "117": {
+          "whyRight": "Spoofing ngụy tạo lưu lượng truyền tải mạng sao cho trông hợp pháp.",
+          "distractors": "Phishing lừa qua email; sniffing nghe lén gói tin; spying là theo dõi."
+        },
+        "163": {
+          "whyRight": "Tấn công DoS nhằm làm gián đoạn quyền truy cập vào dịch vụ như Web hay email.",
+          "distractors": "Back door mở đường tắt, spoofing giả danh, phishing lừa lấy thông tin."
+        },
+        "164": {
+          "whyRight": "Tường lửa cá nhân phát hiện và bảo vệ một máy tính đơn lẻ khỏi xâm nhập.",
+          "distractors": "Nó không thay tường lửa mạng công ty, không diệt virus và không mã hóa tệp."
+        },
+        "166": {
+          "whyRight": "Trong 4 chuẩn sách liệt kê (WEP, WPA, WPA2, ẩn SSID), WPA2 (802.11i) an toàn nhất.",
+          "distractors": "WEP và WPA cũ hơn, yếu hơn; ẩn SSID chỉ che tên mạng chứ không mã hóa."
+        },
+        "244": {
+          "whyRight": "Unauthorized use là dùng máy tính hoặc dữ liệu cho việc không được chấp thuận.",
+          "distractors": "Unauthorized access chỉ bước xâm nhập ban đầu; hai phương án kia rộng hơn."
+        },
+        "245": {
+          "whyRight": "Possessed object là vật bạn mang theo để truy cập, như thẻ từ hoặc chìa khóa.",
+          "distractors": "Sinh trắc học thuộc cơ thể; password và PIN là thứ bạn ghi nhớ."
+        },
+        "283": {
+          "whyRight": "Mã PIN là chuỗi số bạn ghi nhớ nên thuộc yếu tố Something you know.",
+          "distractors": "Nó không phải vật cầm tay (have), đặc điểm cơ thể (are) hay vị trí địa lý."
+        },
+        "338": {
+          "whyRight": "Zombie là một máy tính bị xâm nhập và bị điều khiển từ xa mà chủ không biết.",
+          "distractors": "Botnet là cả mạng nhiều zombie; server và host là thuật ngữ máy mạng thông thường."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Nối đúng 4 thuật ngữ mạng và xác thực",
+      "instruction": "Chạm thuật ngữ rồi chọn mô tả tương ứng.",
+      "pairs": [
+        {
+          "id": "p1",
+          "term": "Zombie",
+          "meaning": "Một máy bị điều khiển ngầm từ xa"
+        },
+        {
+          "id": "p2",
+          "term": "Botnet",
+          "meaning": "Nhóm máy bị xâm nhập dùng tấn công mạng khác"
+        },
+        {
+          "id": "p3",
+          "term": "Spoofing",
+          "meaning": "Giả mạo đường truyền mạng trông như hợp pháp"
+        },
+        {
+          "id": "p4",
+          "term": "Possessed object",
+          "meaning": "Vật mang theo như thẻ hoặc chìa khóa xác thực"
+        }
+      ]
+    }
+  ]
+}

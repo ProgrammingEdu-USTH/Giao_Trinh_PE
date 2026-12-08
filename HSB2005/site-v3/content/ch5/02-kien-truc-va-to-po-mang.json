@@ -1,0 +1,223 @@
+{
+  "id": "ch5/02-kien-truc-va-to-po-mang",
+  "chapter": "ch5",
+  "chapterTitle": "Chương 5: Truyền thông và Mạng",
+  "lessonNumber": 2,
+  "title": "Phân loại mạng và cấu trúc liên kết",
+  "subtitle": "LAN, MAN, WAN, Intranet, Client/Server, P2P và Star/Ring/Bus",
+  "estimatedMinutes": 6,
+  "coveredStts": [19, 52, 98, 99, 100, 101, 154, 205, 258, 346, 357, 368],
+  "questionsSource": "content/questions-ch5.json",
+  "nextLessonId": "ch5/03-giao-thuc-mang",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "BÀI 2/4",
+      "title": "Nối 20 máy trong phòng khác nối 20 chi nhánh",
+      "body": "Mạng máy tính được phân loại theo phạm vi địa lý, cách phân quyền máy chủ và hình dạng đường dây nối giữa các máy."
+    },
+    {
+      "id": "concept-topology",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Cách dây nối tạo nên hình dạng mạng",
+      "rigId": "ch5-switch-gantry",
+      "body": "Mạng hình sao (Star) gom mọi máy về một hub hoặc switch trung tâm. Dùng dây cáp trong LAN giúp truyền nhanh và ổn định hơn không dây.",
+      "termReveal": {
+        "label": "Cấu trúc hình sao",
+        "term": "Star Network",
+        "note": "Mọi nút nối về một thiết bị trung tâm; nút trung tâm hỏng thì cả mạng dừng."
+      },
+      "optionalDeepDive": {
+        "title": "Mạng Bus và mạng Ring",
+        "body": "Mạng Bus nối mọi máy vào một đường cáp trục duy nhất. Mạng Ring truyền dữ liệu một chiều quanh một vòng kín."
+      }
+    },
+    {
+      "id": "sort-networks",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Phạm vi địa lý hay kiến trúc phân quyền?",
+      "instruction": "Chạm từng loại mạng rồi chọn cột tương ứng.",
+      "columns": [
+        { "id": "scope", "label": "Phạm vi địa lý và nội bộ" },
+        { "id": "arch", "label": "Kiến trúc chia sẻ tài nguyên" }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "LAN (nhà riêng hoặc tòa nhà văn phòng)",
+          "colId": "scope",
+          "feedback": "Đúng. Local Area Network phủ một khu vực địa lý hẹp."
+        },
+        {
+          "id": "i2",
+          "label": "MAN (nối nhiều LAN trong một thành phố)",
+          "colId": "scope",
+          "feedback": "Đúng. Metropolitan Area Network phủ quy mô đô thị."
+        },
+        {
+          "id": "i3",
+          "label": "WAN (phạm vi địa lý rộng lớn nhất)",
+          "colId": "scope",
+          "feedback": "Đúng. Wide Area Network nối nhiều thành phố hoặc quốc gia."
+        },
+        {
+          "id": "i4",
+          "label": "Intranet (mạng nội bộ dùng công nghệ Internet)",
+          "colId": "scope",
+          "feedback": "Đúng. Intranet chỉ phục vụ bên trong một tổ chức."
+        },
+        {
+          "id": "i5",
+          "label": "Client/Server (máy chủ kiểm soát tài nguyên)",
+          "colId": "arch",
+          "feedback": "Đúng. Server quản lý phần cứng, phần mềm và quyền truy cập."
+        },
+        {
+          "id": "i6",
+          "label": "Peer-to-Peer / P2P (ngang hàng, không máy chủ)",
+          "colId": "arch",
+          "feedback": "Đúng. Các máy chia sẻ tệp trực tiếp từ đĩa cứng của nhau."
+        }
+      ]
+    },
+    {
+      "id": "predict-star-fail",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Nếu bộ switch giữa phòng mất điện?",
+      "prompt": "Trong mạng hình sao (Star Network), thiết bị trung tâm (hub hoặc switch) bị lỗi sẽ gây hậu quả gì?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Chỉ máy cắm ở cổng số 1 bị ngắt",
+          "feedback": "Sai. Mọi máy đều đi qua thiết bị trung tâm để nói chuyện với nhau."
+        },
+        {
+          "id": "b",
+          "label": "Toàn bộ mạng ngừng hoạt động",
+          "feedback": "Đúng. Khi hub hoặc switch trung tâm hỏng, không nút nào liên lạc được nữa."
+        },
+        {
+          "id": "c",
+          "label": "Mạng tự chuyển sang cấu trúc vòng (Ring)",
+          "feedback": "Sai. Dây cáp vật lý không thể tự nối thành vòng kín."
+        }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "flip-arch",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT NHANH",
+      "title": "4 điểm hay bị hỏi bẫy",
+      "instruction": "Chạm từng thẻ để xem câu trả lời gọn.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Server trong Client/Server làm gì?",
+          "back": "Kiểm soát truy cập vào phần cứng, phần mềm và các tài nguyên khác trên mạng."
+        },
+        {
+          "id": "c2",
+          "front": "P2P trên Internet hoạt động ra sao?",
+          "back": "Peer-to-Peer cho phép người dùng truy cập trực tiếp đĩa cứng của nhau để trao đổi tệp."
+        },
+        {
+          "id": "c3",
+          "front": "Ring khác gì Bus?",
+          "back": "Ring truyền dữ liệu một hướng quanh vòng kín; Bus nối mọi nút vào một cáp trục duy nhất."
+        },
+        {
+          "id": "c4",
+          "front": "Vì sao mạng LAN hay dùng dây cáp?",
+          "back": "Cáp thường cho tốc độ truyền nhanh và kết nối ổn định hơn mạng không dây."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT 2/4",
+      "title": "Cốt lõi Bài 2",
+      "keyIdea": "Phạm vi đi từ LAN đến MAN rồi WAN; kiến trúc chia hai hướng Client/Server và P2P; hình dạng dây gồm Star, Bus và Ring.",
+      "mantra": "Phạm vi, phân quyền, hình dạng dây.",
+      "points": [
+        "LAN trong tòa nhà, MAN cỡ thành phố, WAN rộng nhất; Intranet là mạng nội bộ.",
+        "Client/Server có máy chủ kiểm soát tài nguyên; P2P ngang hàng không có máy chủ trung tâm.",
+        "Star hỏng nút giữa là dừng cả mạng; Bus chung một cáp trục; Ring chạy một chiều vòng kín."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 5",
+      "title": "12 câu ngân hàng Bài 2",
+      "questionStts": [19, 98, 346, 101, 52, 99, 357, 154, 100, 205, 258, 368],
+      "customExplanations": {
+        "19": {
+          "whyRight": "LAN (Local Area Network) nối máy tính trong phạm vi hẹp như nhà hoặc văn phòng.",
+          "distractors": "MAN cỡ đô thị; WAN phủ vùng rộng lớn; Internet là mạng toàn cầu."
+        },
+        "52": {
+          "whyRight": "Client/Server có máy chủ trung tâm quản lý tài nguyên, còn Peer-to-Peer không có.",
+          "distractors": "P2P vẫn chia sẻ máy in được và Client/Server dùng được cho cả nhóm nhỏ."
+        },
+        "98": {
+          "whyRight": "MAN (Metropolitan Area Network) là mạng tốc độ cao nối các LAN trong một thành phố.",
+          "distractors": "LAN ở trong tòa nhà; WAN rộng nhiều quốc gia; PAN trong phạm vi cá nhân."
+        },
+        "99": {
+          "whyRight": "Server kiểm soát quyền truy cập vào phần cứng, phần mềm và tài nguyên trên mạng.",
+          "distractors": "Máy yêu cầu dịch vụ là client; server làm nhiều việc hơn chỉ lưu web."
+        },
+        "100": {
+          "whyRight": "Trong mạng Star, mọi liên lạc đi qua hub/switch nên thiết bị này lỗi là cả mạng dừng.",
+          "distractors": "Các nút không nối trực tiếp nhau và không thể tự chuyển sang dạng Ring."
+        },
+        "101": {
+          "whyRight": "Intranet là mạng nội bộ trong tổ chức nhưng dùng chung công nghệ Internet.",
+          "distractors": "Extranet mở thêm cho đối tác ngoài; Ethernet là chuẩn dây; Internet công cộng."
+        },
+        "154": {
+          "whyRight": "P2P trên Internet cho phép người dùng truy cập trực tiếp đĩa cứng của nhau trao đổi tệp.",
+          "distractors": "Client/Server qua máy chủ; FTP là giao thức truyền tệp; LAN là mạng cục bộ."
+        },
+        "205": {
+          "whyRight": "Trong mạng Ring, dữ liệu di chuyển theo một hướng duy nhất quanh vòng lặp kín.",
+          "distractors": "Đi qua thiết bị trung tâm là Star; đi trên một đường trục là Bus."
+        },
+        "258": {
+          "whyRight": "Trong cấu trúc mạng Bus, tất cả các nút cùng gắn vào một đường cáp trung tâm duy nhất.",
+          "distractors": "Hub/switch thuộc mạng Star; vòng lặp kín thuộc mạng Ring."
+        },
+        "346": {
+          "whyRight": "WAN (Wide Area Network) có phạm vi địa lý lớn nhất, trải dài nhiều thành phố hay quốc gia.",
+          "distractors": "Thứ tự tăng dần phạm vi là PAN, LAN, MAN rồi mới tới WAN."
+        },
+        "357": {
+          "whyRight": "Trong các mô hình mạng, P2P là viết tắt của Peer-to-Peer (ngang hàng).",
+          "distractors": "Ba cụm còn lại là cách diễn giải sai viết tắt P2P."
+        },
+        "368": {
+          "whyRight": "Dùng cáp trong LAN phổ biến vì thường cho tốc độ nhanh và kết nối ổn định hơn không dây.",
+          "distractors": "Cáp không luôn rẻ hơn, khó kéo dây hơn không dây và không bảo mật tuyệt đối."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 khái niệm mạng",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng ý nghĩa.",
+      "pairs": [
+        { "id": "p1", "term": "MAN", "meaning": "Nối nhiều mạng LAN trong một thành phố" },
+        { "id": "p2", "term": "Intranet", "meaning": "Mạng nội bộ sử dụng công nghệ Internet" },
+        { "id": "p3", "term": "Bus Topology", "meaning": "Mọi nút gắn vào một cáp trục duy nhất" }
+      ]
+    }
+  ]
+}

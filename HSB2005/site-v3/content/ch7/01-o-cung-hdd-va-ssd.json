@@ -1,0 +1,179 @@
+{
+  "id": "ch7/01-o-cung-hdd-va-ssd",
+  "chapter": "ch7",
+  "chapterTitle": "Chương 7: Lưu trữ số",
+  "lessonNumber": 1,
+  "title": "Ổ cứng HDD, SSD và bộ nhớ Flash",
+  "subtitle": "Đĩa từ cơ khí vs Flash, ổ ngoài, ổ tháo rời, USB và thẻ nhớ",
+  "estimatedMinutes": 6,
+  "coveredStts": [25, 26, 57, 112, 160, 260, 315, 337, 359, 381],
+  "questionsSource": "content/questions-ch7.json",
+  "nextLessonId": "ch7/02-dia-quang-bang-tu-va-the",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 7 · BÀI 1/3",
+      "title": "Tắt máy rồi, ảnh và bài tập nằm ở đâu?",
+      "body": "RAM mất sạch dữ liệu khi ngắt điện. Để giữ ảnh, video và phần mềm lâu dài, máy tính cần thiết bị lưu trữ (storage device)."
+    },
+    {
+      "id": "concept-hdd-ssd",
+      "type": "concept",
+      "badge": "MÔ HÌNH TƯƠNG TÁC",
+      "title": "Đĩa từ quay cơ khí đối đầu bộ nhớ Flash",
+      "rigId": "ch7-storage-rig",
+      "body": "Ổ đĩa cứng (HDD) ghi dữ liệu bằng hạt từ trên đĩa tròn cứng đang quay. Ổ thể rắn (SSD) dùng chip Flash không có bộ phận chuyển động nên đọc ghi nhanh hơn hẳn.",
+      "termReveal": {
+        "label": "Ổ đĩa thể rắn",
+        "term": "Solid State Drive (SSD)",
+        "note": "Lưu bằng bộ nhớ Flash, không mô-tơ quay, giảm độ trễ và chống sốc tốt."
+      },
+      "optionalDeepDive": {
+        "title": "Đơn vị dung lượng và tuổi thọ theo sách",
+        "body": "Thứ tự tăng dần là KB, MB, GB rồi đến Terabyte (TB). Bảng Media Life Expectancies trong giáo trình ghi tuổi thọ đảm bảo của SSD là 50 năm (số liệu lý thuyết theo sách)."
+      }
+    },
+    {
+      "id": "sort-storage",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Xếp thiết bị theo công nghệ lưu trữ",
+      "instruction": "Chọn cột đúng cho từng thiết bị quen thuộc dưới đây.",
+      "columns": [
+        { "id": "magnetic", "label": "Đĩa từ (Magnetic)" },
+        { "id": "flash", "label": "Bộ nhớ Flash" }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Ổ đĩa cứng HDD (đĩa tròn hạt từ)",
+          "colId": "magnetic",
+          "feedback": "Đúng. HDD dùng một hoặc nhiều đĩa tròn cứng phủ hạt từ tính."
+        },
+        {
+          "id": "i2",
+          "label": "Ổ đĩa thể rắn SSD",
+          "colId": "flash",
+          "feedback": "Đúng. SSD chạy trên chip Flash, không có chi tiết cơ khí quay."
+        },
+        {
+          "id": "i3",
+          "label": "USB flash drive (cắm cổng USB)",
+          "colId": "flash",
+          "feedback": "Đúng. USB flash drive dùng bộ nhớ Flash nhỏ gọn cắm trực tiếp cổng USB."
+        },
+        {
+          "id": "i4",
+          "label": "Thẻ nhớ máy ảnh (Memory card)",
+          "colId": "flash",
+          "feedback": "Đúng. Thẻ nhớ dùng bộ nhớ Flash, không dùng DRAM hay đĩa từ."
+        }
+      ]
+    },
+    {
+      "id": "flip-portable",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT DỄ NHẦM",
+      "title": "4 thiết bị lưu trữ gắn ngoài hay gặp",
+      "instruction": "Chạm từng thẻ để lật xem điểm khác nhau cốt yếu.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "External hard disk (Ổ cứng ngoài)",
+          "back": "Thiết bị độc lập nằm ngoài vỏ máy, nối với máy tính qua cáp cổng USB."
+        },
+        {
+          "id": "c2",
+          "front": "Removable hard disk (Ổ cứng di động tháo rời)",
+          "back": "Ổ đĩa lắp vào và tháo ra trực tiếp khỏi một khay ổ đĩa trên máy."
+        },
+        {
+          "id": "c3",
+          "front": "USB flash drive",
+          "back": "Thiết bị bộ nhớ Flash nhỏ gọn cắm thẳng vào cổng USB để mang tệp đi lại."
+        },
+        {
+          "id": "c4",
+          "front": "Memory card (Thẻ nhớ)",
+          "back": "Thẻ dùng bộ nhớ Flash gắn vào điện thoại, máy ảnh hoặc đầu đọc thẻ."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TÓM TẮT BÀI 1",
+      "title": "4 ý cần nhớ về ổ cứng và Flash",
+      "keyIdea": "Thiết bị lưu trữ giữ dữ liệu bền vững sau khi tắt máy, khác với bộ nhớ tạm RAM.",
+      "mantra": "HDD quay đĩa từ, SSD chạy chip Flash, TB lớn hơn GB.",
+      "points": [
+        "HDD chứa đĩa tròn cứng dùng hạt từ; SSD dùng Flash không cơ khí nên nhanh hơn.",
+        "Ổ cứng ngoài (external) là khối độc lập cắm USB; ổ tháo rời (removable) lắp vào khay ổ đĩa.",
+        "USB flash drive và thẻ nhớ đều dùng bộ nhớ Flash; đơn vị lớn nhất trong nhóm KB-TB là Terabyte (TB)."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · 10 CÂU CHƯƠNG 7",
+      "title": "Chốt kiến thức ổ cứng và Flash",
+      "questionStts": [25, 26, 57, 112, 160, 260, 315, 337, 359, 381],
+      "customExplanations": {
+        "25": {
+          "whyRight": "Thiết bị lưu trữ giữ dữ liệu, chỉ thị và thông tin cho tương lai.",
+          "distractors": "Thiết bị nhập xuất chỉ truyền dữ liệu, còn Memory thường mất khi tắt điện."
+        },
+        "26": {
+          "whyRight": "Ổ đĩa cứng dùng đĩa tròn cứng phủ hạt từ tính để lưu dữ liệu.",
+          "distractors": "USB và thẻ nhớ dùng Flash, còn đĩa quang đọc ghi bằng tia laser."
+        },
+        "57": {
+          "whyRight": "SSD dùng bộ nhớ Flash và không có bộ phận cơ khí chuyển động.",
+          "distractors": "Tốc độ SSD không đến từ laser, dung lượng lớn hơn hay giá rẻ hơn."
+        },
+        "112": {
+          "whyRight": "External hard disk là ổ cứng độc lập nối máy tính qua cổng USB.",
+          "distractors": "Internal nằm cố định trong vỏ máy, removable lắp vào khay ổ đĩa."
+        },
+        "160": {
+          "whyRight": "USB flash drive là thiết bị bộ nhớ Flash cắm trực tiếp cổng USB.",
+          "distractors": "Thẻ nhớ cần khe thẻ, ổ cứng ngoài và SSD là nhóm ổ đĩa khác."
+        },
+        "260": {
+          "whyRight": "Removable hard disk được thiết kế để lắp vào và tháo khỏi ổ đĩa.",
+          "distractors": "External là khối rời cắm dây, internal gắn cố định bên trong thùng máy."
+        },
+        "315": {
+          "whyRight": "Thẻ nhớ lưu dữ liệu không bay hơi bằng chip bộ nhớ Flash.",
+          "distractors": "DRAM và SRAM là RAM bay hơi; lưu trữ từ dùng trên đĩa cứng."
+        },
+        "337": {
+          "whyRight": "Ổ ngoài là thiết bị độc lập; ổ tháo rời lắp vào và lấy ra khỏi ổ đĩa.",
+          "distractors": "Điểm phân biệt nằm ở cơ chế gắn kết, không phải tốc độ hay dung lượng."
+        },
+        "359": {
+          "whyRight": "Terabyte (TB) lớn nhất, đứng trên GB, MB và KB theo bậc 1.000 lần.",
+          "distractors": "KB, MB và GB đều nhỏ hơn nhiều so với một Terabyte."
+        },
+        "381": {
+          "whyRight": "Bảng Media Life Expectancies trong giáo trình ghi tuổi thọ đảm bảo SSD là 50 năm.",
+          "distractors": "Các mốc 3-5 năm, 5-10 năm hay 100 năm thuộc phương tiện lưu trữ khác."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Nối đúng thiết bị với đặc điểm",
+      "instruction": "Chạm thuật ngữ bên trái rồi chọn mô tả tương ứng bên phải.",
+      "pairs": [
+        { "id": "p1", "term": "Hard disk (HDD)", "meaning": "Đĩa tròn cứng phủ hạt từ tính" },
+        { "id": "p2", "term": "SSD", "meaning": "Bộ nhớ Flash, không chi tiết chuyển động" },
+        { "id": "p3", "term": "External hard disk", "meaning": "Ổ độc lập kết nối qua cổng USB" },
+        { "id": "p4", "term": "Removable hard disk", "meaning": "Ổ lắp vào và tháo ra khỏi khay đĩa" }
+      ]
+    }
+  ]
+}

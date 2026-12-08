@@ -1,0 +1,140 @@
+{
+  "id": "ch1/03-phan-mem-va-lap-trinh",
+  "chapter": "ch1",
+  "chapterTitle": "Chương 1: Nhập môn máy tính",
+  "lessonNumber": 3,
+  "title": "Phần mềm và lập trình viên",
+  "subtitle": "System software, application software, cài đặt và phát triển",
+  "estimatedMinutes": 5,
+  "coveredStts": [6, 142, 190, 276, 309, 331, 342, 353],
+  "questionsSource": "content/questions-ch1.json",
+  "nextLessonId": "ch1/04-phan-loai-may-tinh",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 1 · BÀI 3/4",
+      "title": "Phần cứng cần chỉ thị để chạy",
+      "body": "Một máy tính mới mua sẽ chỉ đứng yên nếu thiếu phần mềm. Phần mềm chia thành hai lớp: quản lý máy và phục vụ việc của bạn."
+    },
+    {
+      "id": "concept-sw-types",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Phần mềm hệ thống và ứng dụng",
+      "body": "Phần mềm hệ thống điều khiển và duy trì hoạt động máy tính. Phần mềm ứng dụng giúp người dùng làm việc cá nhân.",
+      "termReveal": {
+        "label": "4 nhóm ứng dụng chính (Hình 15)",
+        "term": "Business · Graphics/Multimedia · Home/Edu · Communications",
+        "note": "Quá trình thiết lập phần mềm chạy cùng phần cứng và máy in gọi là Cài đặt (Installing)."
+      }
+    },
+    {
+      "id": "concept-programmer",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "Lập trình viên làm công việc gì?",
+      "body": "Người tạo ra phần mềm gọi là Programmer hoặc Developer. Họ viết các chỉ thị để máy tính xử lý dữ liệu thành thông tin.",
+      "termReveal": {
+        "label": "Nhà phát triển phần mềm",
+        "term": "Programmer / Developer",
+        "note": "Họ viết mã lệnh phần mềm, không phải người lắp phần cứng hay quản trị mạng."
+      }
+    },
+    {
+      "id": "sort-sw",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Phần mềm hệ thống hay ứng dụng?",
+      "instruction": "Chạm từng mục rồi chọn đúng nhóm phần mềm.",
+      "columns": [
+        { "id": "sys", "label": "System software" },
+        { "id": "app", "label": "Application software" }
+      ],
+      "items": [
+        { "id": "s1", "label": "Điều khiển, duy trì máy tính", "colId": "sys", "feedback": "Đây là vai trò quản lý nền tảng của phần mềm hệ thống." },
+        { "id": "s2", "label": "Soạn thảo văn bản, làm bảng tính", "colId": "app", "feedback": "Phục vụ trực tiếp công việc văn phòng của người dùng." },
+        { "id": "s3", "label": "Hệ điều hành và chương trình tiện ích", "colId": "sys", "feedback": "Hai thành phần chính thuộc nhóm phần mềm hệ thống." },
+        { "id": "s4", "label": "Đồ họa, học tập và truyền thông", "colId": "app", "feedback": "Thuộc 4 nhóm phần mềm ứng dụng trong Hình 15." }
+      ]
+    },
+    {
+      "id": "flip-sw",
+      "type": "flip-cards",
+      "badge": "LẬT THẺ NHỚ NHANH",
+      "title": "3 khái niệm cốt lõi",
+      "instruction": "Chạm từng thẻ để kiểm tra định nghĩa.",
+      "cards": [
+        { "id": "c1", "front": "Installing (Cài đặt) là gì?", "back": "Thiết lập phần mềm để hoạt động đúng với máy tính, máy in và phần cứng." },
+        { "id": "c2", "front": "Programmer / Developer làm gì?", "back": "Viết các chỉ thị để máy tính xử lý dữ liệu thành thông tin." },
+        { "id": "c3", "front": "4 nhóm Application Software?", "back": "Business, Graphics & Multimedia, Home/Personal/Educational, và Communications." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Cốt lõi Bài 3",
+      "keyIdea": "System software quản lý máy tính, Application software phục vụ người dùng, và Programmer viết các chỉ thị cho cả hai.",
+      "mantra": "Quản lý, phục vụ, lập trình.",
+      "points": [
+        "System software điều khiển máy; Application software hỗ trợ công việc người dùng.",
+        "Installing là thiết lập phần mềm tương thích với máy tính và phần cứng.",
+        "4 nhóm ứng dụng: Business, Graphics & Multimedia, Home/Personal/Educational, Communications."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 1",
+      "title": "8 câu Phần mềm và Lập trình",
+      "questionStts": [6, 309, 342, 353, 142, 190, 276, 331],
+      "customExplanations": {
+        "6": {
+          "whyRight": "Phần mềm hệ thống điều khiển và duy trì hoạt động của máy tính và thiết bị.",
+          "distractors": "Application phục vụ việc cá nhân; Open source và Freeware là cách cấp phép."
+        },
+        "142": {
+          "whyRight": "Installing (Cài đặt) là quá trình thiết lập phần mềm chạy cùng phần cứng và máy in.",
+          "distractors": "Running/Executing là chạy chương trình đã cài; Developing là viết mã tạo phần mềm."
+        },
+        "190": {
+          "whyRight": "Lập trình viên viết các chỉ thị để máy tính biến dữ liệu thành thông tin.",
+          "distractors": "Thiết kế phần cứng, quản lý mạng hay sửa máy là công việc của vai trò khác."
+        },
+        "276": {
+          "whyRight": "Programmer (Lập trình viên) là người phát triển phần mềm và viết chỉ thị cho máy.",
+          "distractors": "Network admin quản trị mạng, System analyst phân tích hệ thống, Web designer thiết kế web."
+        },
+        "309": {
+          "whyRight": "Application software gồm các chương trình giúp người dùng làm việc cá nhân hiệu quả.",
+          "distractors": "System software, Utility và Operating system đều thuộc nhóm quản lý hệ thống."
+        },
+        "331": {
+          "whyRight": "Người viết chỉ thị và phát triển phần mềm gọi là Programmer hoặc Developer.",
+          "distractors": "System Analyst, Network Admin và DBA đảm nhiệm phân tích, mạng và cơ sở dữ liệu."
+        },
+        "342": {
+          "whyRight": "System software quản lý hoạt động máy tính; Application software phục vụ nhu cầu người dùng.",
+          "distractors": "Hai loại không phân biệt theo giá tiền hay việc có cài đặt sẵn hay không."
+        },
+        "353": {
+          "whyRight": "Hình 15 liệt kê 4 nhóm: Business, Graphics/Multimedia, Home/Personal/Educational và Communications.",
+          "distractors": "Word/Spreadsheet chỉ là phần mềm con; Windows/Linux là hệ điều hành."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 vai trò phần mềm",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng nghĩa.",
+      "pairs": [
+        { "id": "p1", "term": "System software", "meaning": "Điều khiển và duy trì hoạt động máy" },
+        { "id": "p2", "term": "Installing", "meaning": "Thiết lập phần mềm với phần cứng" },
+        { "id": "p3", "term": "Programmer", "meaning": "Viết chỉ thị xử lý dữ liệu" }
+      ]
+    }
+  ]
+}

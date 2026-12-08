@@ -1,0 +1,128 @@
+{
+  "id": "ch4/01-ban-quyen-va-hinh-thuc",
+  "chapter": "ch4",
+  "chapterTitle": "Chương 4: Phần mềm ứng dụng",
+  "lessonNumber": 1,
+  "title": "Hình thức phân phối và bản quyền",
+  "subtitle": "Freeware, shareware, phần mềm tùy chỉnh, ứng dụng web và tiện ích",
+  "estimatedMinutes": 5,
+  "coveredStts": [16, 51, 93, 151, 193, 312, 345, 356],
+  "questionsSource": "content/questions-ch4.json",
+  "nextLessonId": "ch4/02-van-phong-va-do-hoa",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 4 · BÀI 1/3",
+      "title": "Miễn phí có nghĩa là hết bản quyền?",
+      "body": "Phần mềm ứng dụng giúp bạn làm việc hiệu quả hơn, nhưng đi kèm nhiều kiểu giấy phép khác nhau. Xoay ổ khóa bản quyền để thử từng loại.",
+      "rigId": "ch4-license-lock"
+    },
+    {
+      "id": "concept-licenses",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Freeware, Shareware và Custom software",
+      "body": "Freeware miễn phí nhưng hãng giữ bản quyền. Shareware cho dùng thử rồi thu phí; Custom software viết riêng cho từng ngành.",
+      "termReveal": {
+        "label": "Chỗ hay nhầm",
+        "term": "Utility program thuộc System software",
+        "note": "Chương trình tiện ích (dọn đĩa, diệt virus) là phần mềm hệ thống, không phải phần mềm ứng dụng."
+      }
+    },
+    {
+      "id": "concept-webapp",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "Web Browser và Web Application",
+      "body": "Web application là trang web cho phép tương tác phần mềm từ mọi máy có Internet. Web browser chỉ là phần mềm dùng để mở và xem trang web.",
+      "optionalDeepDive": {
+        "title": "Phân biệt nhanh",
+        "body": "Chrome hay Edge là Web Browser; còn Google Docs hay ứng dụng bảng tính chạy trên trình duyệt là Web Application."
+      }
+    },
+    {
+      "id": "sort-licenses",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI BẢN QUYỀN",
+      "title": "Đưa mỗi trường hợp về đúng nhóm",
+      "instruction": "Chạm mô tả rồi chọn đúng loại phần mềm.",
+      "columns": [
+        { "id": "free", "label": "Freeware / Shareware" },
+        { "id": "form", "label": "Custom / Web App / Utility" }
+      ],
+      "items": [
+        { "id": "l1", "label": "Miễn phí dùng thử, hết hạn phải trả tiền (Shareware)", "colId": "free", "feedback": "Shareware giới hạn thời gian hoặc tính năng dùng thử trước khi thu phí." },
+        { "id": "l2", "label": "Miễn phí trọn đời nhưng hãng giữ bản quyền (Freeware)", "colId": "free", "feedback": "Freeware không thu phí nhưng người dùng không được sửa mã nguồn." },
+        { "id": "l3", "label": "Viết riêng chức năng cho một công ty (Custom)", "colId": "form", "feedback": "Custom software thiết kế riêng theo yêu cầu đặc thù của doanh nghiệp." },
+        { "id": "l4", "label": "Chương trình tiện ích (thuộc System software)", "colId": "form", "feedback": "Utility program thuộc nhóm phần mềm hệ thống quản lý máy tính." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Cốt lõi Bài 1",
+      "keyIdea": "Phần mềm ứng dụng phân phối dưới nhiều dạng (Web app, Custom, Freeware, Shareware), khác hẳn trình duyệt và tiện ích hệ thống.",
+      "mantra": "Dùng thử, miễn phí, đặt riêng.",
+      "points": [
+        "Freeware miễn phí nhưng vẫn giữ bản quyền; Shareware dùng thử rồi trả tiền.",
+        "Custom software viết riêng theo ngành; Web application chạy tương tác trên Web browser.",
+        "Utility program thuộc nhóm System software, không phải Application software."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 4",
+      "title": "8 câu Bản quyền và Hình thức phần mềm",
+      "questionStts": [16, 51, 312, 345, 193, 93, 151, 356],
+      "customExplanations": {
+        "16": {
+          "whyRight": "Phần mềm ứng dụng gồm các chương trình giúp người dùng làm việc hiệu quả hơn.",
+          "distractors": "System software, Operating system và Utility đều thuộc nhóm quản lý hệ thống."
+        },
+        "51": {
+          "whyRight": "Shareware phân phối miễn phí trong thời gian dùng thử, sau đó yêu cầu trả phí.",
+          "distractors": "Freeware miễn phí luôn; Open source mở mã nguồn; Adware chạy kèm quảng cáo."
+        },
+        "93": {
+          "whyRight": "Web application là trang web cho phép truy cập và tương tác phần mềm qua Internet.",
+          "distractors": "Packaged và Custom thường cài trực tiếp; Shareware là mô hình bản quyền dùng thử."
+        },
+        "151": {
+          "whyRight": "Web Browser là phần mềm xem trang web; Web Application là trang web tương tác cao.",
+          "distractors": "Chúng không đồng nhất và không phân biệt kiểu chỉ đọc với chỉ viết."
+        },
+        "193": {
+          "whyRight": "Custom software được xây dựng với chức năng tùy chỉnh riêng cho một ngành hay công ty.",
+          "distractors": "Packaged bán đại trà cho mọi người; Open source và Web app là dạng phân phối khác."
+        },
+        "312": {
+          "whyRight": "Freeware cho phép dùng miễn phí không hạn chế nhưng công ty vẫn giữ bản quyền.",
+          "distractors": "Shareware đòi phí sau dùng thử; Open source cho sửa mã; Public-domain bỏ bản quyền."
+        },
+        "345": {
+          "whyRight": "Phần mềm miễn phí nhưng hãng giữ bản quyền và không cho sửa mã là Freeware.",
+          "distractors": "Open source cho sửa mã nguồn; Shareware thu phí sau; Public-domain không có bản quyền."
+        },
+        "356": {
+          "whyRight": "Chương trình tiện ích (utility program) thuộc nhóm phần mềm hệ thống (System software).",
+          "distractors": "Nó không thuộc phần mềm ứng dụng, còn Freeware và Shareware là kiểu cấp phép."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 hình thức phần mềm",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng mô tả.",
+      "pairs": [
+        { "id": "p1", "term": "Freeware", "meaning": "Miễn phí nhưng vẫn giữ bản quyền" },
+        { "id": "p2", "term": "Shareware", "meaning": "Dùng thử miễn phí rồi trả tiền" },
+        { "id": "p3", "term": "Custom software", "meaning": "Xây dựng tùy chỉnh riêng cho tổ chức" }
+      ]
+    }
+  ]
+}

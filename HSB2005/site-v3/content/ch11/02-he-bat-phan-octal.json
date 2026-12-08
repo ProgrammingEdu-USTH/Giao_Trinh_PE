@@ -1,0 +1,150 @@
+{
+  "id": "ch11/02-he-bat-phan-octal",
+  "chapter": "ch11",
+  "chapterTitle": "Chương 11: Đổi cơ số",
+  "lessonNumber": 2,
+  "title": "Hệ bát phân (Cơ số 8)",
+  "subtitle": "Gom nhóm 3 bit, giá trị vị trí cơ số 8 và đổi DEC ↔ OCT ↔ BIN",
+  "estimatedMinutes": 6,
+  "coveredStts": [388, 389, 393, 394, 400, 401, 409, 410, 416],
+  "questionsSource": "content/questions-ch11.json",
+  "nextLessonId": "ch11/03-he-thap-luc-phan-hex",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 11 · BÀI 2/3",
+      "title": "Gom 3 bit thành 1 chữ số cho gọn mắt",
+      "body": "Đọc dãy nhị phân dài dễ hoa mắt. Vì 2^3 = 8, cứ gom từng cụm 3 bit lại, ta có ngay một chữ số bát phân từ 0 đến 7.",
+      "rigId": "ch11-group-rig"
+    },
+    {
+      "id": "concept-octal-place",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Giá trị vị trí theo lũy thừa của 8",
+      "body": "Hệ bát phân (Octal, cơ số 8) chỉ dùng các chữ số 0 đến 7. Từ phải sang trái, trọng số từng hàng là 8^0 = 1, 8^1 = 8, 8^2 = 64.",
+      "termReveal": {
+        "label": "Đổi OCT ↔ DEC",
+        "term": "45 (OCT) = 4×8 + 5 = 37 · 100 (OCT) = 64",
+        "note": "Trong số bát phân 256, chữ số 5 ở hàng 8^1 nên có giá trị thập phân là 5 × 8 = 40. Muốn đổi DEC sang OCT, chia liên tiếp cho 8 lấy dư ngược lên."
+      }
+    },
+    {
+      "id": "concept-group3",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "Đổi thẳng giữa Nhị phân và Bát phân không cần qua cơ số 10",
+      "body": "Từ phải sang trái, cắt số nhị phân thành từng nhóm 3 bit rồi đổi từng nhóm theo trọng số 4-2-1. Chiều ngược lại, bung mỗi chữ số bát phân thành đúng 3 bit.",
+      "termReveal": {
+        "label": "Ví dụ gom 3 bit",
+        "term": "101101 (BIN) = 101 | 101 = 55 (OCT)",
+        "note": "Chiều ngược: 23 (OCT) bung thành 010 | 011, bỏ số 0 đầu được 10011 (BIN)."
+      }
+    },
+    {
+      "id": "converter-oct",
+      "type": "base-converter",
+      "badge": "THỰC HÀNH ĐỔI SỐ",
+      "title": "Luyện đổi Thập phân, Bát phân và Nhị phân",
+      "instruction": "Thực hiện 3 phép đổi bằng bàn phím tương tác bên dưới để kiểm tra kết quả tức thì.",
+      "challenges": [
+        {
+          "prompt": "Đổi số thập phân 60 sang hệ bát phân (cơ số 8).",
+          "fromBase": 10,
+          "value": "60",
+          "toBase": 8,
+          "target": "74",
+          "hint": "60 chia 8 được 7 dư 4, viết liền thành 74."
+        },
+        {
+          "prompt": "Đổi số bát phân 45 sang hệ thập phân (cơ số 10).",
+          "fromBase": 8,
+          "value": "45",
+          "toBase": 10,
+          "target": "37",
+          "hint": "Tính 4 × 8 + 5 × 1 = 32 + 5 = 37."
+        },
+        {
+          "prompt": "Đổi số nhị phân 101101 sang hệ bát phân (cơ số 8).",
+          "fromBase": 2,
+          "value": "101101",
+          "toBase": 8,
+          "target": "55",
+          "hint": "Tách thành hai cụm 101 và 101; mỗi cụm 101 bằng 4 + 1 = 5."
+        }
+      ]
+    },
+    {
+      "id": "flip-octal",
+      "type": "flip-cards",
+      "badge": "LẬT THẺ NHỚ NHANH",
+      "title": "4 mẹo tránh sai hệ bát phân",
+      "instruction": "Chạm từng thẻ để kiểm tra quy tắc nhớ nhanh.",
+      "cards": [
+        { "id": "c1", "front": "Hệ bát phân có chữ số 8 không?", "back": "Không. Chỉ dùng 8 chữ số từ 0 đến 7. Thấy 8 hay 9 trong đáp án OCT là loại ngay." },
+        { "id": "c2", "front": "100 (OCT) bằng bao nhiêu?", "back": "1 × 8^2 = 64 trong hệ thập phân, không phải 100." },
+        { "id": "c3", "front": "144 (OCT) đổi sang BIN thế nào?", "back": "Bung từng chữ số thành 3 bit: 1 = 001, 4 = 100, 4 = 100, bỏ hai số 0 đầu thành 1100100." },
+        { "id": "c4", "front": "Chữ số 5 trong 256 (OCT) đáng giá bao nhiêu?", "back": "Đứng ở hàng thứ hai từ phải sang (8^1), nên giá trị là 5 × 8 = 40." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Điểm nhớ Bài 2",
+      "keyIdea": "Hệ bát phân là cách viết gọn của nhị phân theo từng cụm 3 bit và có trọng số vị trí tăng theo lũy thừa của 8.",
+      "mantra": "Cơ số 8, gom 3 bit, hàng 1-8-64.",
+      "points": [
+        "Hệ bát phân chỉ dùng chữ số 0 đến 7; các cột có trọng số 1, 8, 64.",
+        "Đổi DEC sang OCT bằng cách chia liên tiếp cho 8 và đọc số dư từ dưới lên.",
+        "Đổi BIN ↔ OCT bằng cách gom hoặc bung từng nhóm đúng 3 bit từ phải sang trái."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 11",
+      "title": "9 câu từ ngân hàng Chương 11",
+      "questionStts": [409, 401, 389, 400, 410, 388, 393, 394, 416],
+      "customExplanations": {
+        "388": {
+          "whyRight": "120 chia 8 được 15 dư 0; 15 chia 8 được 1 dư 7; viết ngược thành 170.",
+          "distractors": "160 là 112, 150 là 104, còn 148 không hợp lệ vì có chữ số 8."
+        },
+        "389": {
+          "whyRight": "45 trong hệ bát phân bằng 4 × 8 + 5 × 1 = 37.",
+          "distractors": "35 là 43 bát phân, 45 là đọc nhầm thập phân, 42 là 52 bát phân."
+        },
+        "393": {
+          "whyRight": "Cắt 101101 thành 101 và 101; mỗi nhóm 101 bằng 5 nên kết quả là 55.",
+          "distractors": "53 là 101011, 61 là 110001 và 65 là 110101."
+        },
+        "394": {
+          "whyRight": "Bung từng chữ số 3 bit: 2 là 010, 3 là 011, ghép lại bỏ số 0 đầu thành 10011.",
+          "distractors": "11011 là 33, 10101 là 25 và 10001 là 21 trong hệ bát phân."
+        },
+        "400": {
+          "whyRight": "30 chia 8 được 3 dư 6, viết kết quả bát phân là 36.",
+          "distractors": "42 là 34 thập phân; 38 và 28 sai ngay vì chứa chữ số 8."
+        },
+        "401": {
+          "whyRight": "Chữ số 5 nằm ở cột 8^1 nên mang giá trị thập phân 5 × 8 = 40.",
+          "distractors": "5 là bỏ qua trọng số, 50 là nhầm sang cơ số 10, 32 là 4 × 8."
+        },
+        "409": {
+          "whyRight": "100 bát phân là 1 × 8^2 + 0 × 8 + 0 = 64 trong hệ thập phân.",
+          "distractors": "8 là 10 bát phân, 512 là 1000 bát phân, 100 là đọc nhầm thập phân."
+        },
+        "410": {
+          "whyRight": "60 chia 8 được 7 dư 4 nên biểu diễn bát phân là 74.",
+          "distractors": "70 là 56, 76 là 62 và 60 là 48 khi đổi từ bát phân sang thập phân."
+        },
+        "416": {
+          "whyRight": "Bung 1 = 001, 4 = 100, 4 = 100; ghép bỏ hai số 0 đầu được 1100100.",
+          "distractors": "1010100 là 124, 1110100 là 164 và 1101010 là 152 bát phân."
+        }
+      }
+    }
+  ]
+}

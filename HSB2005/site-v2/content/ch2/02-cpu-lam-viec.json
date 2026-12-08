@@ -1,0 +1,222 @@
+{
+  "id": "ch2/02-cpu-lam-viec",
+  "chapter": "ch2",
+  "chapterTitle": "Chương 2: System Unit",
+  "lessonNumber": 2,
+  "title": "CPU làm việc",
+  "subtitle": "Control unit, ALU, chu kỳ máy và đồng hồ hệ thống",
+  "estimatedMinutes": 6,
+  "storyContext": "Quán Cà Phê Sách: Minh tính đơn 2 ly × 35.000đ và xem CPU xử lý phép nhân trong 1 phần tỷ giây.",
+  "coveredStts": [8, 47, 68, 202, 225, 310],
+  "questionsSource": "content/questions-ch2.json",
+  "nextLessonId": "ch2/03-bit-byte-ascii",
+  "screens": [
+    {
+      "id": "story",
+      "type": "story",
+      "badge": "BÀI 2/4",
+      "title": "Phép nhân trong 1 phần tỷ giây",
+      "illustration": "minh-order-calc",
+      "body": "Khách gọi 2 ly cà phê sữa, giá 35.000đ mỗi ly. Minh gõ 2 × 35, số 70 hiện ra ngay.",
+      "callout": "Bên trong chip CPU, bộ phận nào nhận lệnh và tính ra số 70?"
+    },
+    {
+      "id": "concept-cpu-parts",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/3",
+      "title": "Hai vai trò bên trong CPU",
+      "interactiveModel": "cpu-roles-sim",
+      "body": "CPU diễn giải và thực hiện hầu hết chỉ thị máy. Bấm thử 3 việc bên dưới xem ai làm.",
+      "termReveal": {
+        "label": "Hai khối trong CPU",
+        "term": "Control Unit & ALU",
+        "note": "Control unit điều phối, giải mã; ALU tính số học và so sánh."
+      },
+      "optionalDeepDive": {
+        "title": "Thanh ghi (Registers)",
+        "body": "Vùng nhớ tạm cực nhanh trong CPU, giữ số 2, 35 và 70 lúc đang tính."
+      }
+    },
+    {
+      "id": "predict-cycle",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "4 bước chạy theo thứ tự nào?",
+      "prompt": "CPU làm 4 bước: Fetch (nạp), Decode (dịch), Execute (tính), Store (lưu). Thứ tự nào đúng?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Decode → Fetch → Execute → Store",
+          "feedback": "Sai. Không thể dịch lệnh trước khi nạp lệnh từ bộ nhớ."
+        },
+        {
+          "id": "b",
+          "label": "Fetch → Decode → Execute → Store",
+          "feedback": "Đúng. Bốn bước này tạo thành một Chu kỳ máy (Machine cycle)."
+        },
+        {
+          "id": "c",
+          "label": "Fetch → Execute → Decode → Store",
+          "feedback": "Sai. Chưa dịch lệnh thì ALU chưa biết phải tính phép gì."
+        }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "machine-cycle-sim",
+      "type": "stepper",
+      "badge": "CHU KỲ MÁY",
+      "title": "Chạy từng bước phép tính 2 × 35",
+      "instruction": "Bấm Bước tiếp để đi hết 4 bước của một Machine Cycle.",
+      "problemBanner": "Đơn hàng của Minh: 2 × 35 = ?",
+      "steps": [
+        {
+          "num": 1,
+          "code": "Fetch",
+          "title": "Nạp lệnh",
+          "activeNode": "ram-to-cu",
+          "packet": "Lệnh: 2 × 35",
+          "ramState": "Giữ lệnh 2 × 35",
+          "cuState": "Nhận lệnh từ RAM",
+          "aluState": "Đang chờ",
+          "summary": "Control Unit lấy lệnh 2 × 35 từ bộ nhớ RAM nạp vào CPU."
+        },
+        {
+          "num": 2,
+          "code": "Decode",
+          "title": "Giải mã",
+          "activeNode": "cu",
+          "packet": "Tín hiệu: NHÂN",
+          "ramState": "Chờ kết quả",
+          "cuState": "Dịch: nhân 2 với 35",
+          "aluState": "Nhận lệnh NHÂN",
+          "summary": "Control Unit dịch lệnh thành tín hiệu máy rồi chuyển dữ liệu sang ALU."
+        },
+        {
+          "num": 3,
+          "code": "Execute",
+          "title": "Thực thi",
+          "activeNode": "alu",
+          "packet": "2 × 35 = 70",
+          "ramState": "Chờ kết quả",
+          "cuState": "Giữ nhịp",
+          "aluState": "Tính 2 × 35 → 70",
+          "summary": "ALU thực hiện phép nhân số học và tạo ra kết quả 70."
+        },
+        {
+          "num": 4,
+          "code": "Store",
+          "title": "Lưu trữ",
+          "activeNode": "alu-to-ram",
+          "packet": "Kết quả: 70",
+          "ramState": "Ghi kết quả 70",
+          "cuState": "Điều phối lưu",
+          "aluState": "Gửi 70 ra RAM",
+          "summary": "Control Unit điều phối ghi số 70 ra RAM. Cả 4 bước đều cần CPU."
+        }
+      ]
+    },
+    {
+      "id": "naive-pipelining",
+      "type": "naive-fail",
+      "badge": "THỬ PHÁ & SỬA",
+      "title": "Chờ xong hẳn từng ly mới pha ly tiếp?",
+      "interactiveModel": "pipeline-fix",
+      "naiveLabel": "Chạy tuần tự",
+      "naiveText": "Mỗi ly qua 4 bước, mỗi bước 1 phút. Bấm Pha 3 ly tuần tự rồi bật Pipelining so thử.",
+      "failStat": "Tuần tự mất 12 phút vì 3 trạm luôn trống.",
+      "fixButton": "Xem cách sửa",
+      "fixLabel": "Chạy gối đầu",
+      "fixText": "Đẩy ly 1 sang bước sau là nhận ly 2, còn 6 phút. CPU nạp lệnh mới trước khi lệnh cũ xong.",
+      "termName": "Pipelining (Xử lý đường ống)"
+    },
+    {
+      "id": "concept-clock",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 3/3",
+      "title": "Nhịp đồng hồ và số nhân CPU",
+      "interactiveModel": "clock-core-sim",
+      "body": "Mạch tinh thể thạch anh phát xung nhịp giữ toàn máy đồng bộ. Thử đổi GHz và số nhân trên hình.",
+      "termReveal": {
+        "label": "Đồng hồ hệ thống",
+        "term": "System clock",
+        "note": "Mạch thạch anh giữ nhịp; 3 GHz bằng 3 tỷ nhịp/giây."
+      },
+      "optionalDeepDive": {
+        "title": "GHz không phải tất cả",
+        "body": "Số nhân (Dual/Quad-core), kiến trúc chip và quạt tản nhiệt đều ảnh hưởng tốc độ thật."
+      }
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT 2/4",
+      "title": "Cốt lõi Bài 2",
+      "keyIdea": "CPU chạy bằng Control Unit và ALU, lặp chu kỳ 4 bước theo nhịp System clock.",
+      "mantra": "Nạp, dịch, tính, lưu.",
+      "points": [
+        "Control Unit điều phối, giải mã; ALU tính toán, so sánh.",
+        "Chu kỳ máy: Fetch → Decode → Execute → Store (cả 4 đều cần CPU).",
+        "System clock là mạch thạch anh kiểm soát nhịp toàn máy."
+      ],
+      "bridge": "Bài 2/4 xong. Mạch điện chỉ có Bật và Tắt, vậy máy lưu chữ cái ra sao? Xem Bài 3."
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 2",
+      "title": "6 câu CPU từ ngân hàng Chương 2",
+      "questionStts": [310, 8, 47, 225, 68, 202],
+      "customExplanations": {
+        "310": {
+          "whyRight": "CPU diễn giải và thực hiện hầu hết chỉ thị vận hành máy.",
+          "distractors": "Ổ đĩa lưu dữ liệu, bo mạch chủ nối linh kiện, màn hình xuất hình."
+        },
+        "8": {
+          "whyRight": "Control unit chỉ đạo và điều phối hầu hết hoạt động trong máy.",
+          "distractors": "ALU làm phép tính, Register nhớ tạm, Cache là bộ nhớ đệm."
+        },
+        "47": {
+          "whyRight": "ALU thực hiện các phép toán số học, so sánh và logic.",
+          "distractors": "Control Unit điều phối, Registers nhớ tạm, System Bus truyền bit."
+        },
+        "225": {
+          "whyRight": "Thứ tự chuẩn: Fetch (nạp), Decode (dịch), Execute (tính), Store (lưu).",
+          "distractors": "Không thể dịch hay tính trước khi nạp, không thể lưu trước khi tính."
+        },
+        "68": {
+          "whyRight": "Cả 4 bước đều cần CPU: Control Unit điều phối, ALU tính toán.",
+          "distractors": "Bước Store ghi ra RAM nhưng vẫn do Control Unit trong CPU điều phối."
+        },
+        "202": {
+          "whyRight": "System clock là mạch tinh thể thạch anh kiểm soát thời gian máy.",
+          "distractors": "Machine cycle là 4 bước, Control unit điều phối, BIOS khởi động máy."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 thuật ngữ CPU",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng vai trò.",
+      "pairs": [
+        {
+          "id": "p1",
+          "term": "Control unit",
+          "meaning": "Chỉ đạo và điều phối hoạt động"
+        },
+        {
+          "id": "p2",
+          "term": "ALU",
+          "meaning": "Thực hiện phép tính và so sánh"
+        },
+        {
+          "id": "p3",
+          "term": "System clock",
+          "meaning": "Tinh thể thạch anh giữ nhịp máy"
+        }
+      ]
+    }
+  ]
+}

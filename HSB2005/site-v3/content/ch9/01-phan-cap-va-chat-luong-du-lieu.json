@@ -1,0 +1,225 @@
+{
+  "id": "ch9/01-phan-cap-va-chat-luong-du-lieu",
+  "chapter": "ch9",
+  "chapterTitle": "Chương 9: Cơ sở dữ liệu",
+  "lessonNumber": 1,
+  "title": "Phân cấp và chất lượng dữ liệu",
+  "subtitle": "Bit, byte, field, record, bảng, toàn vẹn và phẩm chất thông tin",
+  "estimatedMinutes": 6,
+  "coveredStts": [
+    36,
+    37,
+    62,
+    123,
+    187,
+    220,
+    248,
+    295,
+    317,
+    350,
+    361
+  ],
+  "questionsSource": "content/questions-ch9.json",
+  "nextLessonId": "ch9/02-xac-thuc-du-lieu",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 9 · BÀI 1/3",
+      "title": "Quản lý hồ sơ 10.000 sinh viên không bị loạn",
+      "body": "Cơ sở dữ liệu (database) tổ chức dữ liệu khoa học để truy xuất nhanh. Chất lượng dữ liệu bên trong gọi là toàn vẹn dữ liệu (data integrity)."
+    },
+    {
+      "id": "concept-hierarchy",
+      "type": "concept",
+      "badge": "MÔ HÌNH TƯƠNG TÁC",
+      "title": "Tháp phân cấp từ Bit đến Bản ghi",
+      "rigId": "ch9-db-cabinet",
+      "body": "Dữ liệu xếp tầng từ nhỏ đến lớn: bit, byte (biểu diễn một ký tự), trường (field, cột) và bản ghi (record, hàng mô tả một đối tượng).",
+      "termReveal": {
+        "label": "Giữ dữ liệu luôn cập nhật",
+        "term": "File maintenance (Bảo trì tệp)",
+        "note": "Bao gồm các thao tác thêm, sửa đổi và xóa bản ghi để giữ hồ sơ luôn khớp thực tế."
+      }
+    },
+    {
+      "id": "flip-qualities",
+      "type": "flip-cards",
+      "badge": "PHẨM CHẤT THÔNG TIN",
+      "title": "4 tiêu chí của thông tin có giá trị",
+      "instruction": "Chạm từng thẻ để nhớ đúng từ khóa tiếng Anh của mỗi phẩm chất.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Accurate (Chính xác)",
+          "back": "Thông tin hoàn toàn không có lỗi sai lệch về con số hay sự kiện."
+        },
+        {
+          "id": "c2",
+          "front": "Verifiable (Có thể kiểm chứng)",
+          "back": "Có căn cứ để đối chiếu và chứng minh thông tin đó là đúng hay sai."
+        },
+        {
+          "id": "c3",
+          "front": "Organized / Useful (Có tổ chức / Hữu ích)",
+          "back": "Sắp xếp phù hợp với nhu cầu và yêu cầu cụ thể của người ra quyết định."
+        },
+        {
+          "id": "c4",
+          "front": "Accessible (Có thể truy cập)",
+          "back": "Luôn sẵn sàng để mở xem đúng thời điểm người ra quyết định cần."
+        }
+      ]
+    },
+    {
+      "id": "sort-db-parts",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Tách cấu trúc bảng và vận hành dữ liệu",
+      "instruction": "Đưa từng khái niệm về đúng cột chức năng của nó.",
+      "columns": [
+        {
+          "id": "structure",
+          "label": "Cấu trúc lưu trữ"
+        },
+        {
+          "id": "quality",
+          "label": "Chất lượng & Bảo trì"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Field (Trường, tương ứng một cột trong bảng)",
+          "colId": "structure",
+          "feedback": "Đúng. Mỗi cột lưu một thuộc tính chung như Họ tên hoặc Mã sinh viên."
+        },
+        {
+          "id": "i2",
+          "label": "Record (Bản ghi, tương ứng một hàng của bảng)",
+          "colId": "structure",
+          "feedback": "Đúng. Một bản ghi gom các trường liên quan tới cùng một đối tượng."
+        },
+        {
+          "id": "i3",
+          "label": "File maintenance (Thêm, sửa và xóa bản ghi)",
+          "colId": "quality",
+          "feedback": "Đúng. Bảo trì tệp giữ cho cơ sở dữ liệu phản ánh đúng trạng thái hiện tại."
+        },
+        {
+          "id": "i4",
+          "label": "Data integrity (Toàn vẹn dữ liệu)",
+          "colId": "quality",
+          "feedback": "Đúng. Đây là thước đo chất lượng chung của dữ liệu lưu trong CSDL."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TÓM TẮT BÀI 1",
+      "title": "Nhớ khung phân cấp và 4 phẩm chất thông tin",
+      "keyIdea": "Muốn ra quyết định đúng, dữ liệu phải có cấu trúc tầng rõ ràng và giữ toàn vẹn liên tục.",
+      "mantra": "Bit, Byte, Cột là Field, Hàng là Record; thêm sửa xóa là bảo trì tệp.",
+      "points": [
+        "Sau bit là byte (1 ký tự); cột trong bảng là field (trường); hàng là record (bản ghi của 1 đối tượng).",
+        "Data integrity là chất lượng dữ liệu; File maintenance là thủ tục thêm, sửa, xóa giữ dữ liệu hiện hành.",
+        "Thông tin giá trị cần Accurate (không lỗi), Verifiable (kiểm chứng được), Organized/Useful (hợp nhu cầu) và Accessible (sẵn khi cần)."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · 11 CÂU CHƯƠNG 9",
+      "title": "Chốt kiến thức phân cấp và chất lượng dữ liệu",
+      "questionStts": [
+        36,
+        37,
+        62,
+        123,
+        187,
+        220,
+        248,
+        295,
+        317,
+        350,
+        361
+      ],
+      "customExplanations": {
+        "36": {
+          "whyRight": "Database là tập hợp dữ liệu được tổ chức để truy cập, truy xuất và sử dụng.",
+          "distractors": "Bảng tính, tài liệu và hệ thống tệp không phải định nghĩa của cơ sở dữ liệu."
+        },
+        "37": {
+          "whyRight": "Trong phân cấp dữ liệu, byte là cấp nhỏ nhất ngay sau bit đại diện một ký tự.",
+          "distractors": "Field, record và file là các cấp cao hơn gồm nhiều byte ghép lại."
+        },
+        "62": {
+          "whyRight": "Record là tập hợp các trường liên quan mô tả cùng một đối tượng cụ thể.",
+          "distractors": "Một ký tự là byte, một cột là field, toàn bộ hệ thống là database."
+        },
+        "123": {
+          "whyRight": "Chất lượng của dữ liệu trong cơ sở dữ liệu được gọi là Data integrity.",
+          "distractors": "Accuracy, validity và security chỉ phản ánh từng khía cạnh hẹp hơn."
+        },
+        "187": {
+          "whyRight": "Trong bảng cơ sở dữ liệu, mỗi cột tương ứng với một Field (trường).",
+          "distractors": "Record là hàng, File là bảng chứa nhiều hàng, Character là ký tự đơn."
+        },
+        "220": {
+          "whyRight": "Trong bảng quan hệ, mỗi hàng (row) biểu diễn một Record (bản ghi).",
+          "distractors": "Field là cột, Table là cả bảng, Character là ký tự nhỏ hơn."
+        },
+        "248": {
+          "whyRight": "Verifiable nghĩa là thông tin có thể kiểm tra và chứng minh đúng hoặc sai.",
+          "distractors": "Accurate là không lỗi, Timely là kịp thời, Organized là có sắp xếp."
+        },
+        "295": {
+          "whyRight": "File maintenance gồm các thủ tục thêm, sửa và xóa bản ghi để giữ dữ liệu mới.",
+          "distractors": "Validation kiểm tra đúng sai, retrieval là truy xuất, security là bảo vệ."
+        },
+        "317": {
+          "whyRight": "Organized hoặc Useful chỉ thông tin sắp xếp phù hợp nhu cầu người ra quyết định.",
+          "distractors": "Accurate nói về độ đúng, Verifiable về kiểm chứng, Timely về thời điểm."
+        },
+        "350": {
+          "whyRight": "Accessible nghĩa là thông tin luôn sẵn có khi người ra quyết định cần truy cập.",
+          "distractors": "Timely nói về độ mới kịp lúc; Verifiable và Cost-effective là tiêu chí khác."
+        },
+        "361": {
+          "whyRight": "Accurate yêu cầu thông tin phải chính xác và hoàn toàn không có lỗi.",
+          "distractors": "Verifiable là kiểm chứng được, Timely là đúng hạn, Organized là có cấu trúc."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Nối 4 khái niệm nền tảng của CSDL",
+      "instruction": "Chạm thuật ngữ bên trái rồi chọn đúng ý nghĩa bên phải.",
+      "pairs": [
+        {
+          "id": "p1",
+          "term": "Byte",
+          "meaning": "Cấp nhỏ nhất sau bit biểu diễn một ký tự"
+        },
+        {
+          "id": "p2",
+          "term": "Field (Trường)",
+          "meaning": "Một cột trong bảng cơ sở dữ liệu"
+        },
+        {
+          "id": "p3",
+          "term": "Record (Bản ghi)",
+          "meaning": "Một hàng gồm các trường của một đối tượng"
+        },
+        {
+          "id": "p4",
+          "term": "File maintenance",
+          "meaning": "Thêm, sửa, xóa bản ghi giữ dữ liệu hiện hành"
+        }
+      ]
+    }
+  ]
+}

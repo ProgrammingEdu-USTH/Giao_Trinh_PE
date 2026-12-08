@@ -1,0 +1,746 @@
+{
+  "meta": {
+    "source": "416-cau-hoi-cntt.xlsx",
+    "chapter": "Chương 8",
+    "chapterKey": "ch8",
+    "total": 49,
+    "generatedAt": "2026-12-08"
+  },
+  "questions": [
+    {
+      "stt": 28,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Bất kỳ sự kiện hoặc hành động nào có thể gây ra mất mát hoặc hư hỏng cho phần cứng, phần mềm, dữ liệu của máy tính được gọi là gì?",
+      "correctAnswer": "Rủi ro an ninh máy tính (Computer security risk)",
+      "wrongAnswers": [
+        "Tội phạm mạng (Cybercrime)",
+        "Phần mềm độc hại (Malware)",
+        "Lỗi hệ thống (System failure)"
+      ],
+      "pinpoint": "Trang 64: Định nghĩa về Computer Security Risks."
+    },
+    {
+      "stt": 29,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Một chương trình máy tính có khả năng gây hại, ảnh hưởng tiêu cực đến máy tính bằng cách thay đổi cách máy tính hoạt động mà người dùng không biết, được gọi là gì?",
+      "correctAnswer": "Vi-rút (Virus)",
+      "wrongAnswers": [
+        "Sâu (Worm)",
+        "Ngựa Troia (Trojan horse)",
+        "Phần mềm gián điệp (Spyware)"
+      ],
+      "pinpoint": "Trang 65: Định nghĩa về Computer Viruses."
+    },
+    {
+      "stt": 30,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Một chương trình bảo vệ máy tính chống lại vi-rút bằng cách xác định và loại bỏ bất kỳ vi-rút máy tính nào được tìm thấy trong bộ nhớ hoặc trên các phương tiện lưu trữ được gọi là gì?",
+      "correctAnswer": "Phần mềm chống vi-rút (Antivirus program)",
+      "wrongAnswers": [
+        "Tường lửa (Firewall)",
+        "Bộ lọc (Filter)",
+        "Trình chặn cửa sổ bật lên (Pop-up blocker)"
+      ],
+      "pinpoint": "Trang 66: Các biện pháp bảo vệ - Antivirus program."
+    },
+    {
+      "stt": 31,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Hành vi sử dụng máy tính hoặc mạng mà không có sự cho phép được gọi là gì?",
+      "correctAnswer": "Truy cập trái phép (Unauthorized access)",
+      "wrongAnswers": [
+        "Sử dụng trái phép (Unauthorized use)",
+        "Trộm cắp phần cứng (Hardware theft)",
+        "Vi phạm bản quyền phần mềm (Software piracy)"
+      ],
+      "pinpoint": "Trang 68: Định nghĩa về Unauthorized Access and Use."
+    },
+    {
+      "stt": 32,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Một biện pháp an ninh xác định ai có thể truy cập máy tính, khi nào họ có thể truy cập và họ có thể làm gì khi truy cập máy tính được gọi là gì?",
+      "correctAnswer": "Kiểm soát truy cập (Access control)",
+      "wrongAnswers": [
+        "Xác thực (Authentication)",
+        "Ủy quyền (Authorization)",
+        "Kiểm toán (Auditing)"
+      ],
+      "pinpoint": "Trang 69: Các biện pháp bảo vệ - Access control."
+    },
+    {
+      "stt": 33,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Quá trình chuyển đổi dữ liệu có thể đọc được thành các ký tự không thể đọc được để ngăn chặn truy cập trái phép được gọi là gì?",
+      "correctAnswer": "Mã hóa (Encryption)",
+      "wrongAnswers": [
+        "Giải mã (Decryption)",
+        "Xác thực (Authentication)",
+        "Nén (Compression)"
+      ],
+      "pinpoint": "Trang 70: Các biện pháp bảo vệ - Encryption."
+    },
+    {
+      "stt": 34,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Một bản sao của một tệp, chương trình hoặc đĩa có thể được sử dụng nếu bản gốc bị mất, hư hỏng hoặc bị phá hủy được gọi là gì?",
+      "correctAnswer": "Sao lưu (Backup)",
+      "wrongAnswers": [
+        "Khôi phục (Restore)",
+        "Lưu trữ (Archive)",
+        "Nhân bản (Clone)"
+      ],
+      "pinpoint": "Trang 70: Các biện pháp bảo vệ - Backing Up."
+    },
+    {
+      "stt": 35,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Một tệp văn bản nhỏ mà một máy chủ web lưu trữ trên máy tính của bạn được gọi là gì?",
+      "correctAnswer": "Cookie",
+      "wrongAnswers": [
+        "Cache",
+        "Script",
+        "Applet"
+      ],
+      "pinpoint": "Trang 72: Định nghĩa về Cookies."
+    },
+    {
+      "stt": 58,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Đâu là mô tả đúng nhất về một 'Worm' (sâu máy tính)?",
+      "correctAnswer": "Một chương trình tự sao chép và lây lan qua mạng mà không cần tệp tin chủ.",
+      "wrongAnswers": [
+        "Một chương trình ẩn mình dưới dạng một phần mềm hợp pháp.",
+        "Một chương trình theo dõi hoạt động của người dùng.",
+        "Một chương trình đòi tiền chuộc để giải mã dữ liệu."
+      ],
+      "pinpoint": "Trang 65: Định nghĩa về Worm."
+    },
+    {
+      "stt": 59,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Chức năng chính của tường lửa (Firewall) là gì?",
+      "correctAnswer": "Ngăn chặn truy cập trái phép vào hoặc ra khỏi một mạng.",
+      "wrongAnswers": [
+        "Diệt virus đã lây nhiễm vào máy tính.",
+        "Ngăn chặn thư rác (spam).",
+        "Nén các tệp tin lớn."
+      ],
+      "pinpoint": "Trang 67: Định nghĩa về Firewalls."
+    },
+    {
+      "stt": 60,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Xác thực hai yếu tố (Two-factor authentication) tăng cường bảo mật bằng cách yêu cầu điều gì?",
+      "correctAnswer": "Hai trong ba yếu tố: thứ bạn biết, thứ bạn có, và thứ bạn là.",
+      "wrongAnswers": [
+        "Hai mật khẩu khác nhau.",
+        "Một mật khẩu và một câu hỏi bí mật.",
+        "Mật khẩu phải được thay đổi hai lần một tháng."
+      ],
+      "pinpoint": "Trang 91: Key Cybersecurity Domains - Identity and Access Management (IAM)."
+    },
+    {
+      "stt": 61,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Tại sao việc sao lưu dữ liệu (backup) lại quan trọng?",
+      "correctAnswer": "Để khôi phục dữ liệu trong trường hợp bản gốc bị mất, hỏng hoặc bị phá hủy.",
+      "wrongAnswers": [
+        "Để tăng tốc độ truy cập dữ liệu.",
+        "Để giải phóng không gian trên đĩa cứng.",
+        "Để chia sẻ dữ liệu với người khác dễ dàng hơn."
+      ],
+      "pinpoint": "Trang 70: Backing Up — The Ultimate Safeguard."
+    },
+    {
+      "stt": 70,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Khó",
+      "question": "Một người dùng phàn nàn rằng máy tính của họ chạy rất chậm và có nhiều cửa sổ quảng cáo tự động bật lên. Máy tính của họ có khả năng bị nhiễm loại phần mềm độc hại nào?",
+      "correctAnswer": "Adware và có thể là Spyware",
+      "wrongAnswers": [
+        "Chỉ có Virus",
+        "Rootkit",
+        "Ransomware"
+      ],
+      "pinpoint": "Trang 72: Định nghĩa về Spyware and Adware."
+    },
+    {
+      "stt": 115,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Một người truy cập máy tính hoặc mạng bất hợp pháp nhưng có ý định phá hủy dữ liệu hoặc thực hiện hành động độc hại khác được gọi là gì?",
+      "correctAnswer": "Cracker",
+      "wrongAnswers": [
+        "Hacker",
+        "Script kiddie",
+        "Cyberterrorist"
+      ],
+      "pinpoint": "Trang 65: Các loại tội phạm mạng."
+    },
+    {
+      "stt": 116,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Một nhóm các máy tính bị xâm nhập được kết nối với mạng và được sử dụng để tấn công các mạng khác được gọi là gì?",
+      "correctAnswer": "Botnet",
+      "wrongAnswers": [
+        "Zombie",
+        "DDoS",
+        "Trojan horse"
+      ],
+      "pinpoint": "Trang 67: Định nghĩa về Botnets."
+    },
+    {
+      "stt": 117,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Kỹ thuật mà những kẻ xâm nhập sử dụng để làm cho việc truyền tải mạng của chúng có vẻ hợp pháp được gọi là gì?",
+      "correctAnswer": "Spoofing (Giả mạo)",
+      "wrongAnswers": [
+        "Phishing",
+        "Sniffing",
+        "Spying"
+      ],
+      "pinpoint": "Trang 67: Định nghĩa về Spoofing."
+    },
+    {
+      "stt": 118,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Hành vi sao chép, đăng ký hoặc kích hoạt một chương trình bất hợp pháp được gọi là gì?",
+      "correctAnswer": "Software piracy (Vi phạm bản quyền phần mềm)",
+      "wrongAnswers": [
+        "Software theft",
+        "Plagiarism",
+        "Hacking"
+      ],
+      "pinpoint": "Trang 70: Software Theft."
+    },
+    {
+      "stt": 119,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Một thiết bị chứa pin có thể cung cấp điện trong thời gian mất điện là gì?",
+      "correctAnswer": "Uninterruptible power supply (UPS)",
+      "wrongAnswers": [
+        "Surge protector",
+        "Voltage regulator",
+        "Power strip"
+      ],
+      "pinpoint": "Trang 70: Safeguards against System Failure."
+    },
+    {
+      "stt": 120,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Quyền mà người sáng tạo được hưởng đối với tác phẩm của họ được gọi là gì?",
+      "correctAnswer": "Intellectual Property Rights (Quyền sở hữu trí tuệ)",
+      "wrongAnswers": [
+        "Copyright (Bản quyền)",
+        "Patent (Bằng sáng chế)",
+        "Trademark (Thương hiệu)"
+      ],
+      "pinpoint": "Trang 71: Ethics and Society - Intellectual Property Rights."
+    },
+    {
+      "stt": 121,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Một email hoặc bài đăng tin tức không mong muốn được gửi đến nhiều người nhận cùng một lúc được gọi là gì?",
+      "correctAnswer": "Spam",
+      "wrongAnswers": [
+        "Phishing",
+        "Adware",
+        "Hoax"
+      ],
+      "pinpoint": "Trang 72: Định nghĩa về Spam."
+    },
+    {
+      "stt": 122,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Hành vi lừa đảo trong đó kẻ tấn công cố gắng lấy thông tin cá nhân hoặc tài chính của bạn thông qua một email trông có vẻ chính thức được gọi là gì?",
+      "correctAnswer": "Phishing",
+      "wrongAnswers": [
+        "Pharming",
+        "Spoofing",
+        "Social engineering"
+      ],
+      "pinpoint": "Trang 72: Định nghĩa về Phishing."
+    },
+    {
+      "stt": 162,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Một người sử dụng Internet hoặc mạng để phá hoại hoặc làm hỏng máy tính vì lý do chính trị được gọi là gì?",
+      "correctAnswer": "Cyberterrorist (Kẻ khủng bố mạng)",
+      "wrongAnswers": [
+        "Hacker",
+        "Cracker",
+        "Cyberextortionist"
+      ],
+      "pinpoint": "Trang 65: Các loại tội phạm mạng."
+    },
+    {
+      "stt": 163,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Một cuộc tấn công nhằm mục đích làm gián đoạn quyền truy cập của máy tính vào một dịch vụ Internet như Web hoặc email được gọi là gì?",
+      "correctAnswer": "Denial of Service (DoS) attack",
+      "wrongAnswers": [
+        "Back door attack",
+        "Spoofing attack",
+        "Phishing attack"
+      ],
+      "pinpoint": "Trang 67: Denial of Service Attacks."
+    },
+    {
+      "stt": 164,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Một tường lửa cá nhân (personal firewall) làm gì?",
+      "correctAnswer": "Phát hiện và bảo vệ một máy tính cá nhân khỏi các cuộc xâm nhập trái phép.",
+      "wrongAnswers": [
+        "Bảo vệ toàn bộ một mạng lưới công ty.",
+        "Diệt virus trên máy tính.",
+        "Mã hóa các tệp tin."
+      ],
+      "pinpoint": "Trang 68: Định nghĩa về Personal firewall."
+    },
+    {
+      "stt": 165,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Một mã được mã hóa mà một người, trang web hoặc tổ chức đính kèm vào một thông điệp điện tử để xác minh danh tính của người gửi được gọi là gì?",
+      "correctAnswer": "Digital signature (Chữ ký số)",
+      "wrongAnswers": [
+        "Digital certificate (Chứng chỉ số)",
+        "Password (Mật khẩu)",
+        "Encryption key (Khóa mã hóa)"
+      ],
+      "pinpoint": "Trang 70: Safeguards against Information Theft."
+    },
+    {
+      "stt": 166,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Tiêu chuẩn bảo mật không dây nào là mới nhất và an toàn nhất trong số các lựa chọn sau?",
+      "correctAnswer": "WPA2 (802.11i)",
+      "wrongAnswers": [
+        "WPA",
+        "WEP",
+        "SSID Hiding"
+      ],
+      "pinpoint": "Trang 70: Wireless Security."
+    },
+    {
+      "stt": 167,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Khó",
+      "question": "Một công ty theo dõi hoạt động bàn phím của nhân viên để đo lường năng suất. Đây là một ví dụ về điều gì?",
+      "correctAnswer": "Employee monitoring (Giám sát nhân viên)",
+      "wrongAnswers": [
+        "Social engineering",
+        "Content filtering",
+        "Data mining"
+      ],
+      "pinpoint": "Trang 73: Employee monitoring."
+    },
+    {
+      "stt": 186,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Một chương trình hoặc bộ chỉ thị cho phép người dùng bỏ qua các kiểm soát bảo mật được gọi là gì?",
+      "correctAnswer": "Back door (Cửa hậu)",
+      "wrongAnswers": [
+        "Rootkit",
+        "Firewall",
+        "Password"
+      ],
+      "pinpoint": "Trang 67: Định nghĩa về Back Doors."
+    },
+    {
+      "stt": 197,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Khó",
+      "question": "Một chương trình ẩn trong máy tính và cho phép ai đó từ một vị trí từ xa kiểm soát hoàn toàn máy tính được gọi là gì?",
+      "correctAnswer": "Rootkit",
+      "wrongAnswers": [
+        "Trojan horse",
+        "Worm",
+        "Spyware"
+      ],
+      "pinpoint": "Trang 65: Định nghĩa về Rootkit."
+    },
+    {
+      "stt": 208,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Lĩnh vực pháp y nào liên quan đến việc khám phá, thu thập và phân tích bằng chứng được tìm thấy trên máy tính và mạng?",
+      "correctAnswer": "Digital forensics (Pháp y kỹ thuật số)",
+      "wrongAnswers": [
+        "Network security",
+        "Cryptography",
+        "Biometrics"
+      ],
+      "pinpoint": "Trang 69: Định nghĩa về Digital forensics."
+    },
+    {
+      "stt": 219,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Khó",
+      "question": "Một công ty áp dụng chính sách sử dụng có thể chấp nhận (AUP - Acceptable Use Policy) để làm gì?",
+      "correctAnswer": "Để vạch ra các hoạt động máy tính được và không được phép sử dụng.",
+      "wrongAnswers": [
+        "Để xác thực danh tính người dùng.",
+        "Để mã hóa dữ liệu nhạy cảm.",
+        "Để sao lưu dữ liệu quan trọng."
+      ],
+      "pinpoint": "Trang 69: Safeguards against Unauthorized Access and Use."
+    },
+    {
+      "stt": 242,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Một người có cùng ý định với một cracker nhưng không có kỹ năng kỹ thuật và kiến thức được gọi là gì?",
+      "correctAnswer": "Script kiddie",
+      "wrongAnswers": [
+        "Hacker",
+        "Cyberterrorist",
+        "Auditor"
+      ],
+      "pinpoint": "Trang 65: Các loại tội phạm mạng."
+    },
+    {
+      "stt": 243,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Một mẫu mã virus cụ thể, đã biết được gọi là gì?",
+      "correctAnswer": "Virus signature (Chữ ký virus)",
+      "wrongAnswers": [
+        "Virus definition",
+        "Virus pattern",
+        "Virus code"
+      ],
+      "pinpoint": "Trang 66: Định nghĩa về Virus signature."
+    },
+    {
+      "stt": 244,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Việc sử dụng một máy tính hoặc dữ liệu của nó cho các hoạt động không được chấp thuận hoặc có thể là bất hợp pháp được gọi là gì?",
+      "correctAnswer": "Unauthorized use (Sử dụng trái phép)",
+      "wrongAnswers": [
+        "Unauthorized access (Truy cập trái phép)",
+        "Information theft (Trộm cắp thông tin)",
+        "Cybercrime (Tội phạm mạng)"
+      ],
+      "pinpoint": "Trang 68: Unauthorized Access and Use."
+    },
+    {
+      "stt": 245,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Một vật mà bạn phải mang theo để truy cập vào máy tính, chẳng hạn như thẻ hoặc chìa khóa, được gọi là gì?",
+      "correctAnswer": "Possessed object (Vật sở hữu)",
+      "wrongAnswers": [
+        "Biometric device",
+        "Password",
+        "PIN"
+      ],
+      "pinpoint": "Trang 69: Identifying and Authenticating Users."
+    },
+    {
+      "stt": 246,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Một thông báo đảm bảo rằng một người dùng hoặc một trang web là hợp pháp được gọi là gì?",
+      "correctAnswer": "Digital certificate (Chứng chỉ số)",
+      "wrongAnswers": [
+        "Digital signature (Chữ ký số)",
+        "Encryption",
+        "Firewall"
+      ],
+      "pinpoint": "Trang 70: Safeguards against Information Theft."
+    },
+    {
+      "stt": 247,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Hành vi lừa đảo tương tự như phishing, nhưng kẻ tấn công chuyển hướng bạn đến một trang web giả mạo mà không cần bạn nhấp vào liên kết, được gọi là gì?",
+      "correctAnswer": "Pharming",
+      "wrongAnswers": [
+        "Spamming",
+        "Spoofing",
+        "Social engineering"
+      ],
+      "pinpoint": "Trang 72: Định nghĩa về Pharming."
+    },
+    {
+      "stt": 261,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Hành vi trộm cắp thiết bị máy tính được gọi là gì?",
+      "correctAnswer": "Hardware theft (Trộm cắp phần cứng)",
+      "wrongAnswers": [
+        "Hardware vandalism (Phá hoại phần cứng)",
+        "Software theft (Trộm cắp phần mềm)",
+        "Information theft (Trộm cắp thông tin)"
+      ],
+      "pinpoint": "Trang 69: Hardware Theft and Vandalism."
+    },
+    {
+      "stt": 272,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Khó",
+      "question": "Hệ thống RTLS (Real-Time Location System) được sử dụng để làm gì trong bối cảnh an ninh phần cứng?",
+      "correctAnswer": "Để theo dõi và xác định vị trí của các vật phẩm có rủi ro cao hoặc giá trị cao.",
+      "wrongAnswers": [
+        "Để khóa các thiết bị vào bàn làm việc.",
+        "Để mã hóa dữ liệu trên thiết bị.",
+        "Để tạo báo động khi thiết bị bị di chuyển."
+      ],
+      "pinpoint": "Trang 69: Safeguards against Hardware Theft and Vandalism."
+    },
+    {
+      "stt": 283,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Một mã PIN (Personal Identification Number) là một ví dụ về yếu tố xác thực nào?",
+      "correctAnswer": "Something you know (Thứ bạn biết)",
+      "wrongAnswers": [
+        "Something you have (Thứ bạn có)",
+        "Something you are (Thứ bạn là)",
+        "Somewhere you are (Nơi bạn ở)"
+      ],
+      "pinpoint": "Trang 69: Identifying and Authenticating Users - PIN."
+    },
+    {
+      "stt": 294,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Khó",
+      "question": "Tại sao việc thường xuyên cập nhật phần mềm chống virus lại quan trọng?",
+      "correctAnswer": "Để cập nhật các định nghĩa virus (virus definitions) mới nhất và nhận diện các mối đe dọa mới.",
+      "wrongAnswers": [
+        "Để tăng tốc độ quét của chương trình.",
+        "Để giảm dung lượng mà chương trình chiếm dụng.",
+        "Để sửa lỗi giao diện người dùng."
+      ],
+      "pinpoint": "Trang 66: Virus signature, also called a virus definition..."
+    },
+    {
+      "stt": 305,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Khó",
+      "question": "Một chứng chỉ số (digital certificate) cung cấp sự đảm bảo về điều gì?",
+      "correctAnswer": "Tính hợp pháp của một người dùng hoặc một trang web.",
+      "wrongAnswers": [
+        "Tính toàn vẹn của một tệp tin.",
+        "Tính bảo mật của một mật khẩu.",
+        "Danh tính của người gửi một thông điệp."
+      ],
+      "pinpoint": "Trang 70: A digital certificate is a notice that guarantees a user or a Web site is legitimate."
+    },
+    {
+      "stt": 316,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Khó",
+      "question": "Hành vi phá hoại hoặc làm biến dạng thiết bị máy tính được gọi là gì?",
+      "correctAnswer": "Hardware vandalism (Phá hoại phần cứng)",
+      "wrongAnswers": [
+        "Hardware theft",
+        "Software piracy",
+        "Cyberterrorism"
+      ],
+      "pinpoint": "Trang 69: Hardware Theft and Vandalism."
+    },
+    {
+      "stt": 327,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Dễ",
+      "question": "Quyền hợp pháp cho phép tác giả và nghệ sĩ sao chép, xuất bản và bán tác phẩm của họ được gọi là gì?",
+      "correctAnswer": "Copyright (Bản quyền)",
+      "wrongAnswers": [
+        "Intellectual Property",
+        "Patent",
+        "Trademark"
+      ],
+      "pinpoint": "Trang 71: Intellectual Property Rights."
+    },
+    {
+      "stt": 338,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Một máy tính bị xâm nhập mà chủ sở hữu không biết và đang bị kiểm soát từ xa bởi một kẻ tấn công được gọi là gì?",
+      "correctAnswer": "Zombie",
+      "wrongAnswers": [
+        "Botnet",
+        "Server",
+        "Host"
+      ],
+      "pinpoint": "Trang 67: A compromised computer, known as a zombie..."
+    },
+    {
+      "stt": 349,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Khó",
+      "question": "Một kẻ tấn công gửi email giả mạo từ một nguồn đáng tin cậy để lừa người nhận tiết lộ thông tin cá nhân. Kỹ thuật này kết hợp giữa điều gì?",
+      "correctAnswer": "Phishing và Social Engineering.",
+      "wrongAnswers": [
+        "Spoofing và a DoS attack.",
+        "A virus và a worm.",
+        "Spyware và Adware."
+      ],
+      "pinpoint": "Trang 72 & 90: Phishing và Social Engineering."
+    },
+    {
+      "stt": 360,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa virus và worm là gì?",
+      "correctAnswer": "Virus cần một tệp chủ để lây lan, trong khi worm có thể tự sao chép và lây lan độc lập qua mạng.",
+      "wrongAnswers": [
+        "Worm nguy hiểm hơn virus.",
+        "Virus chỉ lây qua email, worm lây qua USB.",
+        "Không có sự khác biệt nào."
+      ],
+      "pinpoint": "Trang 65: Computer Viruses, Worms, Trojan Horses, and Rootkits."
+    },
+    {
+      "stt": 371,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Khó",
+      "question": "Việc giảm thiểu chất thải điện tử bằng cách tái chế máy tính cũ là một phần của khái niệm nào?",
+      "correctAnswer": "Green computing (Điện toán xanh)",
+      "wrongAnswers": [
+        "Information privacy",
+        "Digital security",
+        "Intellectual property rights"
+      ],
+      "pinpoint": "Trang 71: Green Computing Suggestions."
+    },
+    {
+      "stt": 382,
+      "chapter": "Chương 8",
+      "chapterKey": "ch8",
+      "session": "Chương 8",
+      "difficulty": "Khó",
+      "question": "Một thỏa thuận cấp phép phần mềm (license agreement) cấp cho người dùng quyền gì?",
+      "correctAnswer": "Quyền sử dụng phần mềm.",
+      "wrongAnswers": [
+        "Quyền sở hữu phần mềm.",
+        "Quyền sửa đổi mã nguồn của phần mềm.",
+        "Quyền bán lại phần mềm."
+      ],
+      "pinpoint": "Trang 70: Safeguards against Software Theft."
+    }
+  ]
+}

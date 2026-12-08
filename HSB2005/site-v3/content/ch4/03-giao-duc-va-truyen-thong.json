@@ -1,0 +1,124 @@
+{
+  "id": "ch4/03-giao-duc-va-truyen-thong",
+  "chapter": "ch4",
+  "chapterTitle": "Chương 4: Phần mềm ứng dụng",
+  "lessonNumber": 3,
+  "title": "Học tập và công cụ truyền thông",
+  "subtitle": "Tham khảo vs giáo dục, WBT, VoIP, FTP, blog và RSS",
+  "estimatedMinutes": 5,
+  "coveredStts": [152, 182, 232, 257, 279, 301, 378],
+  "questionsSource": "content/questions-ch4.json",
+  "nextLessonId": "ch5/01-truyen-thong-va-dich-vu",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 4 · BÀI 3/3",
+      "title": "Học trực tuyến và giao tiếp qua Internet",
+      "body": "Ngoài làm văn phòng, phần mềm ứng dụng còn phục vụ tự học, tra cứu, gọi thoại qua mạng và truyền tệp tin. Chạm trạm truyền thông để thử từng giao thức.",
+      "rigId": "ch4-comm-rig"
+    },
+    {
+      "id": "concept-edu",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Tham khảo, Giáo dục và Đào tạo trên Web",
+      "body": "Reference software cung cấp thông tin tra cứu như từ điển, bách khoa. Educational software dạy một kỹ năng cụ thể như tập gõ phím.",
+      "termReveal": {
+        "label": "Đào tạo qua trình duyệt",
+        "term": "Web-based training (WBT)",
+        "note": "Một dạng đào tạo dựa trên máy tính (CBT) sử dụng Internet và ứng dụng trên Web."
+      }
+    },
+    {
+      "id": "concept-comm",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "VoIP, FTP, Blog và RSS Aggregator",
+      "body": "VoIP gọi thoại qua Internet; FTP tải lên và tải xuống tệp. Blog xếp bài ngược thời gian; RSS Aggregator theo dõi nguồn RSS.",
+      "optionalDeepDive": {
+        "title": "Nhận diện phần mềm truyền thông",
+        "body": "Web Browser, E-Mail client, FTP, VoIP đều thuộc phần mềm truyền thông; còn Personal finance thuộc nhóm tài chính cá nhân."
+      }
+    },
+    {
+      "id": "sort-comm",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Công cụ này dùng để làm gì?",
+      "instruction": "Chạm công cụ rồi chọn đúng nhóm chức năng.",
+      "columns": [
+        { "id": "edu", "label": "Học tập & Tra cứu" },
+        { "id": "net", "label": "Truyền thông Internet" }
+      ],
+      "items": [
+        { "id": "k1", "label": "VoIP (Gọi thoại qua Internet)", "colId": "net", "feedback": "Voice over IP truyền tiếng nói trực tiếp qua mạng Internet." },
+        { "id": "k2", "label": "WBT (Đào tạo trên Web)", "colId": "edu", "feedback": "Hình thức CBT dùng công nghệ Internet và ứng dụng Web." },
+        { "id": "k3", "label": "FTP và RSS Aggregator", "colId": "net", "feedback": "FTP chuyển tệp qua mạng; RSS Aggregator theo dõi cập nhật từ nguồn RSS." },
+        { "id": "k4", "label": "Reference vs Educational software", "colId": "edu", "feedback": "Reference cung cấp tri thức tra cứu; Educational dạy một kỹ năng cụ thể." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT CHƯƠNG 4",
+      "title": "Cốt lõi Bài 3",
+      "keyIdea": "Reference tra cứu, Educational dạy kỹ năng, WBT đào tạo trên web; còn VoIP, FTP, Blog và RSS phục vụ truyền thông Internet.",
+      "mantra": "Tra cứu, học, kết nối.",
+      "points": [
+        "Reference software tra cứu (từ điển); Educational software dạy kỹ năng; WBT là CBT trên Web.",
+        "VoIP gọi thoại qua Internet; FTP tải lên và tải xuống tệp tin.",
+        "Blog xếp bài theo thời gian đảo ngược; RSS Aggregator theo dõi nguồn cấp RSS."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 4",
+      "title": "7 câu Học tập và Truyền thông",
+      "questionStts": [257, 232, 152, 279, 182, 378, 301],
+      "customExplanations": {
+        "152": {
+          "whyRight": "VoIP (Voice over IP) cho phép người dùng nói chuyện với nhau qua Internet.",
+          "distractors": "Nó không chuyên về nhắn tin văn bản, xem video hay tải tệp lớn."
+        },
+        "182": {
+          "whyRight": "Blog là tạp chí trực tuyến có các bài viết xếp theo thứ tự thời gian đảo ngược.",
+          "distractors": "Blog không phải phòng chat thời gian thực, công cụ tải tệp hay trình duyệt."
+        },
+        "232": {
+          "whyRight": "Web-based training (WBT) là dạng CBT dùng công nghệ Internet và ứng dụng Web.",
+          "distractors": "Distance learning và E-learning rộng hơn; Online collaboration là cộng tác nhóm."
+        },
+        "257": {
+          "whyRight": "Reference software cung cấp thông tin tra cứu; Educational software dạy một kỹ năng cụ thể.",
+          "distractors": "Hai loại khác mục tiêu, không phân biệt theo giá tiền hay có trực tuyến hay không."
+        },
+        "279": {
+          "whyRight": "FTP (File Transfer Protocol) dùng tải lên và tải xuống tệp với máy khác trên Internet.",
+          "distractors": "Nhắn tin dùng IM, duyệt web dùng HTTP/Browser, gọi thoại dùng VoIP."
+        },
+        "301": {
+          "whyRight": "Personal finance software phục vụ tài chính cá nhân, không phải phần mềm truyền thông.",
+          "distractors": "Web Browser, E-Mail client và FTP program đều thuộc nhóm phần mềm truyền thông."
+        },
+        "378": {
+          "whyRight": "RSS Aggregator theo dõi thay đổi trên các trang web bằng cách kiểm tra nguồn cấp RSS.",
+          "distractors": "Nó không dùng để nhắn tin tức thời, chỉnh sửa ảnh hay tạo bài thuyết trình."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 công cụ truyền thông",
+      "instruction": "Chạm công cụ rồi chạm đúng chức năng.",
+      "pairs": [
+        { "id": "p1", "term": "VoIP", "meaning": "Gọi thoại trực tiếp qua Internet" },
+        { "id": "p2", "term": "FTP", "meaning": "Tải lên và tải xuống tệp tin" },
+        { "id": "p3", "term": "RSS Aggregator", "meaning": "Theo dõi cập nhật nguồn cấp RSS" }
+      ]
+    }
+  ]
+}

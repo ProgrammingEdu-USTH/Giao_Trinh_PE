@@ -1,0 +1,200 @@
+{
+  "id": "ch5/04-truy-cap-va-duong-truyen",
+  "chapter": "ch5",
+  "chapterTitle": "Chương 5: Truyền thông và Mạng",
+  "lessonNumber": 4,
+  "title": "Điểm truy cập không dây và đường truyền",
+  "subtitle": "Hot spot, GPS, DSL, cáp quang FTTP, đường chuyên dụng và ATM",
+  "estimatedMinutes": 5,
+  "coveredStts": [95, 96, 103, 156, 234, 235, 280, 313, 379],
+  "questionsSource": "content/questions-ch5.json",
+  "nextLessonId": "ch6/01-khoi-dong-va-dieu-phoi",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "BÀI 4/4",
+      "title": "Từ điểm Wi-Fi công cộng tới đường cáp quang",
+      "body": "Kết nối Internet ở quán ăn, định vị bản đồ trên điện thoại và kéo mạng về nhà đều dựa vào các công nghệ truy cập và đường truyền riêng."
+    },
+    {
+      "id": "concept-wireless-access",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Hot spot và định vị vệ tinh GPS",
+      "body": "Khu vực công cộng phát Internet không dây gọi là hot spot, thường chạy bằng Wi-Fi, WiMAX hoặc Bluetooth. Còn GPS phân tích ít nhất 3 tín hiệu vệ tinh để xác định vị trí.",
+      "termReveal": {
+        "label": "Điểm truy cập & Định vị",
+        "term": "Hot spot & GPS",
+        "note": "Hot spot cấp mạng công cộng; GPS chốt tọa độ từ ít nhất 3 vệ tinh."
+      }
+    },
+    {
+      "id": "sort-lines",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Phân biệt các đường truyền điện thoại",
+      "instruction": "Chạm từng đường truyền rồi xếp vào đúng nhóm.",
+      "columns": [
+        { "id": "copper", "label": "Dây đồng truyền thống" },
+        { "id": "highspeed", "label": "Luôn bật và Tốc độ cực cao" }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Dial-up (quay số, chậm, chiếm đường thoại)",
+          "colId": "copper",
+          "feedback": "Đúng. Dial-up không luôn bật và làm bận đường điện thoại."
+        },
+        {
+          "id": "i2",
+          "label": "DSL (tốc độ nhanh trên dây đồng, không chiếm thoại)",
+          "colId": "copper",
+          "feedback": "Đúng. Digital Subscriber Line tận dụng dây điện thoại đồng có sẵn."
+        },
+        {
+          "id": "i3",
+          "label": "Dedicated line (kết nối luôn bật always-on)",
+          "colId": "highspeed",
+          "feedback": "Đúng. Đường dây chuyên dụng duy trì kết nối liên tục."
+        },
+        {
+          "id": "i4",
+          "label": "FTTP (dùng cáp quang tốc độ cực cao)",
+          "colId": "highspeed",
+          "feedback": "Đúng. Fiber to the Premises kéo cáp quang tới tận nơi dùng."
+        },
+        {
+          "id": "i5",
+          "label": "ATM (truyền thoại, dữ liệu, video rất nhanh)",
+          "colId": "highspeed",
+          "feedback": "Đúng. Asynchronous Transfer Mode tải đồng thời nhiều loại dữ liệu tốc độ cao."
+        }
+      ]
+    },
+    {
+      "id": "predict-dsl",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Dùng dây đồng cũ nhưng vẫn gọi điện bình thường",
+      "prompt": "So với đường truyền quay số dial-up, ưu điểm nổi bật của DSL là gì?",
+      "options": [
+        {
+          "id": "a",
+          "label": "DSL chạy bằng cáp quang thay vì dây đồng",
+          "feedback": "Sai. Dùng cáp quang là FTTP; DSL vẫn chạy trên dây đồng tiêu chuẩn."
+        },
+        {
+          "id": "b",
+          "label": "DSL nhanh hơn nhiều và không chiếm đường thoại",
+          "feedback": "Đúng. Bạn có thể vừa lướt mạng vừa gọi điện trên cùng dây đồng."
+        },
+        {
+          "id": "c",
+          "label": "Dial-up là kết nối luôn bật, còn DSL thì không",
+          "feedback": "Sai. Dial-up phải quay số mỗi lần nối mạng, không phải kết nối luôn bật."
+        }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "flip-lines",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT NHANH",
+      "title": "4 câu chốt nhanh trước khi làm bài",
+      "instruction": "Chạm từng thẻ để xem đáp án.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "GPS cần tối thiểu bao nhiêu vệ tinh?",
+          "back": "Ít nhất 3 tín hiệu vệ tinh riêng biệt để xác định tọa độ trên Trái Đất."
+        },
+        {
+          "id": "c2",
+          "front": "Dedicated line có đặc điểm gì?",
+          "back": "Là đường truyền chuyên dụng luôn bật (always-on) thay vì phải quay số từng lần."
+        },
+        {
+          "id": "c3",
+          "front": "FTTP khác gì DSL?",
+          "back": "FTTP truyền bằng cáp quang cho tốc độ cực cao; DSL dùng dây điện thoại bằng đồng."
+        },
+        {
+          "id": "c4",
+          "front": "Vì sao ATM hợp truyền thoại và video?",
+          "back": "ATM được thiết kế để truyền nhiều loại dữ liệu khác nhau ở tốc độ rất cao."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT 4/4",
+      "title": "Cốt lõi Bài 4",
+      "keyIdea": "Hot spot mở kết nối công cộng, GPS định vị từ ít nhất 3 vệ tinh, còn đường truyền tăng tốc dần từ Dial-up sang DSL, Dedicated line, FTTP và ATM.",
+      "mantra": "3 vệ tinh GPS, đồng DSL, quang FTTP.",
+      "points": [
+        "Hot spot phát mạng không dây công cộng bằng Wi-Fi, WiMAX hoặc Bluetooth.",
+        "DSL chạy nhanh trên dây đồng và không chiếm đường thoại như dial-up.",
+        "Dedicated line luôn bật; FTTP dùng cáp quang; ATM truyền thoại, dữ liệu và video tốc độ rất cao."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 5",
+      "title": "9 câu ngân hàng Bài 4",
+      "questionStts": [95, 234, 96, 235, 103, 280, 313, 156, 379],
+      "customExplanations": {
+        "95": {
+          "whyRight": "Hot spot là mạng không dây cung cấp Internet cho thiết bị di động ở nơi công cộng.",
+          "distractors": "Access point và router là thiết bị phần cứng; cold spot không phải thuật ngữ mạng."
+        },
+        "96": {
+          "whyRight": "GPS (Global Positioning System) dùng máy thu mặt đất phân tích tín hiệu vệ tinh để định vị.",
+          "distractors": "GIS là hệ thống bản đồ địa lý; GPRS và GSM là chuẩn mạng di động."
+        },
+        "103": {
+          "whyRight": "Dedicated line (đường dây chuyên dụng) là kết nối luôn bật (always-on).",
+          "distractors": "Dial-up chỉ nối khi quay số; ISDN và đường di động không phải tên gọi chuẩn ở đây."
+        },
+        "156": {
+          "whyRight": "FTTP (Fiber to the Premises) sử dụng cáp quang cung cấp Internet tốc độ cực cao.",
+          "distractors": "DSL, ISDN và Dial-up đều chạy trên hạ tầng dây điện thoại đồng."
+        },
+        "234": {
+          "whyRight": "Wi-Fi là một trong ba công nghệ điểm truy cập không dây (cùng WiMAX và Bluetooth).",
+          "distractors": "GPS để định vị; SMS để nhắn tin; LAN là loại mạng cục bộ."
+        },
+        "235": {
+          "whyRight": "Máy thu GPS cần phân tích ít nhất 3 tín hiệu vệ tinh riêng biệt để tính tọa độ.",
+          "distractors": "Một vệ tinh không đủ xác định vị trí; GPS không dựa vào trạm di động hay la bàn."
+        },
+        "280": {
+          "whyRight": "DSL truyền dữ liệu tốc độ nhanh ngay trên hệ thống dây điện thoại bằng đồng có sẵn.",
+          "distractors": "FTTP dùng cáp quang; Dial-up rất chậm; T-carrier là đường thuê riêng tốc độ lớn."
+        },
+        "313": {
+          "whyRight": "DSL nhanh hơn đáng kể so với dial-up và không làm bận đường dây điện thoại.",
+          "distractors": "Dial-up không luôn bật; cả hai đều dùng dây đồng, không phải cáp quang."
+        },
+        "379": {
+          "whyRight": "ATM (Asynchronous Transfer Mode) được thiết kế để truyền nhiều loại dữ liệu ở tốc độ rất cao.",
+          "distractors": "ATM không phải công nghệ không dây, không rẻ nhất và vẫn cần thiết bị chuyên dụng."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 đường truyền chính",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng đặc điểm.",
+      "pairs": [
+        { "id": "p1", "term": "DSL", "meaning": "Truyền nhanh trên dây đồng, không chiếm thoại" },
+        { "id": "p2", "term": "FTTP", "meaning": "Dùng cáp quang tốc độ cực cao" },
+        { "id": "p3", "term": "GPS", "meaning": "Định vị bằng ít nhất 3 tín hiệu vệ tinh" }
+      ]
+    }
+  ]
+}

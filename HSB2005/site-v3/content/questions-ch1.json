@@ -1,0 +1,476 @@
+{
+  "meta": {
+    "source": "416-cau-hoi-cntt.xlsx",
+    "chapter": "Chương 1",
+    "chapterKey": "ch1",
+    "total": 31,
+    "generatedAt": "2026-12-08"
+  },
+  "questions": [
+    {
+      "stt": 1,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Thiết bị điện tử nào hoạt động dưới sự điều khiển của các chỉ thị được lưu trong bộ nhớ của chính nó?",
+      "correctAnswer": "Máy tính (Computer)",
+      "wrongAnswers": [
+        "Bộ xử lý (Processor)",
+        "Thiết bị đầu vào (Input device)",
+        "Thiết bị lưu trữ (Storage device)"
+      ],
+      "pinpoint": "Trang 6: Định nghĩa cơ bản về máy tính."
+    },
+    {
+      "stt": 2,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Tập hợp các vật phẩm chưa qua xử lý như văn bản, số, hình ảnh, âm thanh và video được gọi là gì?",
+      "correctAnswer": "Dữ liệu (Data)",
+      "wrongAnswers": [
+        "Thông tin (Information)",
+        "Phần mềm (Software)",
+        "Kết quả (Output)"
+      ],
+      "pinpoint": "Trang 6: Phân biệt giữa Data và Information."
+    },
+    {
+      "stt": 3,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Thành phần phần cứng nào cho phép bạn nhập dữ liệu và chỉ thị vào máy tính?",
+      "correctAnswer": "Thiết bị nhập (Input device)",
+      "wrongAnswers": [
+        "Thiết bị xuất (Output device)",
+        "Thiết bị lưu trữ (Storage device)",
+        "Thiết bị truyền thông (Communications device)"
+      ],
+      "pinpoint": "Trang 8: Định nghĩa về các thành phần của máy tính."
+    },
+    {
+      "stt": 4,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Thành phần phần cứng nào truyền tải thông tin đến một hoặc nhiều người?",
+      "correctAnswer": "Thiết bị xuất (Output device)",
+      "wrongAnswers": [
+        "Thiết bị nhập (Input device)",
+        "Thiết bị lưu trữ (Storage device)",
+        "Bộ xử lý (Processor)"
+      ],
+      "pinpoint": "Trang 8: Định nghĩa về các thành phần của máy tính."
+    },
+    {
+      "stt": 5,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Bộ sưu tập toàn cầu các mạng máy tính kết nối hàng triệu doanh nghiệp, cơ quan chính phủ, và cá nhân được gọi là gì?",
+      "correctAnswer": "Internet",
+      "wrongAnswers": [
+        "World Wide Web",
+        "Mạng LAN",
+        "Intranet"
+      ],
+      "pinpoint": "Trang 9: Định nghĩa về Networks và Internet."
+    },
+    {
+      "stt": 6,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Loại phần mềm nào bao gồm các chương trình điều khiển hoặc duy trì hoạt động của máy tính và các thiết bị của nó?",
+      "correctAnswer": "Phần mềm hệ thống (System software)",
+      "wrongAnswers": [
+        "Phần mềm ứng dụng (Application software)",
+        "Phần mềm mã nguồn mở (Open source software)",
+        "Phần mềm miễn phí (Freeware)"
+      ],
+      "pinpoint": "Trang 11: Phân loại Computer Software."
+    },
+    {
+      "stt": 45,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Trung bình",
+      "question": "Chu trình xử lý thông tin (Information Processing Cycle) bao gồm bốn hoạt động cơ bản nào?",
+      "correctAnswer": "Đầu vào, Xử lý, Đầu ra, Lưu trữ (Input, Process, Output, Storage)",
+      "wrongAnswers": [
+        "Dữ liệu, Thông tin, Xử lý, Lưu trữ",
+        "Bắt đầu, Thực thi, Dừng, Đặt lại",
+        "Nạp lệnh, Giải mã, Thực thi, Lưu trữ"
+      ],
+      "pinpoint": "Trang 7: Information Processing Cycle."
+    },
+    {
+      "stt": 46,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt chính giữa Internet và World Wide Web (WWW) là gì?",
+      "correctAnswer": "Internet là cơ sở hạ tầng mạng toàn cầu, trong khi WWW là một dịch vụ chạy trên Internet để truy cập thông tin.",
+      "wrongAnswers": [
+        "Chúng là hai tên gọi khác nhau cho cùng một thứ.",
+        "Internet chỉ dành cho email, còn WWW dành cho các trang web.",
+        "WWW là phiên bản cũ hơn của Internet."
+      ],
+      "pinpoint": "Trang 9-10: Phân biệt giữa Internet và Web."
+    },
+    {
+      "stt": 81,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Trung bình",
+      "question": "Một máy tính lớn, đắt tiền và mạnh mẽ có thể xử lý hàng trăm hoặc hàng nghìn người dùng được kết nối đồng thời được gọi là gì?",
+      "correctAnswer": "Mainframe",
+      "wrongAnswers": [
+        "Supercomputer",
+        "Server",
+        "Personal Computer"
+      ],
+      "pinpoint": "Trang 11: Định nghĩa về Mainframe."
+    },
+    {
+      "stt": 82,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Một máy tính có mục đích đặc biệt hoạt động như một thành phần trong một sản phẩm lớn hơn được gọi là gì?",
+      "correctAnswer": "Embedded computer (Máy tính nhúng)",
+      "wrongAnswers": [
+        "Mainframe",
+        "Server",
+        "Mobile device"
+      ],
+      "pinpoint": "Trang 11: Định nghĩa về Embedded computer."
+    },
+    {
+      "stt": 140,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt chính giữa 'data' (dữ liệu) và 'information' (thông tin) là gì?",
+      "correctAnswer": "Dữ liệu là các mục thô, chưa qua xử lý, trong khi thông tin là dữ liệu đã được xử lý để mang lại ý nghĩa.",
+      "wrongAnswers": [
+        "Thông tin là đầu vào, dữ liệu là đầu ra.",
+        "Chúng là hai thuật ngữ đồng nghĩa.",
+        "Dữ liệu là văn bản, thông tin là hình ảnh."
+      ],
+      "pinpoint": "Trang 6: Data and Information."
+    },
+    {
+      "stt": 141,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Thiết bị nào sau đây là một ví dụ về thiết bị truyền thông (communications device)?",
+      "correctAnswer": "Modem",
+      "wrongAnswers": [
+        "Printer",
+        "Scanner",
+        "Speaker"
+      ],
+      "pinpoint": "Trang 9: Communications Devices."
+    },
+    {
+      "stt": 142,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Trung bình",
+      "question": "Quá trình thiết lập phần mềm để hoạt động với máy tính, máy in và các phần cứng khác được gọi là gì?",
+      "correctAnswer": "Installing (Cài đặt)",
+      "wrongAnswers": [
+        "Running (Chạy)",
+        "Developing (Phát triển)",
+        "Executing (Thực thi)"
+      ],
+      "pinpoint": "Trang 11: Installing and Running Programs."
+    },
+    {
+      "stt": 179,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Các thành phần vật lý của máy tính được gọi chung là gì?",
+      "correctAnswer": "Phần cứng (Hardware)",
+      "wrongAnswers": [
+        "Phần mềm (Software)",
+        "Chương trình (Program)",
+        "Hệ thống (System)"
+      ],
+      "pinpoint": "Trang 7: The Components of a Computer."
+    },
+    {
+      "stt": 190,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Khó",
+      "question": "Một lập trình viên, đôi khi được gọi là một nhà phát triển, làm công việc gì?",
+      "correctAnswer": "Viết các chỉ thị để máy tính xử lý dữ liệu thành thông tin.",
+      "wrongAnswers": [
+        "Thiết kế các thành phần phần cứng của máy tính.",
+        "Quản lý mạng máy tính của một công ty.",
+        "Sửa chữa máy tính bị hỏng."
+      ],
+      "pinpoint": "Trang 11: Software Development."
+    },
+    {
+      "stt": 201,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Một trang web thường chứa các liên kết đến các tài liệu, đồ họa, trang web khác hoặc các trang web khác. Những liên kết này được gọi là gì?",
+      "correctAnswer": "Hyperlinks (Siêu liên kết)",
+      "wrongAnswers": [
+        "Buttons (Nút)",
+        "Menus (Menu)",
+        "Icons (Biểu tượng)"
+      ],
+      "pinpoint": "Trang 10: Web pages often have built-in connections, or links..."
+    },
+    {
+      "stt": 212,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Năm thiết bị đầu vào được sử dụng rộng rãi được liệt kê trong tài liệu là gì?",
+      "correctAnswer": "Keyboard, mouse, microphone, scanner, và Webcam.",
+      "wrongAnswers": [
+        "Printer, monitor, speakers, keyboard, và mouse.",
+        "CPU, RAM, hard disk, monitor, và keyboard.",
+        "Modem, router, switch, hub, và cable."
+      ],
+      "pinpoint": "Trang 8: Input Devices."
+    },
+    {
+      "stt": 223,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Trung bình",
+      "question": "Trong bối cảnh máy tính, 'online' có nghĩa là gì?",
+      "correctAnswer": "Máy tính đang được kết nối với một mạng.",
+      "wrongAnswers": [
+        "Máy tính đang được bật.",
+        "Máy tính đang chạy một chương trình.",
+        "Máy tính đang được sạc pin."
+      ],
+      "pinpoint": "Trang 9: 'When a computer connects to a network, it is online.'"
+    },
+    {
+      "stt": 224,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Khó",
+      "question": "Một máy tính siêu mạnh, nhanh nhất và đắt nhất được gọi là gì?",
+      "correctAnswer": "Supercomputer (Siêu máy tính)",
+      "wrongAnswers": [
+        "Mainframe",
+        "Server",
+        "Workstation"
+      ],
+      "pinpoint": "Trang 11: Định nghĩa về Supercomputer."
+    },
+    {
+      "stt": 254,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Ba thiết bị đầu ra thường được sử dụng được liệt kê trong tài liệu là gì?",
+      "correctAnswer": "Máy in, màn hình và loa.",
+      "wrongAnswers": [
+        "Bàn phím, chuột và máy quét.",
+        "Ổ cứng, RAM và CPU.",
+        "Modem, router và switch."
+      ],
+      "pinpoint": "Trang 8: Output Devices."
+    },
+    {
+      "stt": 265,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Trung bình",
+      "question": "Lợi ích chính của việc kết nối máy tính vào mạng là gì?",
+      "correctAnswer": "Chia sẻ tài nguyên như phần cứng, phần mềm, dữ liệu và thông tin.",
+      "wrongAnswers": [
+        "Tăng tốc độ xử lý của mỗi máy tính.",
+        "Tăng dung lượng lưu trữ của mỗi máy tính.",
+        "Làm cho máy tính an toàn hơn trước virus."
+      ],
+      "pinpoint": "Trang 9: Networks."
+    },
+    {
+      "stt": 276,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Ai là người phát triển phần mềm hoặc viết các chỉ thị để máy tính xử lý dữ liệu thành thông tin?",
+      "correctAnswer": "Programmer (Lập trình viên)",
+      "wrongAnswers": [
+        "Network administrator",
+        "System analyst",
+        "Web designer"
+      ],
+      "pinpoint": "Trang 11: Software Development."
+    },
+    {
+      "stt": 287,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Các thành phần điện, điện tử và cơ khí của máy tính được gọi chung là gì?",
+      "correctAnswer": "Hardware (Phần cứng)",
+      "wrongAnswers": [
+        "Software (Phần mềm)",
+        "Firmware",
+        "System Unit"
+      ],
+      "pinpoint": "Trang 7: The Components of a Computer."
+    },
+    {
+      "stt": 298,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Trung bình",
+      "question": "Máy chủ (server) có chức năng chính là gì trong một mạng?",
+      "correctAnswer": "Kiểm soát quyền truy cập tài nguyên và cung cấp một khu vực lưu trữ tập trung.",
+      "wrongAnswers": [
+        "Chỉ dùng để duyệt web.",
+        "Là một loại máy tính cá nhân mạnh mẽ.",
+        "Kết nối trực tiếp với các máy tính khác mà không cần mạng."
+      ],
+      "pinpoint": "Trang 11: Định nghĩa về Server."
+    },
+    {
+      "stt": 309,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Trung bình",
+      "question": "Các chương trình được thiết kế để giúp người dùng thực hiện các công việc cá nhân được gọi là gì?",
+      "correctAnswer": "Application software",
+      "wrongAnswers": [
+        "System software",
+        "Utility programs",
+        "Operating systems"
+      ],
+      "pinpoint": "Trang 11: Application software."
+    },
+    {
+      "stt": 320,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Trung bình",
+      "question": "Lợi ích chính của việc chia sẻ tài nguyên (sharing resources) trên mạng là gì?",
+      "correctAnswer": "Tiết kiệm thời gian và tiền bạc.",
+      "wrongAnswers": [
+        "Tăng tốc độ xử lý của mỗi máy tính.",
+        "Tăng cường bảo mật tuyệt đối.",
+        "Yêu cầu mọi người phải dùng cùng một hệ điều hành."
+      ],
+      "pinpoint": "Trang 9: 'Sharing resources saves time and money.'"
+    },
+    {
+      "stt": 331,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Trung bình",
+      "question": "Một người phát triển phần mềm hoặc viết các chỉ thị để máy tính xử lý dữ liệu được gọi là gì?",
+      "correctAnswer": "Programmer / Developer",
+      "wrongAnswers": [
+        "System Analyst",
+        "Network Administrator",
+        "Database Administrator"
+      ],
+      "pinpoint": "Trang 11: Software Development."
+    },
+    {
+      "stt": 342,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa phần mềm hệ thống (system software) và phần mềm ứng dụng (application software) là gì?",
+      "correctAnswer": "Phần mềm hệ thống quản lý máy tính, trong khi phần mềm ứng dụng phục vụ cho nhu cầu của người dùng.",
+      "wrongAnswers": [
+        "Phần mềm ứng dụng đắt tiền hơn.",
+        "Phần mềm hệ thống được cài đặt sẵn, phần mềm ứng dụng phải tự cài.",
+        "Không có sự khác biệt nào."
+      ],
+      "pinpoint": "Trang 11: System software vs Application software."
+    },
+    {
+      "stt": 353,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Bốn loại phần mềm ứng dụng chính được liệt kê trong Hình 15 là gì?",
+      "correctAnswer": "Business, Graphics and Multimedia, Home/Personal/Educational, và Communications.",
+      "wrongAnswers": [
+        "Word Processing, Spreadsheet, Database, và Presentation.",
+        "Windows, Mac OS, Linux, và Android.",
+        "System, Application, Utility, và Driver."
+      ],
+      "pinpoint": "Trang 27: Hình 15 - Four Categories of Application Software."
+    },
+    {
+      "stt": 364,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Khó",
+      "question": "Một người dùng cá nhân mua một máy tính để bàn để sử dụng tại nhà cho các công việc như duyệt web, email và giải trí. Người dùng này thuộc loại nào?",
+      "correctAnswer": "Home user",
+      "wrongAnswers": [
+        "Small office/home office (SOHO) user",
+        "Mobile user",
+        "Power user"
+      ],
+      "pinpoint": "Kiến thức chung suy luận từ bối cảnh của tài liệu."
+    },
+    {
+      "stt": 375,
+      "chapter": "Chương 1",
+      "chapterKey": "ch1",
+      "session": "Chương 1",
+      "difficulty": "Dễ",
+      "question": "Một người sử dụng máy tính hoặc thiết bị di động khi đang di chuyển từ nơi này sang nơi khác được gọi là gì?",
+      "correctAnswer": "Mobile user",
+      "wrongAnswers": [
+        "Power user",
+        "Home user",
+        "SOHO user"
+      ],
+      "pinpoint": "Kiến thức chung suy luận từ bối cảnh tài liệu."
+    }
+  ]
+}

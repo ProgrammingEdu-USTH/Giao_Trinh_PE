@@ -1,0 +1,207 @@
+{
+  "id": "ch5/03-giao-thuc-mang",
+  "chapter": "ch5",
+  "chapterTitle": "Chương 5: Truyền thông và Mạng",
+  "lessonNumber": 3,
+  "title": "Tiêu chuẩn và giao thức truyền tin",
+  "subtitle": "TCP/IP, Ethernet, Token Ring, Wi-Fi, WiMAX, IrDA và WAP",
+  "estimatedMinutes": 6,
+  "coveredStts": [53, 102, 155, 194, 236, 237, 291, 335],
+  "questionsSource": "content/questions-ch5.json",
+  "nextLessonId": "ch5/04-truy-cap-va-duong-truyen",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "BÀI 3/4",
+      "title": "Làm sao hàng tỷ máy không nói chồng lên nhau?",
+      "body": "Khi tải một bức ảnh qua Internet, dữ liệu được cắt thành nhiều gói nhỏ đi theo nhiều hướng rồi ghép lại. Bộ quy tắc điều phối đó là tiêu chuẩn truyền thông."
+    },
+    {
+      "id": "concept-tcpip",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Chia gói và định tuyến bằng TCP/IP",
+      "rigId": "ch5-packet-rig",
+      "body": "TCP/IP quy định cách cắt thông điệp thành gói nhỏ, gắn địa chỉ rồi dẫn đường qua Internet tới đúng máy nhận.",
+      "termReveal": {
+        "label": "Bộ giao thức Internet",
+        "term": "TCP/IP",
+        "note": "Tiêu chuẩn chia nhỏ thông điệp và định tuyến dữ liệu qua Internet."
+      },
+      "optionalDeepDive": {
+        "title": "Ethernet và Token Ring khác nhau ở lượt nói",
+        "body": "Trong Ethernet, không có máy trung tâm điều phối; mỗi nút tự canh lúc đường truyền trống để gửi. Trong Token Ring, máy nào giữ thẻ token mới được truyền."
+      }
+    },
+    {
+      "id": "sort-standards",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Giao thức chia gói hay chuẩn không dây?",
+      "instruction": "Chạm từng tiêu chuẩn rồi đưa về đúng nhóm.",
+      "columns": [
+        { "id": "core", "label": "Chia gói và Mạng dây" },
+        { "id": "wireless", "label": "Không dây và Di động" }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "TCP/IP (chia nhỏ và định tuyến gói Internet)",
+          "colId": "core",
+          "feedback": "Đúng. TCP/IP là bộ giao thức nền tảng của Internet."
+        },
+        {
+          "id": "i2",
+          "label": "Ethernet (mỗi nút tự quyết định khi nào truyền)",
+          "colId": "core",
+          "feedback": "Đúng. Ethernet không dùng máy chủ trung tâm kiểm soát lượt truyền."
+        },
+        {
+          "id": "i3",
+          "label": "Token Ring (dùng thẻ token cấp quyền truyền)",
+          "colId": "core",
+          "feedback": "Đúng. Máy nào nắm token mới được gửi dữ liệu lên vòng."
+        },
+        {
+          "id": "i4",
+          "label": "Wi-Fi / 802.11 (mạng không dây phổ biến)",
+          "colId": "wireless",
+          "feedback": "Đúng. 802.11 là tên kỹ thuật của chuẩn Wi-Fi."
+        },
+        {
+          "id": "i5",
+          "label": "WiMAX / 802.16 (không dây vùng rộng)",
+          "colId": "wireless",
+          "feedback": "Đúng. WiMAX phủ sóng diện rộng hơn nhiều so với Wi-Fi."
+        },
+        {
+          "id": "i6",
+          "label": "IrDA (sóng ánh sáng hồng ngoại) và WAP (di động)",
+          "colId": "wireless",
+          "feedback": "Đúng. IrDA dùng tia hồng ngoại; WAP hiển thị dịch vụ Internet trên điện thoại."
+        }
+      ]
+    },
+    {
+      "id": "predict-hotspots",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Ba công nghệ điểm truy cập không dây",
+      "prompt": "Giáo trình liệt kê bộ 3 công nghệ hot spot không dây nào?",
+      "options": [
+        {
+          "id": "a",
+          "label": "LAN, WAN và MAN",
+          "feedback": "Sai. Đây là phân loại mạng theo quy mô địa lý."
+        },
+        {
+          "id": "b",
+          "label": "Wi-Fi, WiMAX và Bluetooth",
+          "feedback": "Đúng. Cả ba đều là công nghệ điểm truy cập không dây (hot spot technologies)."
+        },
+        {
+          "id": "c",
+          "label": "TCP/IP, HTTP và FTP",
+          "feedback": "Sai. Đây là các giao thức truyền tin và ứng dụng trên Internet."
+        }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "flip-protocols",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT NHANH",
+      "title": "4 chuẩn dễ lẫn mã số",
+      "instruction": "Chạm từng thẻ để lật xem câu trả lời.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "802.11 khác gì 802.16?",
+          "back": "802.11 là Wi-Fi cho phạm vi hẹp; 802.16 là WiMAX cho vùng rộng (wide area)."
+        },
+        {
+          "id": "c2",
+          "front": "Thẻ token trong Token Ring làm gì?",
+          "back": "Cấp quyền cho đúng một máy tính cụ thể được phép truyền dữ liệu tại một thời điểm."
+        },
+        {
+          "id": "c3",
+          "front": "IrDA truyền bằng sóng nào?",
+          "back": "Dùng sóng ánh sáng hồng ngoại (infrared light waves), cần đường nhìn thẳng."
+        },
+        {
+          "id": "c4",
+          "front": "WAP dùng cho mục đích gì?",
+          "back": "Wireless Application Protocol quy định cách thiết bị di động hiển thị nội dung Internet."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT 3/4",
+      "title": "Cốt lõi Bài 3",
+      "keyIdea": "TCP/IP định tuyến gói tin Internet; Ethernet và Token Ring chia lượt trên mạng cục bộ; 802.11, 802.16, IrDA và WAP lo kết nối không dây.",
+      "mantra": "Chia gói TCP/IP, nhớ mã 802.",
+      "points": [
+        "TCP/IP chia nhỏ và định tuyến gói tin; Ethernet tự canh đường; Token Ring dùng thẻ token.",
+        "Wi-Fi là 802.11; WiMAX là 802.16 vùng rộng; 3 công nghệ hot spot gồm Wi-Fi, WiMAX, Bluetooth.",
+        "IrDA dùng ánh sáng hồng ngoại; WAP hiển thị dịch vụ Internet trên thiết bị di động."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 5",
+      "title": "8 câu ngân hàng Bài 3",
+      "questionStts": [53, 155, 236, 102, 194, 335, 291, 237],
+      "customExplanations": {
+        "53": {
+          "whyRight": "TCP/IP là bộ giao thức chuẩn quy định cách chia nhỏ và định tuyến thông điệp trên Internet.",
+          "distractors": "HTTP tải trang web; FTP truyền tệp; Ethernet là chuẩn mạng cục bộ."
+        },
+        "102": {
+          "whyRight": "Chuẩn mạng không dây 802.11 có tên thương mại phổ biến là Wi-Fi.",
+          "distractors": "WiMAX là 802.16; Bluetooth tầm rất ngắn; Ethernet chủ yếu dùng cáp."
+        },
+        "155": {
+          "whyRight": "Trong Ethernet không có máy trung tâm điều phối; mỗi nút tự quyết định lúc truyền.",
+          "distractors": "Truyền theo vòng có thứ tự là Token Ring; Ethernet không bắt buộc mã hóa mọi gói."
+        },
+        "194": {
+          "whyRight": "WiMAX (802.16) được thiết kế cho truyền thông không dây trên khu vực rộng lớn.",
+          "distractors": "Tầm rất ngắn là Bluetooth; cục bộ trong nhà là Wi-Fi; hồng ngoại là IrDA."
+        },
+        "236": {
+          "whyRight": "Token trong Token Ring đóng vai trò thẻ cấp quyền để một máy tính được truyền dữ liệu.",
+          "distractors": "Token không dùng để mã hóa, gán địa chỉ hay làm bộ nhớ đệm."
+        },
+        "237": {
+          "whyRight": "WAP (Wireless Application Protocol) quy định cách điện thoại hiển thị nội dung dịch vụ Internet.",
+          "distractors": "HTTP dành cho web chuẩn; TCP/IP định tuyến gói; FTP truyền tệp."
+        },
+        "291": {
+          "whyRight": "Chuẩn IrDA sử dụng sóng ánh sáng hồng ngoại để truyền dữ liệu không dây tầm gần.",
+          "distractors": "Wi-Fi và Bluetooth dùng sóng radio, không phải sóng hồng ngoại hay âm thanh."
+        },
+        "335": {
+          "whyRight": "Ba công nghệ điểm truy cập không dây trong sách là Wi-Fi, WiMAX và Bluetooth.",
+          "distractors": "LAN/WAN/MAN là quy mô mạng; TCP/IP là giao thức; SMS/MMS là tin nhắn."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 chuẩn truyền tin",
+      "instruction": "Chạm chuẩn rồi chạm đúng đặc điểm.",
+      "pairs": [
+        { "id": "p1", "term": "TCP/IP", "meaning": "Chia nhỏ và định tuyến gói tin Internet" },
+        { "id": "p2", "term": "WiMAX (802.16)", "meaning": "Truyền không dây trên khu vực rộng lớn" },
+        { "id": "p3", "term": "IrDA", "meaning": "Truyền không dây bằng ánh sáng hồng ngoại" }
+      ]
+    }
+  ]
+}

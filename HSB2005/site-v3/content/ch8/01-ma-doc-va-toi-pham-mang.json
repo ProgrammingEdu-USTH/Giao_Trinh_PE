@@ -1,0 +1,186 @@
+{
+  "id": "ch8/01-ma-doc-va-toi-pham-mang",
+  "chapter": "ch8",
+  "chapterTitle": "Chương 8: Bảo mật và Đạo đức số",
+  "lessonNumber": 1,
+  "title": "Mã độc và tội phạm mạng",
+  "subtitle": "Virus, worm, rootkit, back door, adware, cracker và antivirus",
+  "estimatedMinutes": 6,
+  "coveredStts": [28, 29, 30, 58, 70, 115, 162, 186, 197, 242, 243, 294, 360],
+  "questionsSource": "content/questions-ch8.json",
+  "nextLessonId": "ch8/02-tan-cong-mang-va-tuong-lua",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 8 · BÀI 1/4",
+      "title": "Tải phần mềm lậu và chiếc laptop bỗng chậm hẳn",
+      "body": "Bất kỳ sự kiện hay hành động nào làm mất hoặc hỏng phần cứng, phần mềm và dữ liệu đều là rủi ro an ninh máy tính (computer security risk)."
+    },
+    {
+      "id": "concept-malware",
+      "type": "concept",
+      "badge": "MÔ HÌNH TƯƠNG TÁC",
+      "title": "Virus, Worm, Rootkit và Cửa hậu hoạt động ra sao?",
+      "rigId": "ch8-malware-rig",
+      "body": "Virus cần tệp chủ để lây và tự sửa cách máy chạy. Sâu (worm) tự nhân bản qua mạng không cần tệp chủ. Rootkit ẩn sâu để kẻ lạ kiểm soát máy từ xa.",
+      "termReveal": {
+        "label": "Cửa hậu và quảng cáo rác",
+        "term": "Back door, Adware & Spyware",
+        "note": "Back door vượt qua lớp bảo mật; máy chậm kèm nhiều quảng cáo bật lên thường do Adware và Spyware."
+      },
+      "optionalDeepDive": {
+        "title": "Antivirus nhận diện mã độc bằng gì?",
+        "body": "Phần mềm chống virus (antivirus) tìm và gỡ virus nhờ chữ ký virus (virus signature), là mẫu mã đặc trưng đã biết. Bạn cần cập nhật thường xuyên để có định nghĩa virus mới."
+      }
+    },
+    {
+      "id": "flip-attackers",
+      "type": "flip-cards",
+      "badge": "NHẬN DIỆN ĐỐI TƯỢNG",
+      "title": "Phân biệt 3 kiểu tội phạm mạng hay thi",
+      "instruction": "Chạm từng thẻ để phân biệt động cơ và trình độ kỹ thuật.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Cracker",
+          "back": "Xâm nhập máy tính hoặc mạng bất hợp pháp với ý định phá hủy dữ liệu hoặc gây hại."
+        },
+        {
+          "id": "c2",
+          "front": "Script kiddie",
+          "back": "Có cùng ý định phá hoại như cracker nhưng thiếu kỹ năng kỹ thuật, chỉ chạy công cụ có sẵn."
+        },
+        {
+          "id": "c3",
+          "front": "Cyberterrorist (Kẻ khủng bố mạng)",
+          "back": "Dùng Internet hoặc mạng máy tính để phá hoại hệ thống vì mục đích chính trị."
+        }
+      ]
+    },
+    {
+      "id": "sort-threats",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Tách rõ mã độc và kẻ tấn công",
+      "instruction": "Đưa từng khái niệm về đúng nhóm bản chất của nó.",
+      "columns": [
+        { "id": "malware", "label": "Mã độc / Lỗ hổng" },
+        { "id": "actor", "label": "Kẻ tấn công" }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Worm (tự lây qua mạng không cần tệp chủ)",
+          "colId": "malware",
+          "feedback": "Đúng. Worm tự sao chép độc lập qua mạng, khác với virus cần tệp chủ."
+        },
+        {
+          "id": "i2",
+          "label": "Rootkit (ẩn mình cho kẻ lạ kiểm soát từ xa)",
+          "colId": "malware",
+          "feedback": "Đúng. Rootkit giấu dấu vết để kẻ tấn công nắm toàn quyền điều khiển máy."
+        },
+        {
+          "id": "i3",
+          "label": "Cracker (truy cập trái phép để phá dữ liệu)",
+          "colId": "actor",
+          "feedback": "Đúng. Cracker là người cố ý xâm nhập để phá hoại hoặc thực hiện hành vi xấu."
+        },
+        {
+          "id": "i4",
+          "label": "Script kiddie (muốn phá nhưng thiếu kỹ năng)",
+          "colId": "actor",
+          "feedback": "Đúng. Script kiddie mang ý định giống cracker nhưng không có kiến thức chuyên sâu."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TÓM TẮT BÀI 1",
+      "title": "3 điểm chốt về mã độc và phòng vệ",
+      "keyIdea": "Hiểu đúng cơ chế lây lan của từng mã độc giúp chọn đúng công cụ phòng chống.",
+      "mantra": "Virus bám tệp chủ, Worm tự lây mạng, Antivirus sống nhờ chữ ký mới.",
+      "points": [
+        "Virus cần tệp chủ; Worm tự lây qua mạng; Rootkit ẩn chiếm quyền; Back door vượt lớp bảo vệ.",
+        "Máy chạy chậm và bật nhiều cửa sổ quảng cáo là dấu hiệu của Adware và có thể kèm Spyware.",
+        "Antivirus đối chiếu virus signature để diệt mã độc nên cần cập nhật định nghĩa thường xuyên."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · 13 CÂU CHƯƠNG 8",
+      "title": "Chốt kiến thức mã độc và tội phạm mạng",
+      "questionStts": [28, 29, 30, 58, 70, 115, 162, 186, 197, 242, 243, 294, 360],
+      "customExplanations": {
+        "28": {
+          "whyRight": "Rủi ro an ninh máy tính gồm mọi sự kiện gây mất mát, hư hỏng thiết bị hay dữ liệu.",
+          "distractors": "Tội phạm mạng, mã độc và lỗi hệ thống chỉ là các nhóm nguyên nhân con."
+        },
+        "29": {
+          "whyRight": "Virus là chương trình gây hại âm thầm thay đổi cách máy tính hoạt động.",
+          "distractors": "Worm tự lây mạng, Trojan giả danh phần mềm sạch, Spyware thu thập dữ liệu ngầm."
+        },
+        "30": {
+          "whyRight": "Antivirus xác định và loại bỏ virus trong bộ nhớ cũng như ổ lưu trữ.",
+          "distractors": "Tường lửa chặn lưu lượng mạng; bộ lọc và chặn pop-up không diệt virus."
+        },
+        "58": {
+          "whyRight": "Worm tự sao chép và lan truyền qua mạng mà không cần bám vào tệp chủ.",
+          "distractors": "Giả danh là Trojan, theo dõi là Spyware, đòi tiền chuộc là Ransomware."
+        },
+        "70": {
+          "whyRight": "Máy chậm bất thường kèm quảng cáo tự bật là dấu hiệu của Adware và Spyware.",
+          "distractors": "Virus, Rootkit hay Ransomware không đặc trưng bằng quảng cáo bật liên tục."
+        },
+        "115": {
+          "whyRight": "Cracker xâm nhập bất hợp pháp với ý định phá hủy dữ liệu hoặc gây hại.",
+          "distractors": "Script kiddie thiếu kỹ năng; cyberterrorist hành động vì động cơ chính trị."
+        },
+        "162": {
+          "whyRight": "Cyberterrorist dùng mạng máy tính phá hoại hệ thống vì lý do chính trị.",
+          "distractors": "Cracker phá hoại chung, còn cyberextortionist đe dọa nhằm tống tiền."
+        },
+        "186": {
+          "whyRight": "Back door là chương trình hoặc chỉ thị giúp bỏ qua các kiểm soát bảo mật.",
+          "distractors": "Rootkit ẩn mình chiếm quyền từ xa; firewall và password là cơ chế bảo vệ."
+        },
+        "197": {
+          "whyRight": "Rootkit ẩn sâu trong hệ thống để kẻ tấn công kiểm soát hoàn toàn từ xa.",
+          "distractors": "Trojan đội lốt ứng dụng, worm tự lây lan, spyware chủ yếu theo dõi lén."
+        },
+        "242": {
+          "whyRight": "Script kiddie có ý định giống cracker nhưng thiếu kỹ năng và kiến thức kỹ thuật.",
+          "distractors": "Hacker có kỹ thuật cao, cyberterrorist gắn với mục tiêu chính trị."
+        },
+        "243": {
+          "whyRight": "Virus signature là mẫu mã virus cụ thể đã biết dùng để nhận diện.",
+          "distractors": "Các cụm còn lại không phải tên chuẩn cho mẫu nhận diện mã virus."
+        },
+        "294": {
+          "whyRight": "Cập nhật antivirus nạp định nghĩa virus mới để phát hiện các mối đe dọa mới.",
+          "distractors": "Mục tiêu chính không phải tăng tốc quét, giảm dung lượng hay sửa giao diện."
+        },
+        "360": {
+          "whyRight": "Virus cần tệp chủ để lây lan, còn worm tự nhân bản độc lập qua mạng.",
+          "distractors": "Cả hai đều lây qua nhiều đường và khác nhau rõ ở yêu cầu tệp chủ."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Nối đúng 4 thuật ngữ bảo mật",
+      "instruction": "Chạm thuật ngữ bên trái rồi chọn định nghĩa đúng bên phải.",
+      "pairs": [
+        { "id": "p1", "term": "Worm", "meaning": "Tự sao chép qua mạng không cần tệp chủ" },
+        { "id": "p2", "term": "Rootkit", "meaning": "Ẩn trong máy cho phép điều khiển toàn phần từ xa" },
+        { "id": "p3", "term": "Back door", "meaning": "Cho phép vượt qua các lớp kiểm soát bảo mật" },
+        { "id": "p4", "term": "Virus signature", "meaning": "Mẫu mã virus đã biết giúp antivirus nhận diện" }
+      ]
+    }
+  ]
+}

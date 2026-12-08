@@ -1,0 +1,476 @@
+{
+  "meta": {
+    "source": "416-cau-hoi-cntt.xlsx",
+    "chapter": "Chương 9",
+    "chapterKey": "ch9",
+    "total": 31,
+    "generatedAt": "2026-12-08"
+  },
+  "questions": [
+    {
+      "stt": 36,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Dễ",
+      "question": "Một tập hợp dữ liệu được tổ chức theo cách cho phép truy cập, truy xuất và sử dụng dữ liệu đó được gọi là gì?",
+      "correctAnswer": "Cơ sở dữ liệu (Database)",
+      "wrongAnswers": [
+        "Bảng tính (Spreadsheet)",
+        "Tài liệu (Document)",
+        "Hệ thống tệp (File system)"
+      ],
+      "pinpoint": "Trang 74: Định nghĩa về Databases, Data, and Information."
+    },
+    {
+      "stt": 37,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Dễ",
+      "question": "Trong hệ thống phân cấp dữ liệu, cấp độ nhỏ nhất sau bit có thể biểu diễn một ký tự là gì?",
+      "correctAnswer": "Byte",
+      "wrongAnswers": [
+        "Trường (Field)",
+        "Bản ghi (Record)",
+        "Tệp (File)"
+      ],
+      "pinpoint": "Trang 75: The Hierarchy of Data."
+    },
+    {
+      "stt": 38,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Dễ",
+      "question": "Một trường (field) xác định duy nhất mỗi bản ghi (record) trong một tệp được gọi là gì?",
+      "correctAnswer": "Khóa chính (Primary key)",
+      "wrongAnswers": [
+        "Khóa ngoại (Foreign key)",
+        "Chỉ mục (Index)",
+        "Trường phụ (Secondary field)"
+      ],
+      "pinpoint": "Trang 76: File Processing versus Databases."
+    },
+    {
+      "stt": 39,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Dễ",
+      "question": "Quá trình so sánh dữ liệu với một tập hợp các quy tắc hoặc giá trị để xem dữ liệu có chính xác hay không được gọi là gì?",
+      "correctAnswer": "Xác thực (Validation)",
+      "wrongAnswers": [
+        "Xác minh (Verification)",
+        "Chuẩn hóa (Normalization)",
+        "Sắp xếp (Sorting)"
+      ],
+      "pinpoint": "Trang 76: Validating Data."
+    },
+    {
+      "stt": 62,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Trung bình",
+      "question": "Trong cơ sở dữ liệu, một 'bản ghi' (record) là gì?",
+      "correctAnswer": "Một tập hợp các trường (field) liên quan đến một đối tượng cụ thể.",
+      "wrongAnswers": [
+        "Một ký tự đơn lẻ như chữ cái hoặc số.",
+        "Một cột trong một bảng.",
+        "Toàn bộ cơ sở dữ liệu."
+      ],
+      "pinpoint": "Trang 75: The Hierarchy of Data."
+    },
+    {
+      "stt": 63,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Trung bình",
+      "question": "Loại kiểm tra xác thực (validation check) nào đảm bảo rằng người dùng chỉ nhập các ký tự chữ cái vào một trường?",
+      "correctAnswer": "Kiểm tra chữ cái (Alphabetic check)",
+      "wrongAnswers": [
+        "Kiểm tra số (Numeric check)",
+        "Kiểm tra phạm vi (Range check)",
+        "Kiểm tra tính đầy đủ (Completeness check)"
+      ],
+      "pinpoint": "Trang 76: Validating Data."
+    },
+    {
+      "stt": 71,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Khó",
+      "question": "Một tổ chức muốn đảm bảo rằng một trường ID nhân viên, ví dụ 'NV-1234', được nhập đúng định dạng. Họ nên sử dụng loại kiểm tra xác thực (validation check) nào?",
+      "correctAnswer": "Kiểm tra tính nhất quán (Consistency check) hoặc theo mẫu (Pattern check)",
+      "wrongAnswers": [
+        "Kiểm tra phạm vi (Range check)",
+        "Kiểm tra số (Numeric check)",
+        "Kiểm tra tính đầy đủ (Completeness check)"
+      ],
+      "pinpoint": "Trang 76: Các loại Validation check, yêu cầu suy luận áp dụng."
+    },
+    {
+      "stt": 123,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Dễ",
+      "question": "Chất lượng của dữ liệu trong cơ sở dữ liệu được gọi là gì?",
+      "correctAnswer": "Data integrity (Toàn vẹn dữ liệu)",
+      "wrongAnswers": [
+        "Data accuracy",
+        "Data validity",
+        "Data security"
+      ],
+      "pinpoint": "Trang 74: Data Integrity."
+    },
+    {
+      "stt": 124,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Trung bình",
+      "question": "Trong cơ sở dữ liệu quan hệ, dữ liệu được lưu trữ trong các cấu trúc nào?",
+      "correctAnswer": "Các bảng bao gồm các hàng và cột.",
+      "wrongAnswers": [
+        "Các tệp văn bản đơn giản.",
+        "Các tài liệu phân cấp.",
+        "Các đối tượng được liên kết."
+      ],
+      "pinpoint": "Trang 77: Relational Databases."
+    },
+    {
+      "stt": 125,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Dễ",
+      "question": "Người nào chịu trách nhiệm thiết kế, triển khai và bảo trì cơ sở dữ liệu?",
+      "correctAnswer": "Database Administrator (DBA)",
+      "wrongAnswers": [
+        "Database Analyst (DA)",
+        "Programmer",
+        "System Analyst"
+      ],
+      "pinpoint": "Trang 77: Vai trò của DBA và DA."
+    },
+    {
+      "stt": 168,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Dễ",
+      "question": "Phần mềm thường được gọi là Hệ thống quản lý cơ sở dữ liệu (DBMS) được sử dụng để làm gì?",
+      "correctAnswer": "Tạo, thêm, sửa đổi, xóa và truy xuất dữ liệu trong cơ sở dữ liệu.",
+      "wrongAnswers": [
+        "Tạo bảng tính và biểu đồ.",
+        "Thiết kế trang web.",
+        "Bảo vệ máy tính khỏi virus."
+      ],
+      "pinpoint": "Trang 74: Database software (DBMS)."
+    },
+    {
+      "stt": 169,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Trung bình",
+      "question": "Loại kiểm tra xác thực nào xác minh rằng một số nằm trong một phạm vi cụ thể?",
+      "correctAnswer": "Range check",
+      "wrongAnswers": [
+        "Numeric check",
+        "Completeness check",
+        "Consistency check"
+      ],
+      "pinpoint": "Trang 76: Validating Data."
+    },
+    {
+      "stt": 170,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Dễ",
+      "question": "Một ngôn ngữ bao gồm các câu lệnh đơn giản, giống tiếng Anh cho phép người dùng chỉ định dữ liệu để hiển thị, in hoặc lưu trữ là gì?",
+      "correctAnswer": "Query language (Ngôn ngữ truy vấn)",
+      "wrongAnswers": [
+        "Programming language",
+        "Markup language",
+        "Scripting language"
+      ],
+      "pinpoint": "Trang 77: File Retrieval and Maintenance."
+    },
+    {
+      "stt": 187,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Trung bình",
+      "question": "Trong cơ sở dữ liệu, một 'cột' trong một bảng được gọi là gì?",
+      "correctAnswer": "Field (Trường)",
+      "wrongAnswers": [
+        "Record (Bản ghi)",
+        "File (Tệp)",
+        "Character (Ký tự)"
+      ],
+      "pinpoint": "Trang 75: The Hierarchy of Data."
+    },
+    {
+      "stt": 198,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Khó",
+      "question": "Nếu một trường trong cơ sở dữ liệu yêu cầu phải chứa dữ liệu và không thể để trống, nó nên được thiết lập với quy tắc xác thực nào?",
+      "correctAnswer": "Completeness check (Kiểm tra tính đầy đủ)",
+      "wrongAnswers": [
+        "Range check",
+        "Consistency check",
+        "Alphabetic check"
+      ],
+      "pinpoint": "Trang 76: Validating Data."
+    },
+    {
+      "stt": 209,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Dễ",
+      "question": "Một công cụ có giao diện đồ họa giúp người dùng truy xuất dữ liệu mà không cần viết các câu lệnh phức tạp được gọi là gì?",
+      "correctAnswer": "Query by example (QBE)",
+      "wrongAnswers": [
+        "Report generator",
+        "Form",
+        "SQL"
+      ],
+      "pinpoint": "Trang 77: File Retrieval and Maintenance."
+    },
+    {
+      "stt": 220,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Trung bình",
+      "question": "Một 'row' trong một bảng cơ sở dữ liệu quan hệ được gọi là gì?",
+      "correctAnswer": "Record (Bản ghi)",
+      "wrongAnswers": [
+        "Field (Trường)",
+        "Table (Bảng)",
+        "Character (Ký tự)"
+      ],
+      "pinpoint": "Trang 77: Relational Databases."
+    },
+    {
+      "stt": 248,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Trung bình",
+      "question": "Chất lượng nào của thông tin có giá trị cho rằng thông tin có thể được chứng minh là đúng hoặc sai?",
+      "correctAnswer": "Verifiable (Có thể kiểm chứng)",
+      "wrongAnswers": [
+        "Accurate (Chính xác)",
+        "Timely (Kịp thời)",
+        "Organized (Có tổ chức)"
+      ],
+      "pinpoint": "Trang 75: Qualities of Valuable Information."
+    },
+    {
+      "stt": 249,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Khó",
+      "question": "Trong hệ thống xử lý tệp (file processing system), mỗi bộ phận có bộ tệp riêng, dẫn đến vấn đề gì?",
+      "correctAnswer": "Data redundancy (Dư thừa dữ liệu) và Isolated data (Dữ liệu bị cô lập).",
+      "wrongAnswers": [
+        "Data security (An toàn dữ liệu) tốt hơn.",
+        "Data integrity (Toàn vẹn dữ liệu) cao hơn.",
+        "Tốc độ truy cập dữ liệu nhanh hơn."
+      ],
+      "pinpoint": "Trang 76: File Processing versus Databases."
+    },
+    {
+      "stt": 262,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Khó",
+      "question": "Một công ty muốn đảm bảo rằng ngày giao hàng không thể sớm hơn ngày đặt hàng. Họ nên sử dụng loại kiểm tra xác thực nào?",
+      "correctAnswer": "Consistency check (Kiểm tra tính nhất quán)",
+      "wrongAnswers": [
+        "Range check",
+        "Completeness check",
+        "Check digit"
+      ],
+      "pinpoint": "Trang 76: Validating Data."
+    },
+    {
+      "stt": 273,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Khó",
+      "question": "Một số (hoặc ký tự) được thêm vào một giá trị khóa chính để giúp phát hiện lỗi nhập liệu được gọi là gì?",
+      "correctAnswer": "Check digit (Số kiểm tra)",
+      "wrongAnswers": [
+        "Primary key",
+        "Index",
+        "Validation rule"
+      ],
+      "pinpoint": "Trang 76: Validating Data - Check digit."
+    },
+    {
+      "stt": 284,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Khó",
+      "question": "Một nhà phân tích cơ sở dữ liệu (DA) và một quản trị viên cơ sở dữ liệu (DBA) khác nhau ở điểm nào?",
+      "correctAnswer": "DA tập trung vào ý nghĩa và vị trí của dữ liệu, trong khi DBA tập trung vào các khía cạnh kỹ thuật hơn của việc quản lý cơ sở dữ liệu.",
+      "wrongAnswers": [
+        "DA viết mã, DBA thiết kế.",
+        "DBA là cấp trên của DA.",
+        "Không có sự khác biệt nào."
+      ],
+      "pinpoint": "Trang 77: Vai trò của DA và DBA."
+    },
+    {
+      "stt": 295,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Dễ",
+      "question": "Các thủ tục giữ cho dữ liệu hiện tại, chẳng hạn như thêm, sửa đổi và xóa bản ghi, được gọi là gì?",
+      "correctAnswer": "File maintenance (Bảo trì tệp)",
+      "wrongAnswers": [
+        "File validation (Xác thực tệp)",
+        "File retrieval (Truy xuất tệp)",
+        "File security (Bảo mật tệp)"
+      ],
+      "pinpoint": "Trang 75: Maintaining Data."
+    },
+    {
+      "stt": 306,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Trung bình",
+      "question": "Một công cụ cho phép người dùng thiết kế một báo cáo trên màn hình, truy xuất dữ liệu và sau đó hiển thị hoặc in báo cáo được gọi là gì?",
+      "correctAnswer": "Report generator (Trình tạo báo cáo)",
+      "wrongAnswers": [
+        "Query language",
+        "Form",
+        "Data model"
+      ],
+      "pinpoint": "Trang 77: File Retrieval and Maintenance."
+    },
+    {
+      "stt": 317,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Khó",
+      "question": "Chất lượng nào của thông tin có giá trị cho rằng thông tin phải phù hợp với nhu cầu và yêu cầu của người ra quyết định?",
+      "correctAnswer": "Organized (Có tổ chức) hoặc Useful (Hữu ích)",
+      "wrongAnswers": [
+        "Accurate (Chính xác)",
+        "Verifiable (Có thể kiểm chứng)",
+        "Timely (Kịp thời)"
+      ],
+      "pinpoint": "Trang 75: Qualities of Valuable Information."
+    },
+    {
+      "stt": 328,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Trung bình",
+      "question": "Khi một cơ sở dữ liệu bị hỏng do lỗi phần cứng hoặc lỗi của con người, quy trình nào được sử dụng để khôi phục nó?",
+      "correctAnswer": "Backup and Recovery",
+      "wrongAnswers": [
+        "Validation",
+        "Data Redundancy",
+        "File Maintenance"
+      ],
+      "pinpoint": "Trang 77: Data Security - Backup and Recovery."
+    },
+    {
+      "stt": 339,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Khó",
+      "question": "Một công ty muốn đảm bảo rằng mã bưu chính nhập vào phải có định dạng 5 chữ số. Loại xác thực nào là phù hợp nhất?",
+      "correctAnswer": "Kiểm tra định dạng/mẫu (Format/Pattern check, một dạng của consistency check)",
+      "wrongAnswers": [
+        "Range check",
+        "Completeness check",
+        "Alphabetic check"
+      ],
+      "pinpoint": "Trang 76: Consistency check."
+    },
+    {
+      "stt": 350,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Trung bình",
+      "question": "Chất lượng nào của thông tin có giá trị cho rằng thông tin phải có sẵn khi người ra quyết định cần nó?",
+      "correctAnswer": "Accessible (Có thể truy cập)",
+      "wrongAnswers": [
+        "Timely (Kịp thời)",
+        "Verifiable (Có thể kiểm chứng)",
+        "Cost-effective (Hiệu quả về chi phí)"
+      ],
+      "pinpoint": "Trang 75: Qualities of Valuable Information."
+    },
+    {
+      "stt": 361,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Dễ",
+      "question": "Chất lượng nào của thông tin có giá trị cho rằng thông tin phải không có lỗi?",
+      "correctAnswer": "Accurate (Chính xác)",
+      "wrongAnswers": [
+        "Verifiable",
+        "Timely",
+        "Organized"
+      ],
+      "pinpoint": "Trang 75: Qualities of Valuable Information."
+    },
+    {
+      "stt": 372,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Khó",
+      "question": "Tại sao phương pháp tiếp cận cơ sở dữ liệu (database approach) lại tốt hơn hệ thống xử lý tệp (file processing system)?",
+      "correctAnswer": "Vì nó giảm thiểu sự dư thừa dữ liệu và cho phép nhiều chương trình và người dùng chia sẻ dữ liệu.",
+      "wrongAnswers": [
+        "Vì nó rẻ hơn để triển khai.",
+        "Vì nó không yêu cầu sao lưu.",
+        "Vì nó bảo mật hơn một cách tuyệt đối."
+      ],
+      "pinpoint": "Trang 76: File Processing versus Databases."
+    },
+    {
+      "stt": 383,
+      "chapter": "Chương 9",
+      "chapterKey": "ch9",
+      "session": "Chương 9",
+      "difficulty": "Khó",
+      "question": "Một người dùng nhập tuổi là '200' vào một trường. Loại kiểm tra xác thực nào sẽ phát hiện lỗi này?",
+      "correctAnswer": "Range check (Kiểm tra phạm vi)",
+      "wrongAnswers": [
+        "Completeness check",
+        "Alphabetic check",
+        "Consistency check"
+      ],
+      "pinpoint": "Trang 76: Validating Data."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Tổng quan CNTT (HSB2005) — Khóa học tương tác 12 chương</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F7A4D'/%3E%3Cpolygon points='16,6 26,11.5 16,17 6,11.5' fill='%2338C97E'/%3E%3Cpolygon points='6,11.5 16,17 16,26 6,20.5' fill='%23FFFFFF' fill-opacity='.85'/%3E%3Cpolygon points='26,11.5 16,17 16,26 26,20.5' fill='%23FFFFFF' fill-opacity='.55'/%3E%3C/svg%3E">
+  <meta name="description" content="Khóa học tương tác Tổng quan CNTT (HSB2005) trọn bộ 12 nhóm chương và 416 câu hỏi ngân hàng với mô hình isometric.">
+  <script>
+    (function(){try{var t=localStorage.getItem('hsb2005.v3.theme')||'dark';document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark');}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();
+  </script>
+  <link rel="stylesheet" href="assets/styles.css?v=3">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-row">
+        <a href="index.html" class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <polygon points="12 2 21 7 12 12 3 7 12 2"/>
+              <polyline points="3 12 12 17 21 12"/>
+              <polyline points="3 17 12 22 21 17"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="brand-title">Tổng quan CNTT</h1>
+            <p class="brand-sub">HSB2005 · 12 nhóm · 416 câu</p>
+          </div>
+        </a>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Chuyển chế độ sáng tối">
+          <span id="theme-icon" aria-hidden="true"></span>
+          <span class="icon-btn-label" id="theme-label">Sáng</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="hero-block" aria-labelledby="hero-heading">
+        <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Trọn bộ 12 nhóm chương · 416 câu ngân hàng</span>
+        <h2 class="hero-title" id="hero-heading">Học nguyên lý bằng cỗ máy tương tác</h2>
+        <p class="hero-desc">Chạm trực tiếp lên mô hình 3D đẳng trắc, tự kiểm chứng nguyên lý rồi luyện ngay trên bộ 416 câu HSB2005.</p>
+        <div class="progress-block">
+          <div class="progress-meta">
+            <span id="progress-lessons-text">Tiến độ: <strong>0 bài</strong></span>
+            <span id="progress-accuracy-text">Đúng trên 416 câu: <strong>Chưa làm</strong></span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Tiến độ toàn khóa" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+        <div class="hero-cta-row">
+          <a href="practice.html" class="btn btn-primary" style="flex:1">Luyện thi 416 câu →</a>
+        </div>
+      </section>
+
+      <section class="review-strip" id="review-section" aria-labelledby="review-heading">
+        <div class="review-header">
+          <h2 class="section-title" id="review-heading">Ôn câu sai hôm nay</h2>
+          <span class="tag tag-locked" id="review-badge">0 câu</span>
+        </div>
+        <p class="muted-text" id="review-message">Chưa có câu sai đến hạn. Các câu làm nhầm sẽ tự lên lịch ôn sau 1, 3 và 7 ngày.</p>
+        <div id="review-actions"></div>
+        <div id="review-panel" class="review-panel" hidden></div>
+      </section>
+
+      <section aria-labelledby="chapters-heading">
+        <div class="section-head">
+          <h2 id="chapters-heading">12 nhóm chương</h2>
+          <span id="catalog-summary">Đang tải…</span>
+        </div>
+        <div class="ch-list" id="chapter-list">
+          <p class="muted-text">Đang tải danh mục chương…</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-note">HSB2005 · Dữ liệu tiến độ lưu trực tiếp trên thiết bị</footer>
+  </div>
+
+  <script src="assets/app.js?v=3" defer></script>
+</body>
+</html>

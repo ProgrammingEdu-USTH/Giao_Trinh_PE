@@ -1,0 +1,476 @@
+{
+  "meta": {
+    "source": "416-cau-hoi-cntt.xlsx",
+    "chapter": "Chương 3",
+    "chapterKey": "ch3",
+    "total": 31,
+    "generatedAt": "2026-12-08"
+  },
+  "questions": [
+    {
+      "stt": 12,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Dữ liệu và chỉ thị bất kỳ được nhập vào bộ nhớ của máy tính được gọi là gì?",
+      "correctAnswer": "Đầu vào (Input)",
+      "wrongAnswers": [
+        "Đầu ra (Output)",
+        "Lưu trữ (Storage)",
+        "Xử lý (Process)"
+      ],
+      "pinpoint": "Trang 21: Định nghĩa 'What Is Input?'."
+    },
+    {
+      "stt": 13,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Thiết bị đầu vào nào chứa các phím mà người dùng nhấn để nhập dữ liệu vào máy tính?",
+      "correctAnswer": "Bàn phím (Keyboard)",
+      "wrongAnswers": [
+        "Chuột (Mouse)",
+        "Máy quét (Scanner)",
+        "Màn hình cảm ứng (Touch screen)"
+      ],
+      "pinpoint": "Trang 21: Các loại thiết bị nhập liệu."
+    },
+    {
+      "stt": 14,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Dữ liệu đã được xử lý thành một dạng hữu ích được gọi là gì?",
+      "correctAnswer": "Thông tin (Information)",
+      "wrongAnswers": [
+        "Dữ liệu thô (Raw data)",
+        "Đầu vào (Input)",
+        "Chỉ thị (Instruction)"
+      ],
+      "pinpoint": "Trang 23: Định nghĩa 'What Is Output?'."
+    },
+    {
+      "stt": 15,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Thiết bị đầu ra nào tạo ra văn bản và đồ họa trên một phương tiện vật lý như giấy?",
+      "correctAnswer": "Máy in (Printer)",
+      "wrongAnswers": [
+        "Màn hình (Monitor)",
+        "Loa (Speakers)",
+        "Máy chiếu (Projector)"
+      ],
+      "pinpoint": "Trang 24: Các loại thiết bị đầu ra."
+    },
+    {
+      "stt": 50,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Thiết bị nào vừa có thể hoạt động như một thiết bị nhập, vừa như một thiết bị lưu trữ?",
+      "correctAnswer": "Ổ đĩa flash USB (USB flash drive)",
+      "wrongAnswers": [
+        "Máy in đa chức năng (Multifunction printer)",
+        "Màn hình (Monitor)",
+        "Bàn phím (Keyboard)"
+      ],
+      "pinpoint": "Trang 8: Storage Devices cũng có thể hoạt động như nguồn Input."
+    },
+    {
+      "stt": 88,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Thiết bị trỏ đứng yên có một quả bóng trên đỉnh hoặc bên cạnh được gọi là gì?",
+      "correctAnswer": "Trackball",
+      "wrongAnswers": [
+        "Touchpad",
+        "Pointing stick",
+        "Mouse"
+      ],
+      "pinpoint": "Trang 21: Các loại thiết bị trỏ."
+    },
+    {
+      "stt": 89,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Công nghệ nào sử dụng tín hiệu radio để giao tiếp với một thẻ được đặt trong hoặc gắn vào một đối tượng, động vật hoặc người?",
+      "correctAnswer": "RFID (Radio Frequency Identification)",
+      "wrongAnswers": [
+        "MICR (Magnetic-Ink Character Recognition)",
+        "OCR (Optical Character Recognition)",
+        "Bar Code"
+      ],
+      "pinpoint": "Trang 23: Định nghĩa về RFID Readers."
+    },
+    {
+      "stt": 90,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Một máy tính có khả năng xử lý hạn chế, cho phép người dùng gửi dữ liệu đến hoặc nhận thông tin từ một máy chủ, được gọi là gì?",
+      "correctAnswer": "Terminal",
+      "wrongAnswers": [
+        "Thin client",
+        "Workstation",
+        "Server"
+      ],
+      "pinpoint": "Trang 23: Định nghĩa về Terminal."
+    },
+    {
+      "stt": 146,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Loại thiết bị đầu vào nào nhạy cảm với áp suất và chuyển động, thường thấy trên máy tính xách tay?",
+      "correctAnswer": "Touchpad",
+      "wrongAnswers": [
+        "Trackball",
+        "Pointing stick",
+        "Joystick"
+      ],
+      "pinpoint": "Trang 22: Các loại thiết bị trỏ."
+    },
+    {
+      "stt": 147,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Quá trình nhập liệu bằng cách nói vào micrô được gọi là gì?",
+      "correctAnswer": "Voice input (Nhập liệu bằng giọng nói)",
+      "wrongAnswers": [
+        "Audio input",
+        "Sound input",
+        "Speech recognition"
+      ],
+      "pinpoint": "Trang 22: Voice input."
+    },
+    {
+      "stt": 148,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Loại máy in nào tạo ra hình ảnh chất lượng phòng thí nghiệm ảnh?",
+      "correctAnswer": "Photo printer (Máy in ảnh)",
+      "wrongAnswers": [
+        "Laser printer (Máy in laser)",
+        "Dot-matrix printer (Máy in kim)",
+        "Line printer (Máy in dòng)"
+      ],
+      "pinpoint": "Trang 24: Các loại máy in."
+    },
+    {
+      "stt": 149,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Một thiết bị cảm ứng giống bảng trắng, hiển thị hình ảnh từ một máy tính được kết nối, được gọi là gì?",
+      "correctAnswer": "Interactive whiteboard (Bảng tương tác)",
+      "wrongAnswers": [
+        "Data projector",
+        "LCD monitor",
+        "Touch screen"
+      ],
+      "pinpoint": "Trang 25: Định nghĩa về Interactive whiteboard."
+    },
+    {
+      "stt": 181,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Thiết bị nào sau đây là một ví dụ về thiết bị trỏ (pointing device)?",
+      "correctAnswer": "Chuột (Mouse)",
+      "wrongAnswers": [
+        "Bàn phím (Keyboard)",
+        "Máy in (Printer)",
+        "Màn hình (Monitor)"
+      ],
+      "pinpoint": "Trang 21: Định nghĩa về Mouse."
+    },
+    {
+      "stt": 192,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Khó",
+      "question": "Một đầu đọc MICR được thiết kế để đọc loại ký tự nào?",
+      "correctAnswer": "Văn bản được in bằng mực từ hóa.",
+      "wrongAnswers": [
+        "Văn bản được viết tay.",
+        "Mã vạch trên sản phẩm.",
+        "Dấu vân tay của một người."
+      ],
+      "pinpoint": "Trang 23: Định nghĩa về MICR Readers."
+    },
+    {
+      "stt": 203,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Loại thiết bị đầu vào nào được sử dụng để bắn các mục tiêu và các đối tượng chuyển động trong trò chơi điện tử?",
+      "correctAnswer": "Light Gun",
+      "wrongAnswers": [
+        "Joystick",
+        "Gamepad",
+        "Dance Pad"
+      ],
+      "pinpoint": "Trang 22: Other Types of Input - Light Guns."
+    },
+    {
+      "stt": 214,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Thiết bị nào sau đây là một ví dụ về đầu đọc quang học (optical reader)?",
+      "correctAnswer": "Bar code reader (Đầu đọc mã vạch)",
+      "wrongAnswers": [
+        "Magnetic stripe card reader",
+        "MICR reader",
+        "Biometric scanner"
+      ],
+      "pinpoint": "Trang 23: Optical Readers."
+    },
+    {
+      "stt": 228,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Một thiết bị trỏ nhỏ, phẳng, hình chữ nhật nhạy cảm với áp suất và chuyển động được gọi là gì?",
+      "correctAnswer": "Touchpad",
+      "wrongAnswers": [
+        "Trackball",
+        "Pointing stick",
+        "Digitizer"
+      ],
+      "pinpoint": "Trang 22: Các loại thiết bị trỏ."
+    },
+    {
+      "stt": 229,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Bộ điều khiển trò chơi cầm tay nào cho phép người dùng điều khiển các yếu tố trên màn hình bằng cách di chuyển nó trong không khí?",
+      "correctAnswer": "Motion-sensing game controller",
+      "wrongAnswers": [
+        "Gamepad",
+        "Joystick",
+        "Light gun"
+      ],
+      "pinpoint": "Trang 22: Other Types of Input - Motion-Sensing Game Controllers."
+    },
+    {
+      "stt": 230,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Loại màn hình máy tính để bàn nào sử dụng màn hình tinh thể lỏng để tạo ra hình ảnh?",
+      "correctAnswer": "LCD monitor",
+      "wrongAnswers": [
+        "CRT monitor",
+        "Plasma monitor",
+        "LED monitor (Về bản chất vẫn là LCD)"
+      ],
+      "pinpoint": "Trang 24: Định nghĩa về LCD monitor."
+    },
+    {
+      "stt": 256,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Loại thiết bị đầu vào nào được chia thành các ô mà người dùng nhấn bằng chân theo hướng dẫn từ một trò chơi điện tử âm nhạc?",
+      "correctAnswer": "Dance Pad",
+      "wrongAnswers": [
+        "Gamepad",
+        "Joystick",
+        "Touch screen"
+      ],
+      "pinpoint": "Trang 22: Other Types of Input - Dance Pads."
+    },
+    {
+      "stt": 267,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa 'voice input' và 'audio input' là gì?",
+      "correctAnswer": "Voice input là một phần của audio input, chỉ bao gồm lời nói, trong khi audio input bao gồm bất kỳ âm thanh nào.",
+      "wrongAnswers": [
+        "Chúng là một.",
+        "Audio input là một phần của voice input.",
+        "Voice input yêu cầu micrô, audio input thì không."
+      ],
+      "pinpoint": "Trang 22: Audio Input."
+    },
+    {
+      "stt": 278,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Một thiết bị chiếu văn bản và hình ảnh từ màn hình máy tính lên một màn hình lớn hơn được gọi là gì?",
+      "correctAnswer": "Data projector (Máy chiếu dữ liệu)",
+      "wrongAnswers": [
+        "Interactive whiteboard",
+        "LCD monitor",
+        "Overhead projector"
+      ],
+      "pinpoint": "Trang 25: Định nghĩa về Data projector."
+    },
+    {
+      "stt": 289,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa máy quét quang học (optical scanner) và đầu đọc quang học (optical reader) là gì?",
+      "correctAnswer": "Máy quét thường dịch toàn bộ tài liệu thành hình ảnh, trong khi đầu đọc được thiết kế để đọc các ký tự, mã hoặc dấu cụ thể.",
+      "wrongAnswers": [
+        "Chúng là một.",
+        "Đầu đọc quang học lớn hơn máy quét.",
+        "Máy quét chỉ có thể quét đen trắng."
+      ],
+      "pinpoint": "Trang 23: Optical Scanners vs Optical Readers."
+    },
+    {
+      "stt": 300,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Khó",
+      "question": "Một nhân viên thu ngân quét mã vạch trên một sản phẩm. Thiết bị quét này thuộc loại nào?",
+      "correctAnswer": "Bar Code Reader (là một loại Optical Reader)",
+      "wrongAnswers": [
+        "Optical Scanner",
+        "MICR Reader",
+        "RFID Reader"
+      ],
+      "pinpoint": "Trang 23: Bar Code Readers."
+    },
+    {
+      "stt": 311,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Loại thiết bị đầu ra nào tạo ra âm thanh như nhạc, lời nói hoặc tiếng bíp?",
+      "correctAnswer": "Audio output device (ví dụ: loa)",
+      "wrongAnswers": [
+        "Display device",
+        "Printer",
+        "Microphone"
+      ],
+      "pinpoint": "Trang 24: Speakers, Headphones, and Earbuds."
+    },
+    {
+      "stt": 322,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Một máy quét mã vạch (bar code reader) sử dụng công nghệ gì để đọc mã vạch?",
+      "correctAnswer": "Tia laze (Laser beams)",
+      "wrongAnswers": [
+        "Sóng radio (Radio waves)",
+        "Mực từ hóa (Magnetized ink)",
+        "Ánh sáng hồng ngoại (Infrared light)"
+      ],
+      "pinpoint": "Trang 23: Bar Code Readers."
+    },
+    {
+      "stt": 333,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Một màn hình LCD sử dụng công nghệ gì để tạo ra hình ảnh?",
+      "correctAnswer": "Tinh thể lỏng (Liquid crystal)",
+      "wrongAnswers": [
+        "Ống tia âm極 (Cathode ray tube)",
+        "Khí plasma",
+        "Điốt phát quang hữu cơ (OLED)"
+      ],
+      "pinpoint": "Trang 24: An LCD monitor... uses a liquid crystal display..."
+    },
+    {
+      "stt": 344,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Đầu đọc thẻ từ (magnetic stripe card reader) thường được sử dụng để đọc thông tin từ đâu?",
+      "correctAnswer": "Thẻ tín dụng và thẻ ngân hàng.",
+      "wrongAnswers": [
+        "Hộ chiếu sinh trắc học.",
+        "Mã vạch trên sản phẩm.",
+        "Sách trong thư viện."
+      ],
+      "pinpoint": "Trang 23: Magnetic Stripe Card Readers."
+    },
+    {
+      "stt": 355,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Dễ",
+      "question": "Loại thiết bị đầu ra nào truyền tải thông tin văn bản, đồ họa và video một cách trực quan?",
+      "correctAnswer": "Display device (Thiết bị hiển thị)",
+      "wrongAnswers": [
+        "Printer",
+        "Speaker",
+        "Scanner"
+      ],
+      "pinpoint": "Trang 24: Định nghĩa về Display device."
+    },
+    {
+      "stt": 366,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Khó",
+      "question": "Một thiết bị đầu vào đọc các ký tự, dấu và mã từ các tài liệu in và chuyển chúng thành dữ liệu kỹ thuật số được gọi là gì?",
+      "correctAnswer": "Optical Reader",
+      "wrongAnswers": [
+        "Optical Scanner",
+        "Digital Camera",
+        "Biometric Reader"
+      ],
+      "pinpoint": "Trang 23: Định nghĩa về Optical Reader."
+    },
+    {
+      "stt": 377,
+      "chapter": "Chương 3",
+      "chapterKey": "ch3",
+      "session": "Chương 3",
+      "difficulty": "Trung bình",
+      "question": "Đâu là một ví dụ về việc sử dụng công nghệ sinh trắc học (biometrics)?",
+      "correctAnswer": "Mở khóa điện thoại bằng vân tay.",
+      "wrongAnswers": [
+        "Quẹt thẻ từ để vào cửa.",
+        "Nhập mật khẩu để đăng nhập.",
+        "Sử dụng chìa khóa để mở khóa xe."
+      ],
+      "pinpoint": "Trang 23: Biometrics."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "ch3/01-ban-phim-tro-am-thanh",
+  "chapter": "ch3",
+  "chapterTitle": "Chương 3: Đầu vào và Đầu ra",
+  "lessonNumber": 1,
+  "title": "Nhập liệu cơ bản và điều khiển",
+  "subtitle": "Bàn phím, chuột, trackball, touchpad, giọng nói và tay cầm",
+  "estimatedMinutes": 6,
+  "coveredStts": [12, 13, 50, 88, 146, 147, 181, 203, 228, 229, 256, 267],
+  "questionsSource": "content/questions-ch3.json",
+  "nextLessonId": "ch3/02-quet-quang-hoc-rfid",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 3 · BÀI 1/3",
+      "title": "Đưa dữ liệu vào bộ nhớ máy tính",
+      "body": "Bất kỳ dữ liệu hay chỉ thị nào đi vào bộ nhớ máy tính đều là Đầu vào (Input). Chạm bảng điều khiển để thử các kiểu nhập liệu phổ biến.",
+      "rigId": "ch3-input-console"
+    },
+    {
+      "id": "concept-pointing",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/3",
+      "title": "Bàn phím và các thiết bị trỏ",
+      "body": "Bàn phím nhập dữ liệu qua các phím bấm. Nhóm thiết bị trỏ (pointing device) gồm chuột (mouse), trackball đứng yên có bi lăn và touchpad cảm ứng phẳng trên laptop.",
+      "termReveal": {
+        "label": "Thiết bị hai vai trò",
+        "term": "USB flash drive",
+        "note": "Vừa hoạt động như thiết bị lưu trữ, vừa có thể làm nguồn đầu vào cho máy tính."
+      }
+    },
+    {
+      "id": "concept-audio-game",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/3",
+      "title": "Nhập giọng nói, âm thanh và điều khiển game",
+      "body": "Voice input là nói vào micro để nhập liệu, thuộc tập con của Audio input (gồm mọi loại âm thanh như nhạc, lời nói, hiệu ứng).",
+      "termReveal": {
+        "label": "Thiết bị nhập liệu cho trò chơi",
+        "term": "Light Gun · Motion Controller · Dance Pad",
+        "note": "Light Gun bắn mục tiêu; Motion-sensing điều khiển bằng vung tay; Dance Pad nhấn bằng chân theo ô."
+      }
+    },
+    {
+      "id": "flip-ch3-1",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT NHANH",
+      "title": "4 cặp thiết bị dễ nhầm",
+      "instruction": "Chạm từng thẻ để lật xem đặc điểm nhận diện.",
+      "cards": [
+        { "id": "c1", "front": "Trackball khác gì Touchpad?", "back": "Trackball đứng yên có quả bóng lăn; Touchpad là mặt phẳng chữ nhật cảm ứng lực và chuyển động." },
+        { "id": "c2", "front": "Voice input khác gì Audio input?", "back": "Voice input chỉ gồm lời nói; Audio input bao trùm mọi loại âm thanh đưa vào máy." },
+        { "id": "c3", "front": "Light Gun, Motion Controller, Dance Pad?", "back": "Light Gun bắn mục tiêu; Motion Controller vung trong không khí; Dance Pad dẫm chân theo ô." },
+        { "id": "c4", "front": "Thiết bị vừa nhập vừa lưu trữ?", "back": "Ổ đĩa flash USB (USB flash drive) vừa lưu tệp vừa làm nguồn nhập dữ liệu." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Cốt lõi Bài 1",
+      "keyIdea": "Input là mọi dữ liệu và chỉ thị đưa vào bộ nhớ máy tính qua bàn phím, thiết bị trỏ, âm thanh hoặc bộ điều khiển.",
+      "mantra": "Gõ, trỏ, nói, chạm.",
+      "points": [
+        "Mouse, trackball (quả bóng cố định) và touchpad (bề mặt phẳng cảm ứng) đều là thiết bị trỏ.",
+        "Voice input là một phần của Audio input; USB flash drive vừa lưu trữ vừa làm đầu vào.",
+        "Game input: Light Gun bắn mục tiêu, Motion-sensing vung tay, Dance Pad nhấn chân theo ô."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 3",
+      "title": "10 câu Thiết bị nhập cơ bản",
+      "questionStts": [12, 13, 181, 88, 146, 50, 147, 267, 229, 256],
+      "customExplanations": {
+        "12": {
+          "whyRight": "Đầu vào (Input) là bất kỳ dữ liệu và chỉ thị nào được nhập vào bộ nhớ máy tính.",
+          "distractors": "Output là thông tin xuất ra, Storage là lưu trữ lâu dài, Process là bước xử lý."
+        },
+        "13": {
+          "whyRight": "Bàn phím (Keyboard) chứa các phím để người dùng nhấn nhập dữ liệu.",
+          "distractors": "Chuột là thiết bị trỏ, máy quét chụp tài liệu, màn hình cảm ứng dùng thao tác chạm."
+        },
+        "50": {
+          "whyRight": "Ổ đĩa flash USB vừa lưu trữ dữ liệu vừa đóng vai trò nguồn đầu vào cho máy.",
+          "distractors": "Màn hình chỉ xuất, bàn phím chỉ nhập, máy in đa chức năng không phải thiết bị lưu trữ."
+        },
+        "88": {
+          "whyRight": "Trackball là thiết bị trỏ đứng yên có một quả bóng trên đỉnh hoặc bên cạnh để lăn.",
+          "distractors": "Touchpad phẳng, Pointing stick là nút nhỏ giữa phím, Mouse phải di chuyển cả thân."
+        },
+        "146": {
+          "whyRight": "Touchpad là bề mặt phẳng nhạy cảm áp suất và chuyển động, phổ biến trên laptop.",
+          "distractors": "Trackball dùng bi lăn, Pointing stick là cần nhỏ, Joystick là cần gạt chơi game."
+        },
+        "147": {
+          "whyRight": "Quá trình nhập liệu bằng cách nói vào micro được gọi là Voice input.",
+          "distractors": "Audio/Sound input rộng hơn (mọi âm thanh); Speech recognition là năng lực nhận diện giọng."
+        },
+        "181": {
+          "whyRight": "Chuột (Mouse) là thiết bị trỏ (pointing device) điển hình để điều khiển con trỏ.",
+          "distractors": "Bàn phím dùng gõ chữ, còn máy in và màn hình đều là thiết bị đầu ra."
+        },
+        "203": {
+          "whyRight": "Light Gun dùng để ngắm bắn các mục tiêu di chuyển trong trò chơi điện tử.",
+          "distractors": "Joystick là cần gạt, Gamepad là tay cầm nút bấm, Dance Pad dùng chân nhấn."
+        },
+        "228": {
+          "whyRight": "Touchpad có hình chữ nhật nhỏ, phẳng, nhạy cảm áp suất và chuyển động ngón tay.",
+          "distractors": "Trackball có bóng lăn, Pointing stick hình chốt nhỏ, Digitizer dùng bút vẽ."
+        },
+        "229": {
+          "whyRight": "Motion-sensing game controller cho phép điều khiển màn hình bằng cách vung trong không khí.",
+          "distractors": "Gamepad và Joystick thao tác bằng nút/cần; Light gun dùng ngắm bắn mục tiêu."
+        },
+        "256": {
+          "whyRight": "Dance Pad chia thành các ô để người chơi nhấn bằng chân theo nhịp nhạc.",
+          "distractors": "Gamepad và Joystick cầm tay; Touch screen là màn hình chạm bằng ngón tay."
+        },
+        "267": {
+          "whyRight": "Voice input là tập con của audio input, chỉ gồm lời nói; audio input gồm mọi âm thanh.",
+          "distractors": "Hai khái niệm không đồng nhất và không ngược chiều bao hàm nhau."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 thiết bị nhập",
+      "instruction": "Chạm thiết bị rồi chạm đúng mô tả.",
+      "pairs": [
+        { "id": "p1", "term": "Trackball", "meaning": "Thiết bị trỏ cố định có bi lăn" },
+        { "id": "p2", "term": "Touchpad", "meaning": "Bề mặt phẳng cảm ứng trên laptop" },
+        { "id": "p3", "term": "Dance Pad", "meaning": "Thảm chia ô nhấn bằng chân" }
+      ]
+    }
+  ]
+}

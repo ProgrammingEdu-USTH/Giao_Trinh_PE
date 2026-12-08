@@ -1,0 +1,211 @@
+{
+  "id": "ch2/03-bit-byte-ascii",
+  "chapter": "ch2",
+  "chapterTitle": "Chương 2: System Unit",
+  "lessonNumber": 3,
+  "title": "Máy tính đếm bằng 0 và 1",
+  "subtitle": "Bit, byte, hệ nhị phân và bảng mã ASCII",
+  "estimatedMinutes": 6,
+  "storyContext": "Quán Cà Phê Sách: Minh tìm hiểu cách máy thu ngân lưu chữ A khi mạch điện chỉ có Bật và Tắt.",
+  "coveredStts": [9, 10, 213, 299, 321, 365],
+  "questionsSource": "content/questions-ch2.json",
+  "nextLessonId": null,
+  "screens": [
+    {
+      "id": "story",
+      "type": "story",
+      "badge": "BÀI 3/4",
+      "title": "Chỉ có Bật và Tắt, chữ A ở đâu?",
+      "illustration": "minh-switch-letter",
+      "body": "Hóa đơn in chữ A cho món Americano, nhưng mạch điện chỉ có hai mức: Bật (1) và Tắt (0).",
+      "callout": "Chỉ với Bật và Tắt, máy lưu chữ A bằng cách nào?"
+    },
+    {
+      "id": "concept-digital",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/4",
+      "title": "Sóng liên tục và tín hiệu 0, 1",
+      "interactiveModel": "analog-digital-sim",
+      "body": "Âm thanh ngoài đời liên tục (Analog), còn máy tính chỉ dùng 0 và 1 (Digital). Bấm thử nhiễu hai bên.",
+      "termReveal": {
+        "label": "Hệ nhị phân",
+        "term": "Binary system",
+        "note": "Hệ số chỉ dùng đúng hai chữ số: 0 và 1."
+      }
+    },
+    {
+      "id": "naive-voltage",
+      "type": "naive-fail",
+      "badge": "THỬ PHÁ & SỬA",
+      "title": "Gán 26 mức điện áp cho A–Z?",
+      "interactiveModel": "voltage-fix",
+      "naiveLabel": "26 mức trên 1 dây",
+      "naiveText": "Gán 1V = A, 2V = B, 3V = C. Bấm gây nhiễu để thấy CAFE thành BAFE, rồi hạ xuống 2 mức.",
+      "failStat": "Nhiễu -0,5V đủ kéo chữ C trượt sang chữ B.",
+      "fixButton": "Xem cách sửa",
+      "fixLabel": "Giữ 2 mức 0 và 1",
+      "fixText": "Hai mức Tắt (0) và Bật (1) tạo vùng đệm rộng, chịu nhiễu -1,0V vẫn đọc đúng CAFE.",
+      "termName": "Biểu diễn nhị phân (Binary)"
+    },
+    {
+      "id": "concept-bit-byte",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/4",
+      "title": "Gom 8 bit thành 1 byte",
+      "interactiveModel": "byte-scale-sim",
+      "body": "Một công tắc (1 bit) cho 2 kiểu. Chạm từ 1 lên 8 bit để xem số tổ hợp nhảy vọt.",
+      "termReveal": {
+        "label": "Nhóm 8 bit",
+        "term": "Byte",
+        "note": "8 bit tạo 256 tổ hợp khác nhau, đủ mã hóa một ký tự."
+      }
+    },
+    {
+      "id": "predict-byte",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "1 byte tạo được bao nhiêu ký tự?",
+      "prompt": "Thêm 1 bit là số tổ hợp nhân đôi (1 bit = 2, 2 bit = 4). 8 bit tạo bao nhiêu ký tự?",
+      "options": [
+        {
+          "id": "a",
+          "label": "16 ký tự (8 × 2)",
+          "feedback": "Sai. Mỗi bit nhân đôi tổ hợp nên phải tính 2 mũ 8."
+        },
+        {
+          "id": "b",
+          "label": "256 ký tự (2 mũ 8)",
+          "feedback": "Đúng. 8 bit tạo 2 mũ 8 = 256 tổ hợp khác nhau."
+        },
+        {
+          "id": "c",
+          "label": "64 ký tự (8 × 8)",
+          "feedback": "Sai. Mỗi bit có 2 trạng thái, lặp 8 vị trí ra 256."
+        }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "bit-playground",
+      "type": "bit-toggle",
+      "badge": "8 CÔNG TẮC BIT",
+      "title": "Tự bật tắt 8 bit tạo chữ cái",
+      "instruction": "Chạm từng công tắc 0 ↔ 1 để cộng thành mã ký tự.",
+      "initialBits": [0, 1, 0, 0, 0, 0, 0, 0],
+      "challenges": [
+        {
+          "id": "ch-a",
+          "prompt": "Thử thách 1/2: Tạo chữ A (mã ASCII = 65).",
+          "targetDecimal": 65,
+          "hint": "65 = 64 + 1. Giữ cột 64 và bật thêm cột 1."
+        },
+        {
+          "id": "ch-c",
+          "prompt": "Thử thách 2/2: Tạo chữ C (mã ASCII = 67).",
+          "targetDecimal": 67,
+          "hint": "67 = 64 + 2 + 1. Bật thêm cột 2."
+        }
+      ]
+    },
+    {
+      "id": "concept-coding-scheme",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 3/4",
+      "title": "Bảng quy ước đổi chữ sang bit",
+      "interactiveModel": "coding-switch-sim",
+      "body": "Các linh kiện hiểu nhau nhờ bảng quy ước chung. Thử gõ Cà phê bằng ASCII rồi chuyển sang Unicode.",
+      "termReveal": {
+        "label": "Lược đồ mã hóa",
+        "term": "Coding scheme",
+        "note": "ASCII dùng 8-bit (256 ký tự); Unicode hơn 65.000 ký tự, gõ được tiếng Việt."
+      },
+      "optionalDeepDive": {
+        "title": "EBCDIC",
+        "body": "Ngoài ASCII và Unicode, EBCDIC dùng chủ yếu trên máy tính lớn (mainframe)."
+      }
+    },
+    {
+      "id": "concept-keystroke",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 4/4",
+      "title": "Nhấn phím A, chuyện gì xảy ra?",
+      "interactiveModel": "keystroke-sim",
+      "body": "Nhấn thử phím trên hình: mã quét (scan code) đi vào system unit để đổi sang nhị phân ASCII rồi mới lên màn hình.",
+      "optionalDeepDive": {
+        "title": "Điểm hay nhầm",
+        "body": "Mã quét không đi thẳng ra màn hình, máy in hay lưu vào ROM."
+      }
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT 3/4",
+      "title": "Cốt lõi Bài 3",
+      "keyIdea": "Máy dùng hệ nhị phân (0 và 1), gom 8 bit thành 1 byte (256 tổ hợp) và mã hóa bằng ASCII.",
+      "mantra": "Bật, gom, mã hóa.",
+      "points": [
+        "Hệ nhị phân dùng 0 và 1; 8 bit là 1 byte.",
+        "1 byte tạo 256 ký tự vì 2 mũ 8 bằng 256.",
+        "ASCII là lược đồ mã hóa; mã quét phím vào system unit."
+      ],
+      "bridge": "Bài 3/4 xong. Hàng tỷ byte đó cất ở đâu khi bật và tắt máy? Bài 4 (sắp mở): Bộ nhớ."
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 2",
+      "title": "6 câu Bit, Byte & ASCII",
+      "questionStts": [9, 10, 365, 213, 299, 321],
+      "customExplanations": {
+        "9": {
+          "whyRight": "Hệ nhị phân (Binary system) chỉ dùng hai chữ số 0 và 1.",
+          "distractors": "Thập phân dùng 10 số, bát phân dùng 8, thập lục phân dùng 16."
+        },
+        "10": {
+          "whyRight": "8 bit nhóm lại thành một đơn vị gọi là 1 Byte.",
+          "distractors": "Bit chỉ là 1 chữ số; Kilobyte và Gigabyte lớn hơn byte nhiều."
+        },
+        "365": {
+          "whyRight": "Mỗi bit có 2 trạng thái, nên 8 bit tạo 2 mũ 8 = 256.",
+          "distractors": "256 đến từ phép toán 2^8, không phải giới hạn CPU hay ngẫu nhiên."
+        },
+        "213": {
+          "whyRight": "Coding scheme (như ASCII) quy ước ký tự để linh kiện hiểu nhau.",
+          "distractors": "Protocol là giao thức mạng, Topology là sơ đồ mạng, Bus là phần cứng."
+        },
+        "299": {
+          "whyRight": "ASCII là ví dụ điển hình về lược đồ mã hóa ký tự.",
+          "distractors": "ASCII không phải bộ nhớ, giao thức mạng hay bus hệ thống."
+        },
+        "321": {
+          "whyRight": "Mã quét phím A vào đơn vị hệ thống để đổi sang nhị phân ASCII.",
+          "distractors": "Tín hiệu phím không đi thẳng ra màn hình, máy in hay lưu ROM."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 thuật ngữ dữ liệu",
+      "instruction": "Chạm thuật ngữ rồi chạm đúng nghĩa.",
+      "pairs": [
+        {
+          "id": "p1",
+          "term": "Hệ nhị phân (Binary)",
+          "meaning": "Hệ số chỉ dùng 0 và 1"
+        },
+        {
+          "id": "p2",
+          "term": "Byte",
+          "meaning": "Nhóm 8 bit tạo 256 tổ hợp"
+        },
+        {
+          "id": "p3",
+          "term": "Coding scheme (ASCII)",
+          "meaning": "Tiêu chuẩn mã hóa ký tự sang bit"
+        }
+      ]
+    }
+  ]
+}

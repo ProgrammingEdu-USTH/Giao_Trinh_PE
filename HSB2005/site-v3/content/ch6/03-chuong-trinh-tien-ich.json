@@ -1,0 +1,223 @@
+{
+  "id": "ch6/03-chuong-trinh-tien-ich",
+  "chapter": "ch6",
+  "chapterTitle": "Chương 6: Hệ điều hành",
+  "lessonNumber": 3,
+  "title": "Chương trình tiện ích hệ thống",
+  "subtitle": "Quản lý tệp, gỡ cài đặt, chống phân mảnh, tường lửa và bộ lọc",
+  "estimatedMinutes": 6,
+  "coveredStts": [24, 56, 110, 111, 184, 206, 259, 292, 303, 314, 358, 380],
+  "questionsSource": "content/questions-ch6.json",
+  "nextLessonId": "ch7/01-o-cung-hdd-va-ssd",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "BÀI 3/3",
+      "title": "Giữ máy tính gọn gàng và sạch rủi ro",
+      "body": "Ngoài việc chạy ứng dụng, hệ điều hành đi kèm nhóm chương trình tiện ích (utility programs) để quản lý tệp, tối ưu ổ đĩa và chặn mối đe dọa trực tuyến."
+    },
+    {
+      "id": "concept-defrag",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Vì sao chống phân mảnh giúp đọc đĩa nhanh hơn?",
+      "rigId": "ch6-defrag-rig",
+      "body": "Khi ghi xóa nhiều lần, một tệp bị tách thành nhiều mảnh rải rác. Chống phân mảnh đĩa gom các mảnh về khối liền kề để đầu đọc truy cập nhanh hơn.",
+      "termReveal": {
+        "label": "Chống phân mảnh đĩa",
+        "term": "Disk Defragmenter",
+        "note": "Tổ chức lại các phần tệp nằm rải rác thành khối liền kề trên đĩa cứng."
+      },
+      "optionalDeepDive": {
+        "title": "Ba tiện ích tệp và đĩa đi kèm",
+        "body": "File Manager (như File Explorer) giúp xem tệp và thư mục. Disk Cleanup xóa tệp rác, tệp Internet tạm. Uninstaller xóa ứng dụng cùng mục nhập hệ thống."
+      }
+    },
+    {
+      "id": "sort-utilities",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Tiện ích quản lý đĩa hay lọc bảo mật?",
+      "instruction": "Chạm từng tiện ích rồi xếp về đúng nhóm.",
+      "columns": [
+        { "id": "disk", "label": "Tệp và Ổ đĩa" },
+        { "id": "sec", "label": "Bảo vệ và Bộ lọc web" }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "File Manager / File Explorer (xem tệp, thư mục)",
+          "colId": "disk",
+          "feedback": "Đúng. Trình quản lý tệp xử lý việc sao chép, đổi tên, sắp thư mục."
+        },
+        {
+          "id": "i2",
+          "label": "Uninstaller (xóa ứng dụng và mục hệ thống liên quan)",
+          "colId": "disk",
+          "feedback": "Đúng. Gỡ sạch hơn việc chỉ xóa thư mục bằng tay."
+        },
+        {
+          "id": "i3",
+          "label": "Disk Cleanup (xóa tệp Internet tạm và tệp thừa)",
+          "colId": "disk",
+          "feedback": "Đúng. Dọn tệp không cần thiết để giải phóng dung lượng đĩa."
+        },
+        {
+          "id": "i4",
+          "label": "Personal Firewall (giám sát truyền tin, chặn xâm nhập)",
+          "colId": "sec",
+          "feedback": "Đúng. Tường lửa cá nhân canh cổng vào ra trên mạng."
+        },
+        {
+          "id": "i5",
+          "label": "Spyware remover (xóa phần mềm gián điệp cài bí mật)",
+          "colId": "sec",
+          "feedback": "Đúng. Phát hiện và gỡ chương trình lén thu thập thông tin người dùng."
+        },
+        {
+          "id": "i6",
+          "label": "Pop-up blocker (chặn cửa sổ quảng cáo) & Phishing filter (chặn web lừa đảo)",
+          "colId": "sec",
+          "feedback": "Đúng. Hai bộ lọc Internet giữ trình duyệt an toàn và gọn gàng."
+        }
+      ]
+    },
+    {
+      "id": "predict-hoax",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Email cảnh báo một loại virus không có thật",
+      "prompt": "Bạn nhận email giục chuyển tiếp lời cảnh báo về một virus tưởng tượng không tồn tại. Đây là gì?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Spyware",
+          "feedback": "Sai. Spyware là phần mềm thực sự cài bí mật vào máy để theo dõi."
+        },
+        {
+          "id": "b",
+          "label": "Virus hoax",
+          "feedback": "Đúng. Virus hoax là email lừa cảnh báo về một loại virus không tồn tại."
+        },
+        {
+          "id": "c",
+          "label": "Phishing filter",
+          "feedback": "Sai. Phishing filter là tiện ích cảnh báo trang web lừa đảo."
+        }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "flip-utilities",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT NHANH",
+      "title": "4 cặp tiện ích rất dễ chọn nhầm",
+      "instruction": "Chạm từng thẻ để lật xem điểm khác biệt.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Disk Cleanup khác gì Disk Defragmenter?",
+          "back": "Disk Cleanup xóa tệp thừa (như tệp Internet tạm); Disk Defragmenter sắp xếp lại mảnh tệp liền kề."
+        },
+        {
+          "id": "c2",
+          "front": "Personal Firewall khác gì Spyware remover?",
+          "back": "Personal Firewall giám sát đường truyền chặn xâm nhập; Spyware remover xóa phần mềm gián điệp cài ngầm."
+        },
+        {
+          "id": "c3",
+          "front": "Pop-up blocker khác gì Phishing filter?",
+          "back": "Pop-up blocker chặn cửa sổ quảng cáo bật lên; Phishing filter chặn trang web lừa đảo."
+        },
+        {
+          "id": "c4",
+          "front": "Chống phân mảnh có tăng tốc quay ổ đĩa không?",
+          "back": "Không. Nó chỉ gom mảnh tệp nằm gần nhau để đầu đọc truy cập ít di chuyển hơn."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT 3/3",
+      "title": "Cốt lõi Bài 3",
+      "keyIdea": "Mỗi tiện ích giải quyết đúng một việc: quản lý tệp, gỡ phần mềm, dọn rác, chống phân mảnh đĩa, tường lửa và lọc gián điệp hay lừa đảo.",
+      "mantra": "Đúng bệnh, đúng tiện ích.",
+      "points": [
+        "File Explorer quản lý tệp; Uninstaller gỡ sạch phần mềm; Disk Cleanup xóa tệp tạm; Defragmenter gom mảnh tệp.",
+        "Personal Firewall chặn xâm nhập; Spyware remover diệt phần mềm gián điệp cài bí mật.",
+        "Pop-up blocker chặn quảng cáo bật lên; Phishing filter chặn web lừa đảo; Virus hoax là email báo virus giả."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 6",
+      "title": "12 câu ngân hàng Bài 3",
+      "questionStts": [292, 184, 24, 110, 56, 358, 206, 259, 380, 303, 314, 111],
+      "customExplanations": {
+        "24": {
+          "whyRight": "Uninstaller xóa chương trình cùng mọi mục nhập liên quan trong các tệp hệ thống.",
+          "distractors": "File manager quản lý thư mục; Disk cleanup xóa tệp tạm; Backup sao lưu dữ liệu."
+        },
+        "56": {
+          "whyRight": "Disk Defragmenter sắp xếp lại các tệp và vùng trống trên đĩa để truy cập nhanh hơn.",
+          "distractors": "Disk Cleanup xóa tệp rác; Disk Scanner tìm lỗi ổ đĩa; Backup sao lưu."
+        },
+        "110": {
+          "whyRight": "Disk Cleanup tìm và xóa các tệp không cần thiết như tệp Internet tạm thời.",
+          "distractors": "Defragmenter gom mảnh tệp; Uninstaller gỡ ứng dụng; Backup tạo bản sao."
+        },
+        "111": {
+          "whyRight": "Virus hoax là email lừa đảo cảnh báo người dùng về một loại virus không tồn tại.",
+          "distractors": "Phishing đánh cắp thông tin; Spam là thư rác chung; Spyware là phần mềm theo dõi."
+        },
+        "184": {
+          "whyRight": "File Explorer (trước là Windows Explorer) là trình quản lý tệp xem tệp và thư mục trên Windows.",
+          "distractors": "Control Panel chỉnh cài đặt; Task Manager xem tiến trình; Disk Management chia ổ."
+        },
+        "206": {
+          "whyRight": "Personal Firewall bảo vệ máy tính cá nhân khỏi xâm nhập và giám sát các đường truyền.",
+          "distractors": "Antivirus diệt virus; Spyware và Adware remover gỡ phần mềm gián điệp hay quảng cáo."
+        },
+        "259": {
+          "whyRight": "Spyware remover phát hiện và gỡ chương trình cài bí mật để thu thập thông tin người dùng.",
+          "distractors": "Adware remover xử lý quảng cáo; Firewall chặn đường truyền; Antivirus diệt virus."
+        },
+        "292": {
+          "whyRight": "File manager (trình quản lý tệp) thực hiện các tác vụ sao chép, đổi tên, xem tệp.",
+          "distractors": "Disk cleanup xóa tệp rác; Defragmenter sắp mảnh ổ đĩa; Uninstaller gỡ phần mềm."
+        },
+        "303": {
+          "whyRight": "Pop-up blocker chặn quảng cáo Internet đột ngột bật lên trong các cửa sổ mới.",
+          "distractors": "Adware remover gỡ phần mềm quảng cáo; Phishing filter chặn web lừa đảo."
+        },
+        "314": {
+          "whyRight": "Phishing filter cảnh báo hoặc chặn người dùng truy cập các trang web lừa đảo, đáng ngờ.",
+          "distractors": "Pop-up blocker chặn cửa sổ quảng cáo; Firewall giám sát kết nối mạng."
+        },
+        "358": {
+          "whyRight": "Chống phân mảnh gom các phần tệp rải rác thành khối liền kề để đầu đọc truy cập nhanh hơn.",
+          "distractors": "Nó không xóa tệp thừa, không giải phóng RAM và không đổi tốc độ quay ổ đĩa."
+        },
+        "380": {
+          "whyRight": "Spyware remover tìm và xóa chương trình cài bí mật nhằm thu thập thông tin người dùng.",
+          "distractors": "Adware remover xóa phần mềm hiện quảng cáo; Disk cleanup dọn tệp rác."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 tiện ích dễ nhầm",
+      "instruction": "Chạm tiện ích rồi chạm đúng chức năng.",
+      "pairs": [
+        { "id": "p1", "term": "Uninstaller", "meaning": "Xóa ứng dụng và mục nhập trong tệp hệ thống" },
+        { "id": "p2", "term": "Disk Defragmenter", "meaning": "Gom mảnh tệp rải rác thành khối liền kề" },
+        { "id": "p3", "term": "Phishing filter", "meaning": "Cảnh báo và chặn trang web lừa đảo" }
+      ]
+    }
+  ]
+}

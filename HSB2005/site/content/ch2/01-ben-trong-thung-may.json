@@ -1,0 +1,302 @@
+{
+  "id": "ch2/01-ben-trong-thung-may",
+  "chapter": "ch2",
+  "chapterTitle": "Chương 2: System Unit",
+  "lessonNumber": 1,
+  "title": "Bên trong thùng máy",
+  "subtitle": "System unit, motherboard, chip, port và bus",
+  "estimatedMinutes": 7,
+  "storyContext": "Quán Cà Phê Sách — Minh mở thùng máy thu ngân cũ để cắm thêm máy in hóa đơn và nâng cấp linh kiện.",
+  "coveredStts": [7, 83, 86, 87, 332, 354, 376],
+  "questionsSource": "content/questions-ch2.json",
+  "nextLessonId": "ch2/02-cpu-lam-viec",
+  "screens": [
+    {
+      "id": "story",
+      "type": "story",
+      "badge": "BÀI 1/4 · MỞ ĐẦU",
+      "title": "Minh mở thùng máy ở quầy thu ngân",
+      "illustration": "minh-shop-case",
+      "body": "Giả sử bạn là Minh ở Quán Cà Phê Sách. Bạn mới mua máy in hóa đơn và muốn nâng cấp chiếc máy thu ngân cũ. Mở nắp vỏ ra, bên trong là hàng loạt linh kiện điện tử.",
+      "callout": "Câu hỏi của Minh: máy in cắm vào đâu, và các linh kiện bên trong nối với nhau bằng cách nào?"
+    },
+    {
+      "id": "concept-system-unit",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/4",
+      "title": "Vỏ bảo vệ không phải là CPU",
+      "illustration": "system-unit-vs-peripherals",
+      "body": "Nhiều người hay gọi cả thùng máy là cục CPU. Thực ra, CPU chỉ là một con chip nhỏ bên trong. Cả thùng vỏ chứa linh kiện xử lý mới là khối chính; màn hình, bàn phím và máy in là thiết bị ngoại vi.",
+      "termReveal": {
+        "label": "Thứ đó có tên. Sách gọi nó là",
+        "term": "Đơn vị hệ thống (System unit)",
+        "note": "Thùng vỏ chứa và bảo vệ các thành phần điện tử dùng để xử lý dữ liệu."
+      },
+      "compare": [
+        {
+          "leftTitle": "Máy để bàn (Desktop)",
+          "leftText": "Vỏ đứng tách riêng dưới gầm quầy, dễ tháo nắp nâng cấp.",
+          "rightTitle": "Laptop & All-in-One",
+          "rightText": "Vỏ nằm gọn dưới bàn phím hoặc ép ngay sau màn hình."
+        }
+      ],
+      "optionalDeepDive": {
+        "title": "Đào sâu từ sách (không bắt buộc)",
+        "body": "Mọi máy tính đều có một đơn vị hệ thống, kể cả máy tính bảng hay điện thoại. Vỏ làm bằng kim loại hoặc nhựa cứng để che bụi, giảm va đập và dẫn nhiệt ra ngoài."
+      }
+    },
+    {
+      "id": "naive-wires",
+      "type": "naive-fail",
+      "badge": "THỬ CÁCH NGÂY THƠ",
+      "title": "Nếu từng linh kiện tự kéo dây nối nhau?",
+      "illustration": "naive-wires",
+      "interactiveModel": "wires-fix",
+      "naiveLabel": "Cách ngây thơ",
+      "naiveText": "Ban đầu 5 linh kiện nối rời đã cần 10 dây đỏ. Hãy bấm + Thêm linh kiện để thấy số dây tăng vọt, rồi bấm Đặt lên Bo mạch chủ để gom gọn.",
+      "failStat": "5 linh kiện cần 10 dây; thêm lên 6 món nhảy thành 15 dây, 7 món lên tới 21 sợi dây rối.",
+      "fixButton": "Xem cách sửa (Bo mạch chủ)",
+      "fixLabel": "Cách sửa",
+      "fixText": "Đặt mọi linh kiện lên chung một bảng mạch chính. Toàn bộ lưới dây rời biến mất, thay bằng một trục bus chung gọn gàng cho tất cả.",
+      "termName": "Bo mạch chủ (Motherboard)"
+    },
+    {
+      "id": "concept-chip",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/4",
+      "title": "Con chip nằm trên bo mạch chủ là gì?",
+      "illustration": "chip-silicon",
+      "body": "Nhìn gần trên bo mạch chủ, bạn thấy các miếng vuông nhỏ bằng đầu ngón tay. Mỗi miếng là một mảnh vật liệu bán dẫn, thường làm từ silicon, khắc sẵn các mạch tích hợp bên trong.",
+      "termReveal": {
+        "label": "Mảnh bán dẫn nhỏ đó có tên là",
+        "term": "Chip máy tính (Computer chip)",
+        "note": "Chứa mạch tích hợp gồm hàng triệu đường dẫn và công tắc siêu nhỏ."
+      },
+      "optionalDeepDive": {
+        "title": "Đào sâu từ sách (không bắt buộc)",
+        "body": "Mạch tích hợp (integrated circuit) chứa hàng triệu transistor — các công tắc điện tử tí hon đóng mở liên tục. Bộ xử lý và bộ nhớ đều được tạo từ chip máy tính."
+      }
+    },
+    {
+      "id": "predict-slot",
+      "type": "predict",
+      "badge": "DỰ ĐOÁN NHANH",
+      "title": "Minh muốn gắn thêm card Wi-Fi vào đâu?",
+      "prompt": "Máy thu ngân cũ chưa có Wi-Fi. Minh mua một card mở rộng (adapter card). Bạn sẽ cắm nó vào chỗ nào?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cổng (Port) phía sau vỏ máy",
+          "feedback": "Chưa khớp. Cổng ở mép ngoài dùng để cắm dây của thiết bị ngoại vi như máy in hay bàn phím."
+        },
+        {
+          "id": "b",
+          "label": "Khe cắm mở rộng (Expansion slot) trên bo mạch chủ",
+          "feedback": "Đúng. Khe mở rộng trên bo mạch chủ được thiết kế riêng để lắp các card mở rộng như card mạng, card âm thanh."
+        },
+        {
+          "id": "c",
+          "label": "Đặt chồng trực tiếp lên chip xử lý",
+          "feedback": "Không thể. Chip xử lý nằm trong đế cắm riêng và cần bộ tản nhiệt phía trên."
+        }
+      ],
+      "correctOptionId": "b"
+    },
+    {
+      "id": "explore-motherboard",
+      "type": "hotspot-svg",
+      "badge": "KHÁM PHÁ SƠ ĐỒ",
+      "title": "Chạm từng phần trên bản đồ thùng máy",
+      "instruction": "Chạm đủ 5 điểm trên sơ đồ (hoặc nút bên dưới) để nắm vị trí từng phần.",
+      "svgFile": "assets/svg/motherboard.svg",
+      "hotspots": [
+        {
+          "id": "motherboard",
+          "label": "Bo mạch chủ (Motherboard)",
+          "shortTag": "Bảng mạch chính",
+          "summary": "Bo mạch chính của đơn vị hệ thống, nối toàn bộ các linh kiện điện tử với nhau trên một nền chung."
+        },
+        {
+          "id": "chip",
+          "label": "Chip máy tính (Computer chip)",
+          "shortTag": "Mảnh silicon",
+          "summary": "Mảnh vật liệu bán dẫn nhỏ, thường là silicon, trên đó khắc các mạch tích hợp xử lý công việc."
+        },
+        {
+          "id": "slots",
+          "label": "Khe mở rộng (Expansion slots)",
+          "shortTag": "Gắn adapter card",
+          "summary": "Các khe cắm trên bo mạch chủ dùng để lắp card mở rộng (adapter card) khi cần thêm tính năng."
+        },
+        {
+          "id": "bus",
+          "label": "Kênh truyền (Bus)",
+          "shortTag": "Đường chạy bit",
+          "summary": "Kênh điện trong mạch máy tính nơi các bit di chuyển. Bus 64-bit chuyển 64 bit cùng một lúc."
+        },
+        {
+          "id": "ports",
+          "label": "Cổng kết nối (Ports)",
+          "shortTag": "Nối ngoại vi",
+          "summary": "Điểm ở mép đơn vị hệ thống để máy in hóa đơn, chuột hay bàn phím cắm vào và giao tiếp."
+        }
+      ]
+    },
+    {
+      "id": "concept-bus",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 3/4",
+      "title": "Dữ liệu chạy bên trong bằng đường nào?",
+      "illustration": "bus-highway",
+      "interactiveModel": "bus-race",
+      "body": "Các bit chạy giữa RAM và CPU qua kênh điện khắc sẵn trên mạch. Hãy chuyển giữa Bus 32-bit và 64-bit, rồi chạy thử gói 128 bit ngay trên hình để so số chuyến.",
+      "termReveal": {
+        "label": "Kênh điện truyền bit đó gọi là",
+        "term": "Bus (Kênh truyền)",
+        "note": "Bus hệ thống 64-bit truyền được 64 bit dữ liệu cùng một lúc."
+      },
+      "compare": [
+        {
+          "leftTitle": "Data bus (Bus dữ liệu)",
+          "leftText": "Chở chính dữ liệu và lệnh chạy qua lại giữa các linh kiện.",
+          "rightTitle": "Address bus (Bus địa chỉ)",
+          "rightText": "Chuyển địa chỉ ô nhớ để biết phải lấy hoặc ghi ở đâu."
+        }
+      ],
+      "optionalDeepDive": {
+        "title": "Đào sâu từ sách (không bắt buộc)",
+        "body": "Số bit truyền cùng lúc gọi là độ rộng bus (bus width). Bus 64-bit chở lượng bit mỗi nhịp gấp đôi bus 32-bit. Chỗ dễ nhầm: 64-bit không có nghĩa máy có 64 cổng hay 64 lõi CPU."
+      }
+    },
+    {
+      "id": "concept-ports",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 4/4",
+      "title": "Cửa giao tiếp ra bên ngoài thùng máy",
+      "illustration": "ports-plug",
+      "interactiveModel": "port-vs-slot",
+      "body": "Quay lại câu hỏi của Minh: máy in cắm ở đâu? Hãy tự cắm thử Máy in bill, Card Wi-Fi và Màn hình vào đúng Cổng ngoài (Port) hay Khe trong (Expansion slot).",
+      "termReveal": {
+        "label": "Điểm gắn thiết bị ngoại vi đó gọi là",
+        "term": "Cổng (Port)",
+        "note": "Nơi thiết bị ngoại vi như máy in, bàn phím, chuột gắn vào hoặc giao tiếp."
+      },
+      "compare": [
+        {
+          "leftTitle": "Cổng (Port) — bên ngoài",
+          "leftText": "USB, HDMI, mạng: gắn thiết bị ngoại vi vào thùng máy.",
+          "rightTitle": "Khe mở rộng (Slot) — bên trong",
+          "rightText": "Lắp card mở rộng (adapter card) trực tiếp trên bo mạch chủ."
+        }
+      ],
+      "optionalDeepDive": {
+        "title": "Đào sâu từ sách (không bắt buộc)",
+        "body": "Cơ chế Plug and Play giúp máy tự nhận thiết bị ngay khi cắm vào cổng hoặc khe mở rộng. Giắc cắm (Jack) thường chỉ cổng tròn nhỏ nối tai nghe và micro."
+      }
+    },
+    {
+      "id": "flip-cards",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT HAY NHẦM",
+      "title": "Lật 4 thẻ gọi tên thẳng chỗ hay nhầm",
+      "instruction": "Chạm từng thẻ để kiểm tra ranh giới giữa hai khái niệm gần nhau.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "System unit khác gì CPU?",
+          "back": "System unit là cả vỏ chứa linh kiện xử lý; CPU chỉ là một con chip xử lý nằm bên trong vỏ đó."
+        },
+        {
+          "id": "c2",
+          "front": "Port khác gì Bus?",
+          "back": "Port là điểm gắn thiết bị ngoại vi ở mép vỏ; Bus là kênh điện truyền bit chạy bên trong mạch."
+        },
+        {
+          "id": "c3",
+          "front": "Bus 64-bit có phải 64 cổng không?",
+          "back": "Không. Nó chỉ cho biết kênh bus truyền được 64 bit dữ liệu song song trong cùng một lúc."
+        },
+        {
+          "id": "c4",
+          "front": "Khe cắm trên bo mạch chủ gắn gì?",
+          "back": "Theo câu hỏi ngân hàng Ch2, các khe cắm mở rộng (expansion slots) dùng để lắp card mở rộng (adapter cards)."
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "ĐÚC KẾT BÀI 1/4",
+      "title": "Ý cốt lõi của thùng máy",
+      "keyIdea": "Đơn vị hệ thống chứa linh kiện; bo mạch chủ nối mọi thứ bằng bus ở trong, mở rộng qua khe cắm, và giao tiếp ra ngoài bằng cổng.",
+      "mantra": "Chứa, nối, chuyển.",
+      "points": [
+        "System unit là vỏ chứa linh kiện; motherboard kết nối tất cả.",
+        "Computer chip khắc trên silicon; khe mở rộng lắp adapter card.",
+        "Port nối thiết bị ngoài; bus 64-bit chở 64 bit cùng lúc."
+      ],
+      "bridge": "Bài 1/4 xong. Minh đã cắm xong máy in và gọi đúng tên 5 bộ phận trong thùng máy. Nhưng khi bạn bấm tính hóa đơn 2 ly × 35.000đ, con chip xử lý làm gì bên trong? Bài tiếp theo: CPU làm việc."
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 2",
+      "title": "5 câu từ ngân hàng Chương 2",
+      "questionStts": [7, 354, 83, 86, 332],
+      "customExplanations": {
+        "7": {
+          "whyRight": "Đơn vị hệ thống (System unit) là vỏ máy chứa toàn bộ thành phần điện tử dùng để xử lý dữ liệu.",
+          "distractors": "Motherboard, CPU và Memory đều là các thành phần nằm bên trong vỏ máy, không phải bản thân chiếc vỏ."
+        },
+        "83": {
+          "whyRight": "Computer chip là mảnh vật liệu bán dẫn nhỏ, thường làm từ silicon, trên đó khắc các mạch tích hợp.",
+          "distractors": "Motherboard là cả bảng mạch lớn; Processor chỉ là một loại chip; Transistor là công tắc siêu nhỏ bên trong chip."
+        },
+        "86": {
+          "whyRight": "Port (Cổng) là điểm gắn giúp thiết bị ngoại vi như máy in, chuột, bàn phím giao tiếp với đơn vị hệ thống.",
+          "distractors": "Bus là kênh truyền bên trong; Slot là khe gắn card trên bo mạch; Bay là khay lắp ổ đĩa trong thùng máy."
+        },
+        "87": {
+          "whyRight": "Bus là kênh điện nằm trong mạch máy tính để các bit truyền đi giữa các linh kiện.",
+          "distractors": "Port là cổng nối ngoại vi; Socket là đế cắm chip; Trace chỉ từng nét đồng mảnh tạo nên mạch."
+        },
+        "332": {
+          "whyRight": "Bus hệ thống 64-bit có độ rộng 64 đường song song, truyền được 64 bit dữ liệu cùng một lúc.",
+          "distractors": "Con số 64 không phải số cổng kết nối, không phải số lõi CPU, và cũng không buộc máy chỉ chạy một hệ điều hành."
+        },
+        "354": {
+          "whyRight": "Bo mạch chủ (motherboard) là bo mạch chính kết nối mọi thành phần điện tử trong đơn vị hệ thống lại với nhau.",
+          "distractors": "Phép tính do CPU thực hiện; hệ điều hành lưu trên ổ lưu trữ; đồ họa do bộ xử lý đồ họa đảm nhiệm."
+        },
+        "376": {
+          "whyRight": "Theo sách Discovering Computers (Hình 6), các khe mở rộng trên bo mạch chủ dùng để lắp card mở rộng (adapter cards).",
+          "distractors": "CPU gắn vào đế cắm riêng (socket); thiết bị ngoại vi gắn qua cổng (port); còn RAM lắp vào khe nhớ riêng (memory slots)."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "CHỐT KHÁI NIỆM",
+      "title": "Ghép 3 cặp thuật ngữ cốt lõi",
+      "instruction": "Chạm một thuật ngữ, rồi chạm đúng nghĩa của nó.",
+      "pairs": [
+        {
+          "id": "p1",
+          "term": "Motherboard",
+          "meaning": "Bo mạch chính nối mọi linh kiện"
+        },
+        {
+          "id": "p2",
+          "term": "Port (Cổng)",
+          "meaning": "Điểm gắn thiết bị ngoại vi"
+        },
+        {
+          "id": "p3",
+          "term": "Bus",
+          "meaning": "Kênh điện truyền bit trong mạch"
+        }
+      ]
+    }
+  ]
+}

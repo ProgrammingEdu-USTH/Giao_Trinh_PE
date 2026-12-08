@@ -1,0 +1,140 @@
+{
+  "id": "ch4/02-van-phong-va-do-hoa",
+  "chapter": "ch4",
+  "chapterTitle": "Chương 4: Phần mềm ứng dụng",
+  "lessonNumber": 2,
+  "title": "Phần mềm doanh nghiệp và đồ họa",
+  "subtitle": "Software suite, kế toán, quản lý dự án, CAD, DTP và đa phương tiện",
+  "estimatedMinutes": 6,
+  "coveredStts": [17, 91, 92, 150, 204, 215, 231, 268, 290, 323, 334, 367],
+  "questionsSource": "content/questions-ch4.json",
+  "nextLessonId": "ch4/03-giao-duc-va-truyen-thong",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 4 · BÀI 2/3",
+      "title": "Mỗi công việc có một bộ công cụ riêng",
+      "body": "Soạn văn bản, làm sổ sách, lập dự án hay vẽ kỹ thuật đều cần phần mềm riêng. Chạm tháp phần mềm để xem từng nhóm.",
+      "rigId": "ch4-suite-stack"
+    },
+    {
+      "id": "concept-business",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Văn phòng, tài chính và quản lý dự án",
+      "body": "Word processing soạn văn bản; Software suite gom nhiều ứng dụng như MS Office. Doanh nghiệp dùng Accounting và Project management; gia đình dùng Personal finance và Tax.",
+      "termReveal": {
+        "label": "Bộ phần mềm đóng gói chung",
+        "term": "Software suite (Microsoft Office)",
+        "note": "Tập hợp nhiều chương trình riêng lẻ bán chung như một đơn vị thống nhất."
+      }
+    },
+    {
+      "id": "concept-graphics",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "CAD, DTP, Paint, Đa phương tiện và Tạo web",
+      "body": "CAD vẽ kỹ thuật; DTP dàn trang bản tin; Personal paint sửa ảnh đơn giản; Multimedia và Web authoring tạo sản phẩm tương tác.",
+      "optionalDeepDive": {
+        "title": "Phân biệt hay nhầm",
+        "body": "Bản tin (newsletter) bố cục phức tạp chọn DTP; bản vẽ kỹ thuật chọn CAD; ứng dụng tương tác đủ âm thanh-video chọn Multimedia authoring; web cá nhân đơn giản chọn Web page authoring."
+      }
+    },
+    {
+      "id": "flip-ch4-2",
+      "type": "flip-cards",
+      "badge": "PHÂN BIỆT NHANH",
+      "title": "4 cặp ứng dụng dễ nhầm",
+      "instruction": "Chạm từng thẻ để nhớ đúng tên tiếng Anh.",
+      "cards": [
+        { "id": "c1", "front": "Accounting vs Personal finance vs Tax?", "back": "Accounting cho công ty; Personal finance cho gia đình; Tax preparation để khai nộp thuế." },
+        { "id": "c2", "front": "CAD khác gì DTP?", "back": "CAD thiết kế kỹ thuật, kiến trúc; DTP dàn trang bản tin chuyên nghiệp nhiều hình ảnh." },
+        { "id": "c3", "front": "Multimedia authoring khác Web page authoring?", "back": "Multimedia authoring ghép ứng dụng tương tác; Web page authoring tạo trang web đơn giản." },
+        { "id": "c4", "front": "Project management làm gì?", "back": "Lập kế hoạch, lên lịch, theo dõi và phân tích tài nguyên, chi phí dự án." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT",
+      "title": "Cốt lõi Bài 2",
+      "keyIdea": "Chọn phần mềm theo đúng bài toán: bộ Office cho văn phòng, Accounting/Finance/Tax cho tiền bạc, CAD/DTP/Authoring cho thiết kế.",
+      "mantra": "Soạn, tính, thiết kế.",
+      "points": [
+        "Word processing xử lý văn bản; Software suite (Microsoft Office) gom nhiều ứng dụng.",
+        "Accounting cho doanh nghiệp, Personal finance cho cá nhân, Tax preparation làm thuế, Project management theo dõi dự án.",
+        "CAD thiết kế kỹ thuật, DTP dàn trang bản tin, Personal paint vẽ đơn giản, Multimedia/Web authoring tạo sản phẩm số."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 4",
+      "title": "10 câu Ứng dụng văn phòng và đồ họa",
+      "questionStts": [17, 91, 334, 150, 204, 215, 323, 92, 290, 231],
+      "customExplanations": {
+        "17": {
+          "whyRight": "Word processing (Xử lý văn bản) chuyên tạo và thao tác tài liệu chứa chủ yếu văn bản.",
+          "distractors": "Spreadsheet tính bảng số, Database quản lý dữ liệu, Presentation làm slide."
+        },
+        "91": {
+          "whyRight": "Software suite là tập hợp các chương trình riêng lẻ có sẵn cùng nhau như một đơn vị.",
+          "distractors": "Operating System và Utility là phần mềm hệ thống; Integrated Circuit là phần cứng."
+        },
+        "92": {
+          "whyRight": "CAD (Computer-aided design) hỗ trợ chuyên gia tạo bản vẽ kỹ thuật, kiến trúc, khoa học.",
+          "distractors": "DTP dàn trang in ấn, Photo editing chỉnh ảnh, Web authoring tạo trang web."
+        },
+        "150": {
+          "whyRight": "Accounting software giúp doanh nghiệp ghi nhận và báo cáo giao dịch tài chính.",
+          "distractors": "Project management theo dõi tiến độ; Personal finance chỉ dành cho cá nhân, gia đình."
+        },
+        "204": {
+          "whyRight": "Personal finance software giúp gia đình cân đối sổ séc, hóa đơn và thu nhập cá nhân.",
+          "distractors": "Accounting cho doanh nghiệp; Tax preparation chuyên khai thuế; Legal về pháp lý."
+        },
+        "215": {
+          "whyRight": "Tax preparation software hướng dẫn chuẩn bị và nộp các tài liệu thuế.",
+          "distractors": "Personal finance quản lý thu chi chung; Accounting dành cho sổ sách công ty."
+        },
+        "231": {
+          "whyRight": "Multimedia authoring kết hợp văn bản, đồ họa, âm thanh, video, hoạt ảnh thành ứng dụng tương tác.",
+          "distractors": "Video editing chỉ dựng phim; Presentation làm slide; Web authoring chuyên tạo trang web."
+        },
+        "268": {
+          "whyRight": "Personal paint/image editing cung cấp giao diện dễ dùng và công cụ vẽ, sửa ảnh đơn giản.",
+          "distractors": "Professional photo editing, CAD và DTP phức tạp, hướng tới chuyên gia thiết kế."
+        },
+        "290": {
+          "whyRight": "Desktop publishing (DTP) chuyên tạo bản tin (newsletter) bố cục phức tạp nhiều hình ảnh.",
+          "distractors": "Word processing thiên về văn bản thường; Presentation làm slide; Paint chỉ vẽ ảnh."
+        },
+        "323": {
+          "whyRight": "Project management lập kế hoạch, lên lịch, theo dõi sự kiện, tài nguyên và chi phí dự án.",
+          "distractors": "Accounting ghi giao dịch tài chính; Database lưu bản ghi; Presentation để trình chiếu."
+        },
+        "334": {
+          "whyRight": "Microsoft Office là ví dụ tiêu biểu của một software suite (Word, Excel, PowerPoint...).",
+          "distractors": "Windows 10 là hệ điều hành; Photoshop và Chrome là các ứng dụng đơn lẻ."
+        },
+        "367": {
+          "whyRight": "Web page authoring software giúp người mới tạo trang web cá nhân có hình và video dễ dàng.",
+          "distractors": "IDE chuyên nghiệp quá phức tạp; Word và Multimedia authoring không tối ưu làm web đơn giản."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 phần mềm chuyên dụng",
+      "instruction": "Chạm phần mềm rồi chạm đúng mục đích.",
+      "pairs": [
+        { "id": "p1", "term": "CAD software", "meaning": "Thiết kế kỹ thuật và kiến trúc" },
+        { "id": "p2", "term": "DTP software", "meaning": "Dàn trang bản tin bố cục phức tạp" },
+        { "id": "p3", "term": "Software suite", "meaning": "Bộ ứng dụng đóng gói như MS Office" }
+      ]
+    }
+  ]
+}

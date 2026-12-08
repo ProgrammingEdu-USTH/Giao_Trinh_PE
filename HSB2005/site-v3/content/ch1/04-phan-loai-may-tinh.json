@@ -1,0 +1,120 @@
+{
+  "id": "ch1/04-phan-loai-may-tinh",
+  "chapter": "ch1",
+  "chapterTitle": "Chương 1: Nhập môn máy tính",
+  "lessonNumber": 4,
+  "title": "Phân loại máy tính và người dùng",
+  "subtitle": "Server, mainframe, supercomputer, máy tính nhúng",
+  "estimatedMinutes": 5,
+  "coveredStts": [81, 82, 224, 298, 364, 375],
+  "questionsSource": "content/questions-ch1.json",
+  "nextLessonId": "ch2/01-ben-trong-thung-may",
+  "screens": [
+    {
+      "id": "intro",
+      "type": "intro",
+      "badge": "CHƯƠNG 1 · BÀI 4/4",
+      "title": "Từ bảng điều khiển máy giặt đến siêu máy tính",
+      "body": "Không phải máy tính nào cũng có màn hình và bàn phím. Có loại nằm ẩn trong ô tô, có loại chạy cho hàng nghìn người cùng lúc.",
+      "rigId": "ch1-scale-rig"
+    },
+    {
+      "id": "concept-big-computers",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 1/2",
+      "title": "Server, Mainframe và Supercomputer",
+      "body": "Server kiểm soát quyền truy cập và lưu trữ tập trung trong mạng. Mainframe phục vụ hàng nghìn người đồng thời; Supercomputer mạnh và đắt nhất.",
+      "termReveal": {
+        "label": "Máy tính chuyên dụng ẩn bên trong",
+        "term": "Embedded computer (Máy tính nhúng)",
+        "note": "Hoạt động như một thành phần bên trong sản phẩm lớn hơn như ô tô, máy giặt, lò vi sóng."
+      }
+    },
+    {
+      "id": "concept-users",
+      "type": "concept",
+      "badge": "KHÁI NIỆM 2/2",
+      "title": "Phân loại người dùng máy tính",
+      "body": "Home user dùng máy tại nhà để duyệt web, email và giải trí. Mobile user dùng laptop hay điện thoại khi di chuyển giữa nhiều nơi.",
+      "optionalDeepDive": {
+        "title": "Các nhóm khác trong sách",
+        "body": "Ngoài Home và Mobile user, sách còn chia SOHO user (văn phòng nhỏ tại nhà), Power user (đồ họa/kỹ thuật nặng) và Enterprise user."
+      }
+    },
+    {
+      "id": "sort-computers",
+      "type": "sort-columns",
+      "badge": "PHÂN LOẠI NHANH",
+      "title": "Đặt đúng loại máy tính",
+      "instruction": "Chạm mô tả rồi chọn đúng loại máy tính.",
+      "columns": [
+        { "id": "srv", "label": "Server / Mainframe" },
+        { "id": "spec", "label": "Supercomputer / Embedded" }
+      ],
+      "items": [
+        { "id": "c1", "label": "Kiểm soát tài nguyên và lưu tập trung (Server)", "colId": "srv", "feedback": "Server giữ vai trò điều phối tài nguyên trong mạng." },
+        { "id": "c2", "label": "Nhanh nhất, đắt nhất cho bài toán lớn (Supercomputer)", "colId": "spec", "feedback": "Supercomputer chuyên tính toán khoa học siêu phức tạp." },
+        { "id": "c3", "label": "Xử lý hàng trăm đến hàng nghìn người cùng lúc (Mainframe)", "colId": "srv", "feedback": "Mainframe phục vụ khối lượng giao dịch lớn của ngân hàng, hãng bay." },
+        { "id": "c4", "label": "Nằm ẩn trong ô tô, máy giặt (Embedded)", "colId": "spec", "feedback": "Máy tính nhúng làm một nhiệm vụ chuyên biệt trong sản phẩm lớn." }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "badge": "TỔNG KẾT CHƯƠNG 1",
+      "title": "Cốt lõi Bài 4",
+      "keyIdea": "Máy tính trải từ máy tính nhúng siêu nhỏ đến Server, Mainframe và Supercomputer, phục vụ từng nhóm người dùng riêng.",
+      "mantra": "Nhúng, phục vụ, siêu tính toán.",
+      "points": [
+        "Server kiểm soát tài nguyên mạng; Mainframe phục vụ hàng nghìn người dùng đồng thời.",
+        "Supercomputer nhanh nhất, đắt nhất; Embedded computer gắn trong sản phẩm lớn hơn.",
+        "Home user dùng tại nhà; Mobile user làm việc khi đang di chuyển."
+      ]
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "badge": "KIỂM TRA · CHƯƠNG 1",
+      "title": "6 câu Phân loại máy tính",
+      "questionStts": [298, 81, 224, 82, 364, 375],
+      "customExplanations": {
+        "81": {
+          "whyRight": "Mainframe là máy lớn, mạnh, xử lý hàng trăm đến hàng nghìn người dùng đồng thời.",
+          "distractors": "Supercomputer thiên về tốc độ tính toán đỉnh; Server và PC quy mô nhỏ hơn."
+        },
+        "82": {
+          "whyRight": "Embedded computer là máy tính chuyên dụng nằm bên trong một sản phẩm lớn hơn.",
+          "distractors": "Mainframe, Server và Mobile device đều là thiết bị máy tính độc lập."
+        },
+        "224": {
+          "whyRight": "Supercomputer là loại máy tính siêu mạnh, nhanh nhất và đắt nhất.",
+          "distractors": "Mainframe, Server và Workstation chậm và rẻ hơn siêu máy tính."
+        },
+        "298": {
+          "whyRight": "Server kiểm soát quyền truy cập tài nguyên và cung cấp vùng lưu trữ tập trung.",
+          "distractors": "Server không chỉ để duyệt web và luôn hoạt động trong một mạng máy tính."
+        },
+        "364": {
+          "whyRight": "Người mua máy tính tại nhà để duyệt web, email, giải trí là Home user.",
+          "distractors": "SOHO dùng cho kinh doanh nhỏ, Mobile hay di chuyển, Power dùng phần mềm nặng."
+        },
+        "375": {
+          "whyRight": "Mobile user là người dùng máy tính hoặc thiết bị di động khi đang di chuyển.",
+          "distractors": "Home user ở tại nhà, SOHO ở văn phòng nhỏ, Power user làm tác vụ nặng."
+        }
+      }
+    },
+    {
+      "id": "match",
+      "type": "match-pairs",
+      "badge": "GHÉP CẶP",
+      "title": "Chốt 3 loại máy tính",
+      "instruction": "Chạm loại máy rồi chạm đúng đặc điểm.",
+      "pairs": [
+        { "id": "p1", "term": "Mainframe", "meaning": "Phục vụ hàng nghìn người cùng lúc" },
+        { "id": "p2", "term": "Supercomputer", "meaning": "Nhanh nhất, mạnh nhất và đắt nhất" },
+        { "id": "p3", "term": "Embedded computer", "meaning": "Nằm ẩn trong sản phẩm lớn hơn" }
+      ]
+    }
+  ]
+}
