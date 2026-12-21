@@ -1,0 +1,1720 @@
+[
+  {
+    "bai_id": "PY01",
+    "ky_nang": "kieu-va-phep-tinh",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "PY02",
+    "ky_nang": "moi-truong",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY01"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "PY03",
+    "ky_nang": "moi-truong",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY02"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "PY04",
+    "ky_nang": "kieu-va-phep-tinh",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY03"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "PY05",
+    "ky_nang": "kieu-va-phep-tinh",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY04"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "PY06",
+    "ky_nang": "van-ban",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY05"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "PY07",
+    "ky_nang": "van-ban",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY06"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "PY08",
+    "ky_nang": "van-ban",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY07"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "PY09",
+    "ky_nang": "dieu-khien",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY08"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "PY10",
+    "ky_nang": "cau-truc-du-lieu",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY09"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "PY11",
+    "ky_nang": "cau-truc-du-lieu",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY10"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "PY12",
+    "ky_nang": "cau-truc-du-lieu",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY11"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "PY13",
+    "ky_nang": "cau-truc-du-lieu",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY12"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "PY14",
+    "ky_nang": "dieu-khien",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY13"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "PY15",
+    "ky_nang": "dieu-khien",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY14"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "PY16",
+    "ky_nang": "ham-va-mo-dun",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY15"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "PY17",
+    "ky_nang": "ham-va-mo-dun",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY11",
+      "PY16"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "PY18",
+    "ky_nang": "xu-ly-loi",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY09",
+      "PY12",
+      "PY16"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "NP01",
+    "ky_nang": "mang-numpy",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY10",
+      "PY16"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP02",
+    "ky_nang": "mang-numpy",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP01"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP03",
+    "ky_nang": "mang-numpy",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP01"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "NP04",
+    "ky_nang": "tinh-tren-mang",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP01",
+      "NP03"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP05",
+    "ky_nang": "mang-numpy",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP01",
+      "NP02"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP06",
+    "ky_nang": "mang-numpy",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP01"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP07",
+    "ky_nang": "mang-numpy",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP06"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP08",
+    "ky_nang": "mang-numpy",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP05",
+      "NP07"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP09",
+    "ky_nang": "mang-numpy",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP02",
+      "NP06",
+      "NP07"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP10",
+    "ky_nang": "tinh-tren-mang",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP04",
+      "NP06"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP11",
+    "ky_nang": "tinh-tren-mang",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP07",
+      "NP09",
+      "NP10"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP12",
+    "ky_nang": "tinh-tren-mang",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP05",
+      "NP08",
+      "NP11"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "NP13",
+    "ky_nang": "loc-va-gan-nhan",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP02",
+      "NP04"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP14",
+    "ky_nang": "loc-va-gan-nhan",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP13"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "NP15",
+    "ky_nang": "loc-va-gan-nhan",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP04",
+      "NP14"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP16",
+    "ky_nang": "thong-ke",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "NP10",
+      "NP12"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "NP17",
+    "ky_nang": "kiem-tra-du-lieu",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "NP03",
+      "NP14",
+      "NP16"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "NP18",
+    "ky_nang": "tinh-tren-mang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "NP04",
+      "NP07",
+      "NP12",
+      "NP15",
+      "NP16"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "NP19",
+    "ky_nang": "mang-numpy",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "NP09"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "NP20",
+    "ky_nang": "tinh-tren-mang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "NP03",
+      "NP10"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "NP21",
+    "ky_nang": "nhap-xuat-bang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "NP07",
+      "NP09",
+      "NP17"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "NP22",
+    "ky_nang": "lay-mau",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "NP01",
+      "NP05"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "NP23",
+    "ky_nang": "tinh-tren-mang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "NP12",
+      "NP15"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD01",
+    "ky_nang": "bang-pandas",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP01",
+      "NP02",
+      "NP03"
+    ],
+    "thoi_luong_phut": 10
+  },
+  {
+    "bai_id": "PD02",
+    "ky_nang": "bang-pandas",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PD01"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "PD03",
+    "ky_nang": "bang-pandas",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PD02"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "PD04",
+    "ky_nang": "bang-pandas",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PD03"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD05",
+    "ky_nang": "loc-va-gan-nhan",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PD04"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD06",
+    "ky_nang": "bang-pandas",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PD05"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD07",
+    "ky_nang": "kiem-tra-du-lieu",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PD06"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD08",
+    "ky_nang": "kiem-tra-du-lieu",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PD07"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD09",
+    "ky_nang": "kiem-tra-du-lieu",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PD08"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD10",
+    "ky_nang": "kiem-tra-du-lieu",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PD09"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD11",
+    "ky_nang": "thong-ke",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PD10"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD12",
+    "ky_nang": "nhap-xuat-bang",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PD11"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "PD13",
+    "ky_nang": "nhap-xuat-bang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD12"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "PD14",
+    "ky_nang": "tong-hop-nhom",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD13"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD15",
+    "ky_nang": "tong-hop-nhom",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD14"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD16",
+    "ky_nang": "ghep-va-doi-dang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD15"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "PD17",
+    "ky_nang": "ghep-va-doi-dang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD16"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "PD18",
+    "ky_nang": "ghep-va-doi-dang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD17"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD19",
+    "ky_nang": "ghep-va-doi-dang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD18"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD20",
+    "ky_nang": "tong-hop-nhom",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD19"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD21",
+    "ky_nang": "thoi-gian",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD20"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD22",
+    "ky_nang": "thoi-gian",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD21"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD23",
+    "ky_nang": "thoi-gian",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD22"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD24",
+    "ky_nang": "thoi-gian",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD23"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD25",
+    "ky_nang": "bang-pandas",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "PD24"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD26",
+    "ky_nang": "loc-va-gan-nhan",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "PD25"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD27",
+    "ky_nang": "ghep-va-doi-dang",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "PD26"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "PD28",
+    "ky_nang": "nhap-xuat-bang",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "PD27"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "PD29",
+    "ky_nang": "sql-python",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "PD28"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "PD30",
+    "ky_nang": "kiem-tra-du-lieu",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "PD29"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "PD31",
+    "ky_nang": "thong-ke",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "PD30"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "PD32",
+    "ky_nang": "bao-cao",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "PD31"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "VZ01",
+    "ky_nang": "bieu-do",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "NP02"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "VZ02",
+    "ky_nang": "bieu-do",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "VZ01"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "VZ03",
+    "ky_nang": "bieu-do",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "VZ02",
+      "NP17"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "VZ04",
+    "ky_nang": "bieu-do",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "VZ02",
+      "NP05"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "VZ05",
+    "ky_nang": "bieu-do",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "VZ02"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "VZ06",
+    "ky_nang": "bieu-do-thong-ke",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "VZ02",
+      "NP10"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "VZ07",
+    "ky_nang": "bieu-do-thong-ke",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ06",
+      "NP16"
+    ],
+    "thoi_luong_phut": 18
+  },
+  {
+    "bai_id": "VZ08",
+    "ky_nang": "bieu-do",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ02",
+      "NP07"
+    ],
+    "thoi_luong_phut": 19
+  },
+  {
+    "bai_id": "VZ09",
+    "ky_nang": "trinh-bay-hinh",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "VZ03"
+    ],
+    "thoi_luong_phut": 18
+  },
+  {
+    "bai_id": "VZ10",
+    "ky_nang": "trinh-bay-hinh",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ09"
+    ],
+    "thoi_luong_phut": 18
+  },
+  {
+    "bai_id": "VZ11",
+    "ky_nang": "trinh-bay-hinh",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ04",
+      "VZ09"
+    ],
+    "thoi_luong_phut": 20
+  },
+  {
+    "bai_id": "VZ12",
+    "ky_nang": "trinh-bay-hinh",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ02",
+      "VZ11"
+    ],
+    "thoi_luong_phut": 20
+  },
+  {
+    "bai_id": "VZ13",
+    "ky_nang": "bieu-do-thong-ke",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "VZ07",
+      "NP16"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "VZ14",
+    "ky_nang": "trinh-bay-hinh",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ09",
+      "VZ12"
+    ],
+    "thoi_luong_phut": 18
+  },
+  {
+    "bai_id": "VZ15",
+    "ky_nang": "bieu-do",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ04",
+      "PD08",
+      "PD14",
+      "PD21"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "VZ16",
+    "ky_nang": "bieu-do-thong-ke",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ06",
+      "PD02",
+      "PD05"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "VZ17",
+    "ky_nang": "bieu-do-thong-ke",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ07",
+      "VZ16",
+      "PD14"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "VZ18",
+    "ky_nang": "bieu-do-thong-ke",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "VZ05",
+      "VZ13",
+      "VZ17"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "VZ19",
+    "ky_nang": "bieu-do-thong-ke",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "VZ12",
+      "VZ18"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "VZ20",
+    "ky_nang": "bieu-do-tuong-tac",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ05",
+      "PD02"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "VZ21",
+    "ky_nang": "bieu-do-tuong-tac",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "VZ20",
+      "VZ12",
+      "PD05"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "VZ22",
+    "ky_nang": "bieu-do-tuong-tac",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ20",
+      "VZ21"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "VZ23",
+    "ky_nang": "bieu-do-tuong-tac",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "VZ21",
+      "PD05",
+      "PY16"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "VZ24",
+    "ky_nang": "trinh-bay-hinh",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ11",
+      "VZ13"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "VZ25",
+    "ky_nang": "bieu-do-tuong-tac",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "VZ14"
+    ],
+    "thoi_luong_phut": 19
+  },
+  {
+    "bai_id": "VZ26",
+    "ky_nang": "bao-cao",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "VZ15",
+      "VZ22",
+      "VZ24",
+      "PD14"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "VZ27",
+    "ky_nang": "bieu-do",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ04",
+      "VZ13"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "EX08",
+    "ky_nang": "mang-numpy",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "NP22",
+      "NP08"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "VZ28",
+    "ky_nang": "bieu-do",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "VZ08",
+      "EX08"
+    ],
+    "thoi_luong_phut": 18
+  },
+  {
+    "bai_id": "VZ29",
+    "ky_nang": "bieu-do",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "VZ28",
+      "EX08"
+    ],
+    "thoi_luong_phut": 18
+  },
+  {
+    "bai_id": "VZ30",
+    "ky_nang": "bieu-do-tuong-tac",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "VZ23",
+      "VZ25"
+    ],
+    "thoi_luong_phut": 19
+  },
+  {
+    "bai_id": "SY01",
+    "ky_nang": "thoi-gian",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY18"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "SY02",
+    "ky_nang": "lay-mau",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY01"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "SY03",
+    "ky_nang": "van-ban",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY02"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "SY04",
+    "ky_nang": "moi-truong",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PY03"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "SY05",
+    "ky_nang": "doi-tuong",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PY18"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "SY06",
+    "ky_nang": "doi-tuong",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY05"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "SY07",
+    "ky_nang": "doi-tuong",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY06"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "SY08",
+    "ky_nang": "doi-tuong",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY07"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "SY09",
+    "ky_nang": "doi-tuong",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY08"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "SY10",
+    "ky_nang": "doi-tuong",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY09"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "SY11",
+    "ky_nang": "ham-va-mo-dun",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PY18"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "SY12",
+    "ky_nang": "ham-va-mo-dun",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY11"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "SY13",
+    "ky_nang": "thong-ke",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY12",
+      "NP06",
+      "NP10"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "SY14",
+    "ky_nang": "giao-dien",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY13"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "SY15",
+    "ky_nang": "tep-va-luu-tru",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PY18"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "SY16",
+    "ky_nang": "tep-va-luu-tru",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY15"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "SY17",
+    "ky_nang": "tep-va-luu-tru",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY16"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "SY18",
+    "ky_nang": "tep-va-luu-tru",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY17"
+    ],
+    "thoi_luong_phut": 21
+  },
+  {
+    "bai_id": "SY19",
+    "ky_nang": "tep-va-luu-tru",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY18"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "SY20",
+    "ky_nang": "tep-va-luu-tru",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY19"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "SY21",
+    "ky_nang": "tep-va-luu-tru",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY20"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "SY22",
+    "ky_nang": "nhap-xuat-bang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD02"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "SY23",
+    "ky_nang": "nhap-xuat-bang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY22"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "SY24",
+    "ky_nang": "sql-python",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PD02"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "SY25",
+    "ky_nang": "cau-truc-du-lieu",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY01",
+      "SY04",
+      "PY18"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "SY26",
+    "ky_nang": "doi-tuong",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY05",
+      "SY06",
+      "SY07",
+      "SY10",
+      "SY12",
+      "SY13",
+      "SY14",
+      "SY25"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "SY27",
+    "ky_nang": "tep-va-luu-tru",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY15",
+      "SY16",
+      "SY18",
+      "SY20",
+      "SY26"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "SY28",
+    "ky_nang": "tep-va-luu-tru",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "SY21",
+      "SY27"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "CT01",
+    "ky_nang": "tien-trinh",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "PY16"
+    ],
+    "thoi_luong_phut": 20
+  },
+  {
+    "bai_id": "CT02",
+    "ky_nang": "tien-trinh",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT01"
+    ],
+    "thoi_luong_phut": 19
+  },
+  {
+    "bai_id": "CT03",
+    "ky_nang": "tien-trinh",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT02"
+    ],
+    "thoi_luong_phut": 21
+  },
+  {
+    "bai_id": "CT04",
+    "ky_nang": "tien-trinh",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT03"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "CT05",
+    "ky_nang": "tien-trinh",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT04"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "CT06",
+    "ky_nang": "tien-trinh",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT05"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "CT07",
+    "ky_nang": "tien-trinh",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "PY18",
+      "CT01"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "CT08",
+    "ky_nang": "tien-trinh",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT07"
+    ],
+    "thoi_luong_phut": 18
+  },
+  {
+    "bai_id": "CT09",
+    "ky_nang": "dong-thoi",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "PY17",
+      "CT03"
+    ],
+    "thoi_luong_phut": 22
+  },
+  {
+    "bai_id": "CT10",
+    "ky_nang": "dong-thoi",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT09"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "CT11",
+    "ky_nang": "dong-thoi",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT10",
+      "SY05",
+      "SY07"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "CT12",
+    "ky_nang": "dong-thoi",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT11"
+    ],
+    "thoi_luong_phut": 16
+  },
+  {
+    "bai_id": "CT13",
+    "ky_nang": "dong-thoi",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT12",
+      "SY28"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "EX05",
+    "ky_nang": "dong-thoi",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT09",
+      "CT12"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "CT14",
+    "ky_nang": "dong-thoi",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT02",
+      "EX05",
+      "SY12"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "CT15",
+    "ky_nang": "tien-trinh",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT07",
+      "CT08",
+      "SY15"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "RC01",
+    "ky_nang": "tien-trinh",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "CT09"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "GU01",
+    "ky_nang": "giao-dien",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "CT10",
+      "CT13"
+    ],
+    "thoi_luong_phut": 18
+  },
+  {
+    "bai_id": "GU02",
+    "ky_nang": "giao-dien",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "GU01"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "GU03",
+    "ky_nang": "giao-dien",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "GU02"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "GU04",
+    "ky_nang": "giao-dien",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "GU03"
+    ],
+    "thoi_luong_phut": 15
+  },
+  {
+    "bai_id": "GU05",
+    "ky_nang": "giao-dien",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "GU04"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "GU06",
+    "ky_nang": "giao-dien",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "GU05"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "GU07",
+    "ky_nang": "giao-dien",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "GU06"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "GU08",
+    "ky_nang": "giao-dien",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "GU07"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "GU09",
+    "ky_nang": "giao-dien",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "GU08"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "GU10",
+    "ky_nang": "giao-dien",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "GU09"
+    ],
+    "thoi_luong_phut": 14
+  },
+  {
+    "bai_id": "GU11",
+    "ky_nang": "dong-thoi",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "GU10",
+      "CT10",
+      "CT13"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "GU12",
+    "ky_nang": "giao-dien",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "GU11",
+      "CT10",
+      "CT13"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "EX01",
+    "ky_nang": "nhap-xuat-bang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "NP21",
+      "PD12"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "EX02",
+    "ky_nang": "nhap-xuat-bang",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "EX01",
+      "NP17"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "EX03",
+    "ky_nang": "moi-truong",
+    "bac": "cơ bản",
+    "can_hoc_truoc": [
+      "PY03"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "EX04",
+    "ky_nang": "tien-trinh",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "CT02",
+      "CT03"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "EX06",
+    "ky_nang": "dong-thoi",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "CT13"
+    ],
+    "thoi_luong_phut": 17
+  },
+  {
+    "bai_id": "EX07",
+    "ky_nang": "xu-ly-loi",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "PY18"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "RD01",
+    "ky_nang": "trinh-bay-hinh",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "VZ09",
+      "VZ11"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "RD02",
+    "ky_nang": "mang-numpy",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "NP08",
+      "NP09",
+      "NP19"
+    ],
+    "thoi_luong_phut": 11
+  },
+  {
+    "bai_id": "RD03",
+    "ky_nang": "mang-numpy",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "NP14",
+      "NP19"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "RD04",
+    "ky_nang": "tinh-tren-mang",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "NP18",
+      "NP20",
+      "RD02"
+    ],
+    "thoi_luong_phut": 12
+  },
+  {
+    "bai_id": "RD05",
+    "ky_nang": "lay-mau",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "NP16",
+      "NP22",
+      "NP18"
+    ],
+    "thoi_luong_phut": 13
+  },
+  {
+    "bai_id": "TH01",
+    "ky_nang": "kiem-tra-du-lieu",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "RD05",
+      "PD32"
+    ],
+    "thoi_luong_phut": 9
+  },
+  {
+    "bai_id": "TH02",
+    "ky_nang": "tong-hop-nhom",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "TH01"
+    ],
+    "thoi_luong_phut": 8
+  },
+  {
+    "bai_id": "TH03",
+    "ky_nang": "thoi-gian",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "TH02"
+    ],
+    "thoi_luong_phut": 9
+  },
+  {
+    "bai_id": "TH04",
+    "ky_nang": "thong-ke",
+    "bac": "vừa",
+    "can_hoc_truoc": [
+      "TH03"
+    ],
+    "thoi_luong_phut": 9
+  },
+  {
+    "bai_id": "TH05",
+    "ky_nang": "bao-cao",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "TH04",
+      "PD32"
+    ],
+    "thoi_luong_phut": 9
+  },
+  {
+    "bai_id": "TH06",
+    "ky_nang": "kiem-tra-du-lieu",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "TH05",
+      "PD30"
+    ],
+    "thoi_luong_phut": 8
+  },
+  {
+    "bai_id": "TH07",
+    "ky_nang": "bao-cao",
+    "bac": "nâng cao",
+    "can_hoc_truoc": [
+      "TH06"
+    ],
+    "thoi_luong_phut": 10
+  }
+]
