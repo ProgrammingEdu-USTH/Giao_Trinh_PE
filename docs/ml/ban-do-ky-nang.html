@@ -119,7 +119,7 @@ h1{font-size:clamp(26px,2.5vw,34px);line-height:1.25;font-weight:600;letter-spac
 .summary span+span{margin-left:17px;padding-left:17px;border-left:1px solid var(--line)}
 .summary svg,.count svg,nav svg,#leave svg,#clear svg{width:18px;height:18px}
 .summary svg{color:var(--accent)}
-nav{gap:10px}
+nav{gap:10px;flex-wrap:wrap}
 nav a,#leave,#clear{font-size:13px;color:var(--soft);border:1px solid var(--edge);border-radius:var(--curve);background:var(--field);min-height:44px;padding:0 15px;white-space:nowrap}
 nav a svg{color:var(--accent)}
 a:hover,#clear:hover{color:var(--accent);background:var(--hi);border-color:var(--stroke)}
@@ -244,6 +244,7 @@ footer{margin-top:19px;line-height:1.7}
  .summary{font-size:12px;gap:6px 12px}
  .summary span{gap:4px}.summary span+span{margin-left:0;padding-left:0;border:none}
  .summary svg,.count svg,nav svg{width:16px;height:16px}
+ nav{gap:6px}nav a{padding-inline:7px;gap:5px}nav .data-label{display:none}
  nav a{flex:1}.tools{gap:10px;margin-top:15px;grid-template-columns:minmax(0,1.34fr) minmax(0,1fr)}
  .tools label{font-size:12px}.tools label:first-child{grid-column:1/-1}
  #clear{grid-column:2;min-height:46px;font-size:13px}
@@ -256,6 +257,7 @@ footer{margin-top:19px;line-height:1.7}
  .summary svg{display:none}
  .summary span+span:before{content:"·";color:var(--accent);margin-right:3px}
 }
+@media(max-width:380px){nav svg{display:none}nav a{font-size:11.5px;padding-inline:5px}}
 @media(max-width:350px){
  .brand span{font-size:13px;white-space:nowrap}.brand{gap:4px}.brand svg{height:25px;width:25px}.chrome{padding-inline:8px;gap:4px}
  #card{padding-inline:13px}
@@ -299,7 +301,8 @@ footer{margin-top:19px;line-height:1.7}
  </div>
  <nav aria-label="Tài liệu">
   <a href="./ban-do-ky-nang.md"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/></svg>Cách gán nhãn</a>
-  <a href="./ban-do-ky-nang.json"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4H6a2 2 0 0 0-2 2v3a3 3 0 0 1-2 3 3 3 0 0 1 2 3v3a2 2 0 0 0 2 2h1M17 4h1a2 2 0 0 1 2 2v3a3 3 0 0 0 2 3 3 3 0 0 0-2 3v3a2 2 0 0 1-2 2h-1"/></svg>Dữ liệu JSON</a>
+  <a href="./ban-do-ky-nang.json"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4H6a2 2 0 0 0-2 2v3a3 3 0 0 1-2 3 3 3 0 0 1 2 3v3a2 2 0 0 0 2 2h1M17 4h1a2 2 0 0 1 2 2v3a3 3 0 0 0 2 3 3 3 0 0 0-2 3v3a2 2 0 0 1-2 2h-1"/></svg><span><span class="data-label">Dữ liệu </span>JSON</span></a>
+  <a href="./ban-do-ky-nang.csv" download="ban-do-ky-nang.csv"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Tải CSV</a>
  </nav>
  <p class="summary">
   <span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></svg>179 bài</span><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>29 kỹ năng</span><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2.3"/><circle cx="19" cy="18" r="2.3"/><path d="M7.3 6H17a3 3 0 0 1 0 6H7a3 3 0 0 0 0 6h9.7"/></svg>287 quan hệ học trước</span>

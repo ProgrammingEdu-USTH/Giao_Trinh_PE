@@ -1,0 +1,180 @@
+bai_id,ky_nang,bac,can_hoc_truoc,thoi_luong_phut
+PY01,kieu-va-phep-tinh,cơ bản,[],16
+PY02,moi-truong,cơ bản,"[""PY01""]",14
+PY03,moi-truong,cơ bản,"[""PY02""]",14
+PY04,kieu-va-phep-tinh,cơ bản,"[""PY03""]",17
+PY05,kieu-va-phep-tinh,cơ bản,"[""PY04""]",13
+PY06,van-ban,cơ bản,"[""PY05""]",12
+PY07,van-ban,cơ bản,"[""PY06""]",13
+PY08,van-ban,cơ bản,"[""PY07""]",14
+PY09,dieu-khien,cơ bản,"[""PY08""]",14
+PY10,cau-truc-du-lieu,cơ bản,"[""PY09""]",17
+PY11,cau-truc-du-lieu,cơ bản,"[""PY10""]",15
+PY12,cau-truc-du-lieu,cơ bản,"[""PY11""]",15
+PY13,cau-truc-du-lieu,cơ bản,"[""PY12""]",13
+PY14,dieu-khien,cơ bản,"[""PY13""]",14
+PY15,dieu-khien,cơ bản,"[""PY14""]",14
+PY16,ham-va-mo-dun,cơ bản,"[""PY15""]",13
+PY17,ham-va-mo-dun,cơ bản,"[""PY11"",""PY16""]",13
+PY18,xu-ly-loi,cơ bản,"[""PY09"",""PY12"",""PY16""]",15
+NP01,mang-numpy,cơ bản,"[""PY10"",""PY16""]",10
+NP02,mang-numpy,cơ bản,"[""NP01""]",10
+NP03,mang-numpy,cơ bản,"[""NP01""]",11
+NP04,tinh-tren-mang,cơ bản,"[""NP01"",""NP03""]",10
+NP05,mang-numpy,cơ bản,"[""NP01"",""NP02""]",10
+NP06,mang-numpy,cơ bản,"[""NP01""]",10
+NP07,mang-numpy,cơ bản,"[""NP06""]",10
+NP08,mang-numpy,cơ bản,"[""NP05"",""NP07""]",10
+NP09,mang-numpy,cơ bản,"[""NP02"",""NP06"",""NP07""]",10
+NP10,tinh-tren-mang,cơ bản,"[""NP04"",""NP06""]",10
+NP11,tinh-tren-mang,cơ bản,"[""NP07"",""NP09"",""NP10""]",10
+NP12,tinh-tren-mang,cơ bản,"[""NP05"",""NP08"",""NP11""]",11
+NP13,loc-va-gan-nhan,cơ bản,"[""NP02"",""NP04""]",10
+NP14,loc-va-gan-nhan,cơ bản,"[""NP13""]",11
+NP15,loc-va-gan-nhan,cơ bản,"[""NP04"",""NP14""]",10
+NP16,thong-ke,vừa,"[""NP10"",""NP12""]",11
+NP17,kiem-tra-du-lieu,vừa,"[""NP03"",""NP14"",""NP16""]",11
+NP18,tinh-tren-mang,vừa,"[""NP04"",""NP07"",""NP12"",""NP15"",""NP16""]",11
+NP19,mang-numpy,vừa,"[""NP09""]",11
+NP20,tinh-tren-mang,vừa,"[""NP03"",""NP10""]",10
+NP21,nhap-xuat-bang,vừa,"[""NP07"",""NP09"",""NP17""]",12
+NP22,lay-mau,vừa,"[""NP01"",""NP05""]",11
+NP23,tinh-tren-mang,vừa,"[""NP12"",""NP15""]",11
+PD01,bang-pandas,cơ bản,"[""NP01"",""NP02"",""NP03""]",10
+PD02,bang-pandas,cơ bản,"[""PD01""]",14
+PD03,bang-pandas,cơ bản,"[""PD02""]",12
+PD04,bang-pandas,cơ bản,"[""PD03""]",11
+PD05,loc-va-gan-nhan,cơ bản,"[""PD04""]",11
+PD06,bang-pandas,cơ bản,"[""PD05""]",11
+PD07,kiem-tra-du-lieu,cơ bản,"[""PD06""]",11
+PD08,kiem-tra-du-lieu,cơ bản,"[""PD07""]",11
+PD09,kiem-tra-du-lieu,cơ bản,"[""PD08""]",11
+PD10,kiem-tra-du-lieu,cơ bản,"[""PD09""]",11
+PD11,thong-ke,cơ bản,"[""PD10""]",11
+PD12,nhap-xuat-bang,cơ bản,"[""PD11""]",13
+PD13,nhap-xuat-bang,vừa,"[""PD12""]",17
+PD14,tong-hop-nhom,vừa,"[""PD13""]",11
+PD15,tong-hop-nhom,vừa,"[""PD14""]",11
+PD16,ghep-va-doi-dang,vừa,"[""PD15""]",13
+PD17,ghep-va-doi-dang,vừa,"[""PD16""]",12
+PD18,ghep-va-doi-dang,vừa,"[""PD17""]",11
+PD19,ghep-va-doi-dang,vừa,"[""PD18""]",11
+PD20,tong-hop-nhom,vừa,"[""PD19""]",11
+PD21,thoi-gian,vừa,"[""PD20""]",11
+PD22,thoi-gian,vừa,"[""PD21""]",11
+PD23,thoi-gian,vừa,"[""PD22""]",11
+PD24,thoi-gian,vừa,"[""PD23""]",11
+PD25,bang-pandas,nâng cao,"[""PD24""]",11
+PD26,loc-va-gan-nhan,nâng cao,"[""PD25""]",11
+PD27,ghep-va-doi-dang,nâng cao,"[""PD26""]",11
+PD28,nhap-xuat-bang,nâng cao,"[""PD27""]",12
+PD29,sql-python,nâng cao,"[""PD28""]",12
+PD30,kiem-tra-du-lieu,nâng cao,"[""PD29""]",13
+PD31,thong-ke,nâng cao,"[""PD30""]",12
+PD32,bao-cao,nâng cao,"[""PD31""]",13
+VZ01,bieu-do,cơ bản,"[""NP02""]",16
+VZ02,bieu-do,cơ bản,"[""VZ01""]",17
+VZ03,bieu-do,cơ bản,"[""VZ02"",""NP17""]",16
+VZ04,bieu-do,cơ bản,"[""VZ02"",""NP05""]",16
+VZ05,bieu-do,cơ bản,"[""VZ02""]",16
+VZ06,bieu-do-thong-ke,cơ bản,"[""VZ02"",""NP10""]",15
+VZ07,bieu-do-thong-ke,vừa,"[""VZ06"",""NP16""]",18
+VZ08,bieu-do,vừa,"[""VZ02"",""NP07""]",19
+VZ09,trinh-bay-hinh,cơ bản,"[""VZ03""]",18
+VZ10,trinh-bay-hinh,vừa,"[""VZ09""]",18
+VZ11,trinh-bay-hinh,vừa,"[""VZ04"",""VZ09""]",20
+VZ12,trinh-bay-hinh,vừa,"[""VZ02"",""VZ11""]",20
+VZ13,bieu-do-thong-ke,nâng cao,"[""VZ07"",""NP16""]",17
+VZ14,trinh-bay-hinh,vừa,"[""VZ09"",""VZ12""]",18
+VZ15,bieu-do,vừa,"[""VZ04"",""PD08"",""PD14"",""PD21""]",16
+VZ16,bieu-do-thong-ke,vừa,"[""VZ06"",""PD02"",""PD05""]",17
+VZ17,bieu-do-thong-ke,vừa,"[""VZ07"",""VZ16"",""PD14""]",16
+VZ18,bieu-do-thong-ke,nâng cao,"[""VZ05"",""VZ13"",""VZ17""]",17
+VZ19,bieu-do-thong-ke,nâng cao,"[""VZ12"",""VZ18""]",16
+VZ20,bieu-do-tuong-tac,vừa,"[""VZ05"",""PD02""]",13
+VZ21,bieu-do-tuong-tac,nâng cao,"[""VZ20"",""VZ12"",""PD05""]",15
+VZ22,bieu-do-tuong-tac,vừa,"[""VZ20"",""VZ21""]",14
+VZ23,bieu-do-tuong-tac,nâng cao,"[""VZ21"",""PD05"",""PY16""]",13
+VZ24,trinh-bay-hinh,vừa,"[""VZ11"",""VZ13""]",17
+VZ25,bieu-do-tuong-tac,nâng cao,"[""VZ14""]",19
+VZ26,bao-cao,nâng cao,"[""VZ15"",""VZ22"",""VZ24"",""PD14""]",17
+VZ27,bieu-do,vừa,"[""VZ04"",""VZ13""]",16
+EX08,mang-numpy,vừa,"[""NP22"",""NP08""]",17
+VZ28,bieu-do,nâng cao,"[""VZ08"",""EX08""]",18
+VZ29,bieu-do,nâng cao,"[""VZ28"",""EX08""]",18
+VZ30,bieu-do-tuong-tac,nâng cao,"[""VZ23"",""VZ25""]",19
+SY01,thoi-gian,cơ bản,"[""PY18""]",13
+SY02,lay-mau,vừa,"[""SY01""]",14
+SY03,van-ban,vừa,"[""SY02""]",12
+SY04,moi-truong,vừa,"[""PY03""]",11
+SY05,doi-tuong,vừa,"[""PY18""]",16
+SY06,doi-tuong,vừa,"[""SY05""]",14
+SY07,doi-tuong,vừa,"[""SY06""]",16
+SY08,doi-tuong,vừa,"[""SY07""]",13
+SY09,doi-tuong,vừa,"[""SY08""]",17
+SY10,doi-tuong,vừa,"[""SY09""]",15
+SY11,ham-va-mo-dun,vừa,"[""PY18""]",15
+SY12,ham-va-mo-dun,vừa,"[""SY11""]",16
+SY13,thong-ke,vừa,"[""SY12"",""NP06"",""NP10""]",11
+SY14,giao-dien,vừa,"[""SY13""]",12
+SY15,tep-va-luu-tru,vừa,"[""PY18""]",16
+SY16,tep-va-luu-tru,vừa,"[""SY15""]",13
+SY17,tep-va-luu-tru,vừa,"[""SY16""]",17
+SY18,tep-va-luu-tru,vừa,"[""SY17""]",21
+SY19,tep-va-luu-tru,vừa,"[""SY18""]",13
+SY20,tep-va-luu-tru,vừa,"[""SY19""]",15
+SY21,tep-va-luu-tru,vừa,"[""SY20""]",15
+SY22,nhap-xuat-bang,vừa,"[""PD02""]",14
+SY23,nhap-xuat-bang,vừa,"[""SY22""]",15
+SY24,sql-python,vừa,"[""PD02""]",14
+SY25,cau-truc-du-lieu,vừa,"[""SY01"",""SY04"",""PY18""]",12
+SY26,doi-tuong,vừa,"[""SY05"",""SY06"",""SY07"",""SY10"",""SY12"",""SY13"",""SY14"",""SY25""]",16
+SY27,tep-va-luu-tru,vừa,"[""SY15"",""SY16"",""SY18"",""SY20"",""SY26""]",13
+SY28,tep-va-luu-tru,vừa,"[""SY21"",""SY27""]",13
+CT01,tien-trinh,nâng cao,"[""PY16""]",20
+CT02,tien-trinh,nâng cao,"[""CT01""]",19
+CT03,tien-trinh,nâng cao,"[""CT02""]",21
+CT04,tien-trinh,nâng cao,"[""CT03""]",13
+CT05,tien-trinh,nâng cao,"[""CT04""]",13
+CT06,tien-trinh,nâng cao,"[""CT05""]",14
+CT07,tien-trinh,nâng cao,"[""PY18"",""CT01""]",16
+CT08,tien-trinh,nâng cao,"[""CT07""]",18
+CT09,dong-thoi,nâng cao,"[""PY17"",""CT03""]",22
+CT10,dong-thoi,nâng cao,"[""CT09""]",14
+CT11,dong-thoi,nâng cao,"[""CT10"",""SY05"",""SY07""]",15
+CT12,dong-thoi,nâng cao,"[""CT11""]",16
+CT13,dong-thoi,nâng cao,"[""CT12"",""SY28""]",13
+EX05,dong-thoi,nâng cao,"[""CT09"",""CT12""]",15
+CT14,dong-thoi,nâng cao,"[""CT02"",""EX05"",""SY12""]",13
+CT15,tien-trinh,nâng cao,"[""CT07"",""CT08"",""SY15""]",12
+RC01,tien-trinh,vừa,"[""CT09""]",11
+GU01,giao-dien,vừa,"[""CT10"",""CT13""]",18
+GU02,giao-dien,vừa,"[""GU01""]",14
+GU03,giao-dien,vừa,"[""GU02""]",15
+GU04,giao-dien,vừa,"[""GU03""]",15
+GU05,giao-dien,vừa,"[""GU04""]",14
+GU06,giao-dien,vừa,"[""GU05""]",14
+GU07,giao-dien,vừa,"[""GU06""]",14
+GU08,giao-dien,vừa,"[""GU07""]",14
+GU09,giao-dien,vừa,"[""GU08""]",13
+GU10,giao-dien,vừa,"[""GU09""]",14
+GU11,dong-thoi,nâng cao,"[""GU10"",""CT10"",""CT13""]",17
+GU12,giao-dien,nâng cao,"[""GU11"",""CT10"",""CT13""]",12
+EX01,nhap-xuat-bang,vừa,"[""NP21"",""PD12""]",17
+EX02,nhap-xuat-bang,vừa,"[""EX01"",""NP17""]",12
+EX03,moi-truong,cơ bản,"[""PY03""]",11
+EX04,tien-trinh,vừa,"[""CT02"",""CT03""]",11
+EX06,dong-thoi,nâng cao,"[""CT13""]",17
+EX07,xu-ly-loi,vừa,"[""PY18""]",11
+RD01,trinh-bay-hinh,vừa,"[""VZ09"",""VZ11""]",13
+RD02,mang-numpy,nâng cao,"[""NP08"",""NP09"",""NP19""]",11
+RD03,mang-numpy,nâng cao,"[""NP14"",""NP19""]",12
+RD04,tinh-tren-mang,nâng cao,"[""NP18"",""NP20"",""RD02""]",12
+RD05,lay-mau,nâng cao,"[""NP16"",""NP22"",""NP18""]",13
+TH01,kiem-tra-du-lieu,vừa,"[""RD05"",""PD32""]",9
+TH02,tong-hop-nhom,vừa,"[""TH01""]",8
+TH03,thoi-gian,vừa,"[""TH02""]",9
+TH04,thong-ke,vừa,"[""TH03""]",9
+TH05,bao-cao,nâng cao,"[""TH04"",""PD32""]",9
+TH06,kiem-tra-du-lieu,nâng cao,"[""TH05"",""PD30""]",8
+TH07,bao-cao,nâng cao,"[""TH06""]",10
