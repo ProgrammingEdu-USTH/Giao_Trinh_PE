@@ -1,0 +1,1722 @@
+[
+  {
+    "bai_id": "F01",
+    "can_hoc_truoc": [],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "F02",
+    "can_hoc_truoc": [
+      "F01"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "M01",
+    "can_hoc_truoc": [
+      "F01"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "M02",
+    "can_hoc_truoc": [
+      "M01"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "M03",
+    "can_hoc_truoc": [
+      "M01",
+      "M02"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "M04",
+    "can_hoc_truoc": [
+      "M01",
+      "M02",
+      "M03"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "M05",
+    "can_hoc_truoc": [
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "M06",
+    "can_hoc_truoc": [
+      "M01"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "C01",
+    "can_hoc_truoc": [
+      "F01",
+      "F02"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "C02",
+    "can_hoc_truoc": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "C01"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "C03",
+    "can_hoc_truoc": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "C02"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "C04",
+    "can_hoc_truoc": [
+      "C02",
+      "C03",
+      "M02"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "S01",
+    "can_hoc_truoc": [
+      "F02",
+      "C01",
+      "C02"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "S02",
+    "can_hoc_truoc": [
+      "S01",
+      "C02"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "S03",
+    "can_hoc_truoc": [
+      "S02",
+      "C02",
+      "M02"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "S04",
+    "can_hoc_truoc": [
+      "S01",
+      "S02",
+      "S03",
+      "C03"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "S05",
+    "can_hoc_truoc": [
+      "M02",
+      "S04"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "S06",
+    "can_hoc_truoc": [
+      "C03",
+      "S04",
+      "S05"
+    ],
+    "muc_do": "cơ bản"
+  },
+  {
+    "bai_id": "S07",
+    "can_hoc_truoc": [
+      "S04",
+      "S05",
+      "S06",
+      "M02"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "S08",
+    "can_hoc_truoc": [
+      "C04",
+      "S07"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "S09",
+    "can_hoc_truoc": [
+      "S08",
+      "S05",
+      "S06",
+      "S07"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "S10",
+    "can_hoc_truoc": [
+      "S07",
+      "S08",
+      "S09"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "S11",
+    "can_hoc_truoc": [
+      "M02",
+      "C04",
+      "S10"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "S12",
+    "can_hoc_truoc": [
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "S13",
+    "can_hoc_truoc": [
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S12"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "S14",
+    "can_hoc_truoc": [
+      "S07",
+      "S12",
+      "S13"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "S15",
+    "can_hoc_truoc": [
+      "S03",
+      "S12",
+      "S14"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "S16",
+    "can_hoc_truoc": [
+      "S10",
+      "S11",
+      "S14",
+      "M05"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "S17",
+    "can_hoc_truoc": [
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S16"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "S18",
+    "can_hoc_truoc": [
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S12"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "D01",
+    "can_hoc_truoc": [
+      "C02",
+      "S03",
+      "M05"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "D02",
+    "can_hoc_truoc": [
+      "D01",
+      "C02"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "D03",
+    "can_hoc_truoc": [
+      "D01",
+      "D02",
+      "S03"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "D04",
+    "can_hoc_truoc": [
+      "M03",
+      "M04",
+      "C02",
+      "D01",
+      "D02",
+      "D03"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "D05",
+    "can_hoc_truoc": [
+      "D04",
+      "C02"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "D06",
+    "can_hoc_truoc": [
+      "D04",
+      "D05",
+      "C04"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "D07",
+    "can_hoc_truoc": [
+      "D04",
+      "D05",
+      "D06",
+      "C04"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "D08",
+    "can_hoc_truoc": [
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06",
+      "D07",
+      "S05",
+      "S12"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "D09",
+    "can_hoc_truoc": [
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S12"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "A01",
+    "can_hoc_truoc": [
+      "C02",
+      "S04",
+      "S05",
+      "D05"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "A02",
+    "can_hoc_truoc": [
+      "C02",
+      "D01",
+      "D03",
+      "S08"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "A03",
+    "can_hoc_truoc": [
+      "S04",
+      "S05"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "A04",
+    "can_hoc_truoc": [
+      "S12",
+      "S18",
+      "D09"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "A05",
+    "can_hoc_truoc": [
+      "S13",
+      "S18",
+      "A04"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "B01",
+    "can_hoc_truoc": [
+      "S07",
+      "S08"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "B02",
+    "can_hoc_truoc": [
+      "S07",
+      "S16",
+      "M05",
+      "B01"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "B03",
+    "can_hoc_truoc": [
+      "S07",
+      "S08",
+      "S17",
+      "D05",
+      "D08"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "B04",
+    "can_hoc_truoc": [
+      "M06",
+      "S07",
+      "B03"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "I01",
+    "can_hoc_truoc": [
+      "M06"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "I02",
+    "can_hoc_truoc": [
+      "I01",
+      "M06"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "I03",
+    "can_hoc_truoc": [
+      "I01",
+      "I02",
+      "S07"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "I04",
+    "can_hoc_truoc": [
+      "M06",
+      "I02",
+      "S04"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "I05",
+    "can_hoc_truoc": [
+      "I04",
+      "M06"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "I06",
+    "can_hoc_truoc": [
+      "M06",
+      "I04",
+      "I05"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "Q01",
+    "can_hoc_truoc": [
+      "I01",
+      "I02",
+      "I03",
+      "I04",
+      "M06",
+      "S04"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "Q02",
+    "can_hoc_truoc": [
+      "Q01",
+      "I02",
+      "M06",
+      "S08"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "Q03",
+    "can_hoc_truoc": [
+      "C03",
+      "C04",
+      "Q01",
+      "Q02",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "Q04",
+    "can_hoc_truoc": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "I04",
+      "S07",
+      "S08"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "T01",
+    "can_hoc_truoc": [
+      "M02",
+      "M05",
+      "S12"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "T02",
+    "can_hoc_truoc": [
+      "M05",
+      "T01"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "T03",
+    "can_hoc_truoc": [
+      "T01",
+      "T02",
+      "M05",
+      "I04"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "T04",
+    "can_hoc_truoc": [
+      "T02",
+      "T03",
+      "M05"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "T05",
+    "can_hoc_truoc": [
+      "T02",
+      "T03",
+      "T04",
+      "I04"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "T06",
+    "can_hoc_truoc": [
+      "T01",
+      "T02",
+      "T03",
+      "I01",
+      "I02"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "T07",
+    "can_hoc_truoc": [
+      "T05",
+      "T06",
+      "I02",
+      "I03",
+      "I04"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "P01",
+    "can_hoc_truoc": [
+      "I01",
+      "Q01",
+      "T01"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "P02",
+    "can_hoc_truoc": [
+      "P01",
+      "M06",
+      "S08"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "P03",
+    "can_hoc_truoc": [
+      "I04",
+      "I06",
+      "P02"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "P04",
+    "can_hoc_truoc": [
+      "Q02",
+      "Q03",
+      "P02"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "P05",
+    "can_hoc_truoc": [
+      "B02",
+      "P03",
+      "P04"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "P06",
+    "can_hoc_truoc": [
+      "T01",
+      "T03",
+      "T06",
+      "P01"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "P07",
+    "can_hoc_truoc": [
+      "T05",
+      "P02",
+      "P06",
+      "M05"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "P08",
+    "can_hoc_truoc": [
+      "Q04",
+      "T03",
+      "A04",
+      "P01"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "P09",
+    "can_hoc_truoc": [
+      "A05",
+      "T01",
+      "P07"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "O01",
+    "can_hoc_truoc": [
+      "M02",
+      "M04",
+      "C03",
+      "S11"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "O02",
+    "can_hoc_truoc": [
+      "O01",
+      "M05",
+      "S16"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "O03",
+    "can_hoc_truoc": [
+      "D04",
+      "D06",
+      "D07",
+      "M04"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "O04",
+    "can_hoc_truoc": [
+      "A02",
+      "D03",
+      "S08"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "O05",
+    "can_hoc_truoc": [
+      "A01",
+      "S08",
+      "O01"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "O06",
+    "can_hoc_truoc": [
+      "A02",
+      "M06",
+      "B04"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "O07",
+    "can_hoc_truoc": [
+      "S18",
+      "I04",
+      "Q04",
+      "T05",
+      "T06",
+      "A01"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "Z01",
+    "can_hoc_truoc": [
+      "S01",
+      "S02",
+      "S03",
+      "S12",
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "Z02",
+    "can_hoc_truoc": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14",
+      "S15",
+      "S16",
+      "S17",
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "Z03",
+    "can_hoc_truoc": [
+      "S18",
+      "D09",
+      "A04",
+      "A05",
+      "B03"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "Z04",
+    "can_hoc_truoc": [
+      "I01",
+      "I02",
+      "I03",
+      "I04",
+      "I05",
+      "I06",
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD01",
+    "can_hoc_truoc": [
+      "C02",
+      "S05",
+      "S07",
+      "S09",
+      "S11"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD02",
+    "can_hoc_truoc": [
+      "C03",
+      "C04",
+      "M02"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD03",
+    "can_hoc_truoc": [
+      "D04",
+      "M04"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD04",
+    "can_hoc_truoc": [
+      "AD03",
+      "D04",
+      "D05",
+      "D06"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD05",
+    "can_hoc_truoc": [
+      "AD04",
+      "D06",
+      "AD03"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD06",
+    "can_hoc_truoc": [
+      "AD04",
+      "AD05",
+      "AD03"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD07",
+    "can_hoc_truoc": [
+      "AD05",
+      "AD03",
+      "AD04",
+      "AD06",
+      "D07"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD08",
+    "can_hoc_truoc": [
+      "AD07",
+      "AD05",
+      "AD06"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD09",
+    "can_hoc_truoc": [
+      "D03",
+      "D08",
+      "D09",
+      "D01",
+      "D02"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD10",
+    "can_hoc_truoc": [
+      "S16",
+      "S17",
+      "AD01"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD11",
+    "can_hoc_truoc": [
+      "S18",
+      "A04",
+      "AD01"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD12",
+    "can_hoc_truoc": [
+      "S13",
+      "S14",
+      "S15",
+      "A05",
+      "AD11"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD13",
+    "can_hoc_truoc": [
+      "A01",
+      "AD01"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD14",
+    "can_hoc_truoc": [
+      "A02",
+      "O04",
+      "AD13"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD15",
+    "can_hoc_truoc": [
+      "A03",
+      "I05",
+      "AD01"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD17",
+    "can_hoc_truoc": [
+      "O06",
+      "M06"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD20",
+    "can_hoc_truoc": [
+      "B01",
+      "P01"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD22",
+    "can_hoc_truoc": [
+      "B02",
+      "AD20",
+      "M05",
+      "AD13"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD23",
+    "can_hoc_truoc": [
+      "I01",
+      "M06"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD24",
+    "can_hoc_truoc": [
+      "I02",
+      "AD23"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD25",
+    "can_hoc_truoc": [
+      "I02",
+      "AD24"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD26",
+    "can_hoc_truoc": [
+      "I03",
+      "AD24"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD27",
+    "can_hoc_truoc": [
+      "I04",
+      "AD24"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD28",
+    "can_hoc_truoc": [
+      "AD27"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD29",
+    "can_hoc_truoc": [
+      "I05",
+      "AD24"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD30",
+    "can_hoc_truoc": [
+      "I05",
+      "AD27"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD31",
+    "can_hoc_truoc": [
+      "I06",
+      "AD29"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD32",
+    "can_hoc_truoc": [
+      "Q01",
+      "M06"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD33",
+    "can_hoc_truoc": [
+      "Q02",
+      "AD32"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD34",
+    "can_hoc_truoc": [
+      "Q02",
+      "AD33"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD35",
+    "can_hoc_truoc": [
+      "Q03",
+      "M06"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD36",
+    "can_hoc_truoc": [
+      "AD33",
+      "AD34",
+      "AD35"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD38",
+    "can_hoc_truoc": [
+      "T01",
+      "T02",
+      "M05"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD39",
+    "can_hoc_truoc": [
+      "T03",
+      "AD38"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD40",
+    "can_hoc_truoc": [
+      "T04",
+      "AD39"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD41",
+    "can_hoc_truoc": [
+      "T04",
+      "AD38"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD42",
+    "can_hoc_truoc": [
+      "T05",
+      "AD38"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD43",
+    "can_hoc_truoc": [
+      "T06",
+      "AD25"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD44",
+    "can_hoc_truoc": [
+      "T07",
+      "AD43"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD45",
+    "can_hoc_truoc": [
+      "T07",
+      "AD43"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD46",
+    "can_hoc_truoc": [
+      "P01",
+      "AD23"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD47",
+    "can_hoc_truoc": [
+      "P02",
+      "AD46"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD48",
+    "can_hoc_truoc": [
+      "P04",
+      "AD33",
+      "AD47"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD50",
+    "can_hoc_truoc": [
+      "P06",
+      "AD39"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD51",
+    "can_hoc_truoc": [
+      "P07",
+      "AD42"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD52",
+    "can_hoc_truoc": [
+      "P07",
+      "AD51"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD53",
+    "can_hoc_truoc": [
+      "P08",
+      "AD36",
+      "AD45"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD55",
+    "can_hoc_truoc": [
+      "O07",
+      "AD36",
+      "AD25",
+      "AD24",
+      "AD35"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD56",
+    "can_hoc_truoc": [
+      "AD55",
+      "AD42",
+      "AD44",
+      "AD43",
+      "AD45"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD57",
+    "can_hoc_truoc": [
+      "AD55",
+      "AD14",
+      "S18",
+      "O07"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD58",
+    "can_hoc_truoc": [
+      "AD55",
+      "AD57"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD59",
+    "can_hoc_truoc": [
+      "Z03",
+      "AD09",
+      "AD10",
+      "AD12",
+      "AD11",
+      "AD39",
+      "AD40",
+      "AD41",
+      "AD42"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD61",
+    "can_hoc_truoc": [
+      "AD02",
+      "AD10",
+      "C03",
+      "C04",
+      "S16"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD62",
+    "can_hoc_truoc": [
+      "AD51",
+      "AD52"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD63",
+    "can_hoc_truoc": [
+      "AD39",
+      "AD41",
+      "AD42"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD64",
+    "can_hoc_truoc": [
+      "AD47",
+      "AD31"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD65",
+    "can_hoc_truoc": [
+      "AD42",
+      "AD39",
+      "AD40",
+      "AD41",
+      "AD50",
+      "AD51"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD66",
+    "can_hoc_truoc": [
+      "AD51",
+      "AD47"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD67",
+    "can_hoc_truoc": [
+      "C01"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "AD68",
+    "can_hoc_truoc": [
+      "O05",
+      "AD13"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD16",
+    "can_hoc_truoc": [
+      "O05",
+      "AD68",
+      "S10",
+      "AD13"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD69",
+    "can_hoc_truoc": [
+      "O06",
+      "M06",
+      "AD17"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD70",
+    "can_hoc_truoc": [
+      "B04",
+      "M06"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD71",
+    "can_hoc_truoc": [
+      "B04",
+      "M06"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD72",
+    "can_hoc_truoc": [
+      "B03",
+      "AD01",
+      "S17"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD18",
+    "can_hoc_truoc": [
+      "B03",
+      "AD01",
+      "AD72",
+      "S12"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD19",
+    "can_hoc_truoc": [
+      "B04",
+      "M06",
+      "AD72"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD37",
+    "can_hoc_truoc": [
+      "Q04",
+      "AD36",
+      "AD18"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD60",
+    "can_hoc_truoc": [
+      "Z01",
+      "Z02",
+      "AD06",
+      "AD37",
+      "AD40"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD73",
+    "can_hoc_truoc": [
+      "B01",
+      "P01",
+      "I01"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD21",
+    "can_hoc_truoc": [
+      "B02",
+      "AD20",
+      "AD73"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD49",
+    "can_hoc_truoc": [
+      "P05",
+      "AD48",
+      "AD21"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD74",
+    "can_hoc_truoc": [
+      "I04",
+      "AD24"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD75",
+    "can_hoc_truoc": [
+      "I06",
+      "AD29",
+      "M06"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD76",
+    "can_hoc_truoc": [
+      "Q01",
+      "M06",
+      "AD74"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD77",
+    "can_hoc_truoc": [
+      "Q02",
+      "AD76",
+      "AD30"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD78",
+    "can_hoc_truoc": [
+      "AD01",
+      "S10",
+      "S11",
+      "AD35"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD79",
+    "can_hoc_truoc": [
+      "P01",
+      "AD23",
+      "P02"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD80",
+    "can_hoc_truoc": [
+      "P04",
+      "AD33",
+      "AD34",
+      "AD35",
+      "AD36",
+      "P05"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD81",
+    "can_hoc_truoc": [
+      "P09",
+      "AD51"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD54",
+    "can_hoc_truoc": [
+      "P09",
+      "AD51",
+      "AD81"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD82",
+    "can_hoc_truoc": [
+      "P09",
+      "AD51"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD83",
+    "can_hoc_truoc": [
+      "AD55",
+      "AD57"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD84",
+    "can_hoc_truoc": [
+      "AD55",
+      "AD57"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "AD85",
+    "can_hoc_truoc": [
+      "S13",
+      "S14",
+      "S15",
+      "A05"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "USTH01",
+    "can_hoc_truoc": [
+      "C01"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "USTH02",
+    "can_hoc_truoc": [
+      "C02",
+      "C03",
+      "C04"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "USTH03",
+    "can_hoc_truoc": [
+      "F02",
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "USTH04",
+    "can_hoc_truoc": [
+      "USTH02",
+      "USTH03"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "USTH05",
+    "can_hoc_truoc": [
+      "D04"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "USTH06",
+    "can_hoc_truoc": [
+      "D01",
+      "C02"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "USTH07",
+    "can_hoc_truoc": [
+      "I04",
+      "S12",
+      "S13",
+      "S14",
+      "S15"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "USTH08",
+    "can_hoc_truoc": [
+      "USTH06"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "USTH09",
+    "can_hoc_truoc": [
+      "D09",
+      "S12"
+    ],
+    "muc_do": "trung cấp"
+  },
+  {
+    "bai_id": "USTH10",
+    "can_hoc_truoc": [
+      "USTH03",
+      "USTH04",
+      "S14"
+    ],
+    "muc_do": "nâng cao"
+  },
+  {
+    "bai_id": "USTH11",
+    "can_hoc_truoc": [
+      "USTH04",
+      "USTH09"
+    ],
+    "muc_do": "nâng cao"
+  }
+]
