@@ -2,7 +2,7 @@
 
 > Bạn muốn học gì và đã tự làm được những việc nào? Hãy chọn để xem thử lộ trình. Bạn có thể sửa câu trả lời trong Hồ sơ, thêm lại bài đã bỏ qua hoặc chọn **Để sau** để học ngay.
 
-**Dành cho người soạn và đội web.** Bộ câu hỏi của [#14](https://github.com/ProgrammingEdu-USTH/Giao_Trinh_PE/issues/14) có 12 câu trong 6 nhóm của [màn khảo sát #109](https://github.com/ProgrammingEdu-USTH/pe-usth/issues/109). Chỉ người chọn nhiều mảng mới thấy câu 2. Câu 3–9 nằm chung trong một danh sách đánh dấu. Không cần 12 màn hình hay 12 trường dữ liệu.
+**Dành cho người soạn và đội web.** Bộ câu hỏi của [#14](https://github.com/ProgrammingEdu-USTH/Giao_Trinh_PE/issues/14) có 12 câu trong 6 nhóm của [màn khảo sát #109](https://github.com/ProgrammingEdu-USTH/pe-usth/issues/109). Người chọn nhiều mảng trả lời thêm câu 2. Các mục tiêu khác có 11 câu trên 5 màn hình. Câu 3–9 có lựa chọn riêng cho từng câu và cùng nằm trên một màn hình.
 
 Kết quả là gợi ý có thể sửa. Việc tự khai chỉ ảnh hưởng đến bài được đề xuất, không ghi nhận hoàn thành, công nhận năng lực hay cấp quyền lợi. Chỉ hỏi bằng lựa chọn có sẵn, không có ô nhập tên, email, trường, địa chỉ hoặc văn bản tự do.
 
@@ -37,25 +37,29 @@ Nền chung tới `PY18` luôn đứng trước các chặng còn lại. Mảng 
 
 ## 2. Kinh nghiệm và kiến thức nền
 
-**Câu 3–9. Bạn đã tự làm được những việc nào?** Đánh dấu từng việc bạn có thể tự làm mà không cần xem lời giải từng bước. Nếu chưa làm hoặc chưa chắc, để trống. Chọn **Chưa làm được việc nào** để bỏ mọi dấu chọn. Khi đánh dấu một việc, bỏ lựa chọn này.
+**Chọn Có hoặc Chưa cho từng câu.** Chọn **Có** nếu bạn tự làm được mà không cần xem lời giải từng bước. Nếu chưa làm hoặc chưa chắc, chọn **Chưa**. Nút **Chưa làm được việc nào** chọn Chưa cho cả bảy câu. Bạn vẫn có thể sửa từng câu sau đó.
 
-Mỗi hàng có hai khả năng. **Có** đáp ứng một điều kiện trong bảng tính mốc bên dưới. **Chưa hoặc chưa chắc** giữ lại phần cần học tương ứng. Không cộng điểm theo số ô đã chọn.
+| Câu | Câu hỏi | Mã lưu khi chọn Có | Đo điều gì? | Bỏ câu này thì mất gì? |
+|---|---|---|---|---|
+| 3 | Bạn có thể viết hàm Python dùng vòng lặp để cộng tiền các đơn hàng không? | `py-ham-lap` | Hàm, vòng lặp và biến tích lũy | Dễ bỏ qua nền Python khi người học mới biết gọi hàm thư viện. |
+| 4 | Bạn có thể dùng `try/except` để xử lý trường hợp nhập chữ thay vì số không? | `py-xu-ly-loi` | Xử lý dữ liệu không hợp lệ | Biết viết vòng lặp có thể bị hiểu nhầm là đã biết xử lý lỗi. |
+| 5 | Bạn có thể tạo mảng NumPy và lấy phần tử theo vị trí không? | `numpy-mang` | Mảng và chỉ số | Thiếu căn cứ để bỏ các bài mảng cơ bản dùng chung cho NumPy và pandas. |
+| 6 | Bạn có thể dùng NumPy để tính giá trung bình mỗi cốc từ đơn giá và số lượng bán ra của từng món không? | `numpy-tb-trong-so` | Trung bình có trọng số | Biết lấy phần tử có thể bị tính thành biết tổng hợp số liệu. |
+| 7 | Bạn có thể dùng pandas lọc các đơn trên 100.000 đồng không? | `pandas-loc` | Lọc hàng theo điều kiện | Không biết người học có tự chọn được các hàng cần tổng hợp hay chưa. |
+| 8 | Bạn có thể dùng `groupby` trong pandas để tính doanh thu từng quầy không? | `pandas-gom-nhom` | Gom nhóm và tính tổng | Biết lọc hàng có thể làm mất bài luyện gom nhóm. |
+| 9 | Bạn có thể dùng `GROUP BY` và `HAVING` trong SQL để tìm quầy có trên 10 đơn không? | `sql-nhom-having` | Tổng hợp và lọc nhóm trong SQL | Không phân biệt được người chỉ biết pandas với người đã làm được truy vấn SQL theo nhóm. |
 
-| Câu | Việc đã tự làm được | Đo điều gì? | Bỏ câu này thì mất gì? |
-|---|---|---|---|
-| 3 | Viết hàm Python dùng vòng lặp để cộng tiền từng đơn hàng. | Hàm, vòng lặp và biến tích lũy | Có thể bỏ nền Python khi người học mới biết gọi hàm thư viện. |
-| 4 | Dùng `try/except` để xử lý khi người dùng nhập chữ vào ô số. | Xử lý dữ liệu không hợp lệ | Biết viết vòng lặp sẽ bị hiểu nhầm là đã biết xử lý lỗi. |
-| 5 | Tạo mảng NumPy và lấy một phần tử theo vị trí. | Mảng và chỉ số | Thiếu căn cứ để bỏ các bài mảng cơ bản dùng chung cho NumPy và pandas. |
-| 6 | Dùng NumPy tính giá trung bình mỗi cốc từ đơn giá và số cốc bán được của từng món. | Trung bình có trọng số | Biết lấy phần tử có thể bị tính thành biết tổng hợp số liệu. |
-| 7 | Dùng pandas lọc các đơn trên 100.000 đồng. | Lọc hàng theo điều kiện | Không biết người học có tự chọn được các hàng cần tổng hợp hay chưa. |
-| 8 | Dùng `groupby` trong pandas để tính doanh thu từng quầy. | Gom nhóm và tính tổng | Biết lọc hàng có thể làm mất bài luyện gom nhóm. |
-| 9 | Viết SQL dùng `GROUP BY` và `HAVING` để tìm quầy có trên 10 đơn. | Tổng hợp và lọc nhóm trong SQL | Không phân biệt được người chỉ biết pandas với người đã làm được truy vấn SQL theo nhóm. |
+### Lưu câu trả lời trong `skill_detail`
 
-### Từ dấu chọn đến `skill_detail`
+Ban đầu để trống cả bảy câu. Người học có thể chọn **Để sau** bất cứ lúc nào. Khi hoàn tất, cả bảy câu đều phải có câu trả lời. Ghi mã của từng câu **Có** theo thứ tự câu 3–9, mỗi mã một lần. Câu **Chưa** không thêm mã. Mảng `[]` nghĩa là cả bảy câu đều trả lời Chưa. Bản chưa hoàn tất không được tự đổi thành bảy câu Chưa.
 
-Chỉ thêm mã khi **đủ tất cả** câu trong hàng. Duyệt các hàng độc lập, mỗi mã tối đa một lần. Nếu không đủ hàng nào, gửi `[]`. Cho xem các mốc được đề xuất bỏ qua trước khi bắt đầu.
+Khi mở lại một bản hoàn tất, đặt **Có** nếu mã của câu nằm trong `skill_detail`, **Chưa** nếu vắng mã. Khi sửa, tạo lại danh sách từ bảy câu hiện tại. Cách này giữ được cả 128 tổ hợp trả lời, kể cả khi chưa đủ mốc nào.
 
-| Các câu đã đánh dấu | Mã gửi | Bài mốc | Nếu thiếu một điều kiện |
+### Tính các mốc cho `daLam`
+
+Trước khi ghép lộ trình, chỉ thêm một mốc vào `daLam` khi **tất cả** câu trong hàng đều là Có. Duyệt bốn hàng độc lập, mỗi mốc tối đa một lần. Nếu chưa đủ mốc nào, dùng `daLam = []`. Giữ nguyên `skill_detail` để lần sau mở lại. Cho người học xem các bài mốc được đề xuất bỏ qua trước khi bắt đầu.
+
+| Các câu trả lời Có | Mã dùng khi ghép bài | Bài mốc | Nếu thiếu một điều kiện |
 |---|---|---|---|
 | 3 và 4 | `ham-vong-lap` | `PY18` | Giữ bài xử lý lỗi nếu lộ trình có bài này. |
 | 3, 5 và 6 | `numpy` | `NP16` | Giữ phần tính toán NumPy chưa được bao phủ. |
@@ -64,9 +68,9 @@ Chỉ thêm mã khi **đủ tất cả** câu trong hàng. Duyệt các hàng đ
 
 Quy tắc trên dựa vào các bài học trước của từng mốc trong [đồ thị #136](https://github.com/ProgrammingEdu-USTH/pe-usth/blob/dd578127cb627b053b72972c846c4437d26124fb/frontend/src/lib/lo-trinh/can-hoc-truoc.json). Cả `NP16` và `PD14` đều cần nền tới `PY16` và mảng `NP01`–`NP03`. Vì vậy cả hai cần câu 3 và 5. Không bắt người biết pandas phải biết trung bình có trọng số. Chỉ `PY18` cần câu 4.
 
-Ví dụ, chọn 3, 5 và 7 thì chưa đủ mốc nào. Chọn thêm 8 thì gửi `["pandas"]`. Nếu chưa chọn 4, `PY18` vẫn nằm trong nền chung của lộ trình nhiều mảng. Khi người học mới làm được một phần, giải thích mốc nào còn thiếu và cho phép học lại.
+**Ví dụ khi sửa trong Hồ sơ.** Chọn Có ở câu 3, 5 và 7, Chưa ở các câu còn lại. Lưu `["py-ham-lap","numpy-mang","pandas-loc"]`. Mở lại, ba câu này vẫn là Có dù `daLam = []`. Đổi câu 8 thành Có sẽ thêm `pandas-gom-nhom` vào danh sách lưu và cho `daLam = ["pandas"]`. Đổi câu 8 về Chưa chỉ bỏ mã của câu 8, giữ nguyên ba câu trước.
 
-Trước khi lưu, hiển thị lời nhắc “Chỉ những nhóm kỹ năng đã đủ điều kiện mới được lưu. Khi mở lại, bạn sẽ cần chọn lại các việc còn lẻ.” Nếu người học bỏ chọn một việc, tính lại cả bốn mốc. Những bài chung vẫn được bỏ qua nếu còn mốc khác bao phủ.
+Sau mỗi lần sửa, tính lại cả bốn mốc. Những bài chung vẫn được bỏ qua nếu còn mốc khác bao phủ. Nếu câu 4 là Chưa, `PY18` vẫn nằm trong nền chung của lộ trình nhiều mảng.
 
 ## 3. Thời gian, sở thích và năm học
 
@@ -112,7 +116,7 @@ Mốc hè sau năm 3 là giả định của Quán Mây. Không coi đó là l�
 ## 4. Cách xác định mức khởi điểm và bài đầu tiên
 
 1. Chọn đích ở câu 1, xếp chặng theo câu 2. Với mỗi chặng, lấy bài đích và lần ngược tất cả bài cần học trước. Mỗi bài chỉ xuất hiện một lần.
-2. Từ các mã ở câu 3–9, lấy hợp của các bài mốc và toàn bộ bài cần học trước của chúng. Chỉ tạm ẩn những bài có trong lộ trình. Khi đã có tiến độ, bộ ghép còn loại bài đã học và phần đã vững riêng, không tính trùng.
+2. Tính `daLam` theo bảng ở mục 2, rồi lấy hợp của các bài mốc và toàn bộ bài cần học trước của chúng. Chỉ tạm ẩn những bài có trong lộ trình. Khi đã có tiến độ, bộ ghép còn loại bài đã học và phần đã vững riêng, không tính trùng.
 3. Xếp bài cần học trước lên trước. Nếu có nhiều bài cùng sẵn sàng, dùng thứ tự trong khóa. Gợi ý bài còn lại đầu tiên, kèm lý do và lựa chọn xem lại các bài đã ẩn. Nếu đã hết bài, cho xem lại hoặc đổi mục tiêu.
 
 | Mức khởi điểm gợi ý cho người mới | Điều kiện | Cách trình bày |
@@ -127,9 +131,10 @@ Mốc hè sau năm 3 là giả định của Quán Mây. Không coi đó là l�
 
 Các ca dưới đây dùng người học giả định, chưa có tiến độ. Số bài theo [bộ ghép #136](https://github.com/ProgrammingEdu-USTH/pe-usth/blob/dd578127cb627b053b72972c846c4437d26124fb/frontend/src/lib/lo-trinh/ghep.ts).
 
-| Mục tiêu | Câu đã chọn trong nhóm 3–9 | Mã kỹ năng | Bài đầu | Còn lại |
+| Mục tiêu | Câu trả lời Có trong nhóm 3–9 | Mốc trong `daLam` | Bài đầu | Còn lại |
 |---|---|---|---|---:|
 | Dữ liệu | Không có | `[]` | `PY01` | 96 |
+| Dữ liệu | 3, 5, 7 | `[]` | `PY01` | 96 |
 | Dữ liệu | 3, 4 | `ham-vong-lap` | `NP01` | 80 |
 | Dữ liệu | 3, 5, 6 | `numpy` | `NP13` | 67 |
 | Dữ liệu | 3, 5, 7, 8 | `pandas` | `NP04` | 63 |
@@ -143,20 +148,20 @@ Ví dụ cuối của nhóm nhiều mảng còn 144 phút. Nếu chọn dưới 
 
 ## 5. Đối chiếu với giao diện và API
 
-Bảng mã trên là đề xuất cho [API #108](https://github.com/ProgrammingEdu-USTH/pe-usth/issues/108) và [SurveyDto trong PR #155](https://github.com/ProgrammingEdu-USTH/pe-usth/blob/9709a68c03133944f8024c63eabcddbd9a02bd0b/src/user/dto/user.dto.ts). Bản này đã giới hạn `career_target`, `areas` và `interest`. Ba trường `skill_detail`, `time`, `year` mới kiểm tra dạng mã. Khi chốt, dùng đúng các giá trị ở trên để giới hạn từng trường. Ví dụ `pandas-loc` trong test thử của #155 cần đổi thành `pandas` cho khớp bộ ghép.
+Bảng mã trên là đề xuất cho [API #108](https://github.com/ProgrammingEdu-USTH/pe-usth/issues/108) và [SurveyDto trong PR #155](https://github.com/ProgrammingEdu-USTH/pe-usth/blob/9709a68c03133944f8024c63eabcddbd9a02bd0b/src/user/dto/user.dto.ts). Bản này đã giới hạn `career_target`, `areas` và `interest`. Ba trường `skill_detail`, `time`, `year` mới kiểm tra dạng mã. Khi chốt, giới hạn `skill_detail` theo bảy mã ở mục 2, `time` và `year` theo mục 3. Bốn mã mốc chỉ dùng trong bộ ghép.
 
 - **Trả lời.** Gửi một `career_target`. Hai mảng `areas` và `skill_detail` không chứa mã trùng. Chỉ gửi `areas` cho `nhieu-mang`. Không gửi chuỗi rỗng, `null`, nhãn tiếng Việt, số câu, mức khởi điểm hay số phút quy đổi.
-- **Ghép lộ trình.** Chuyển `career_target` sang `mucTieu`, `skill_detail` sang `daLam` và `time` sang `phutMoiTuan`. Với `nhieu-mang`, dùng `areas` làm `mang`. Để ưu tiên đúng mảng trong lộ trình tạm của `ai` hoặc `database`, đề xuất truyền `mang` bằng `[mucTieu]` ngay khi gọi bộ ghép, không thêm `areas` vào dữ liệu gửi API. Các trường hợp khác dùng thứ tự mặc định.
-- **Sửa câu trả lời.** Chỉ lưu các mốc đã đủ điều kiện. Khi mở lại, đánh dấu các câu tạo nên những mốc đó. Các dấu chọn lẻ chưa đủ mốc không thể khôi phục từ bốn mã. Báo rõ điều này trước khi lưu.
+- **Ghép lộ trình.** Chuyển `career_target` sang `mucTieu` và `time` sang `phutMoiTuan`. Tính `daLam` từ `skill_detail` theo mục 2 mỗi lần gọi bộ ghép. Truyền thẳng bảy mã câu hỏi cho bộ ghép sẽ làm sai kết quả. Với `nhieu-mang`, dùng `areas` làm `mang`. Với `ai` hoặc `database`, truyền `mang` bằng `[mucTieu]` cho lộ trình tạm, không thêm `areas` vào dữ liệu gửi API. Các trường hợp khác dùng thứ tự mặc định.
+- **Mở lại và chuyển tài khoản.** Dùng nguyên danh sách `skill_detail` khi lưu trên máy, chuyển từ khách lên tài khoản và đọc từ Hồ sơ. Nếu thiếu trường này hoặc gặp mã mốc của bản nháp cũ, mời trả lời lại nhóm 3–9 vì không thể suy ra chính xác từng câu.
 - **Để sau.** Chỉ gửi `{"skipped":true}`. Không gửi lựa chọn dở dang, không tính là đã khảo sát. Cho học ngay theo lộ trình mặc định, dùng chuyện quán nước nếu chưa có lựa chọn cũ. Cho mở lại từ Hồ sơ thay vì hỏi lại mỗi lần đăng nhập.
 
-Ví dụ dưới đây minh họa dữ liệu gửi khi người học muốn thử SQL rồi tới AI, tự làm được câu 3 và 4, học năm hai và thích bóng đá. Kết quả dự kiến bắt đầu ở `F01` với 49 bài còn lại.
+Ví dụ dưới đây minh họa dữ liệu gửi khi người học muốn thử SQL rồi tới AI, trả lời Có ở câu 3 và 4, học năm hai và thích bóng đá. Bộ ghép nhận `daLam = ["ham-vong-lap"]`. Kết quả dự kiến bắt đầu ở `F01` với 49 bài còn lại.
 
 ```json
 {
   "career_target": "nhieu-mang",
   "areas": ["database", "ai"],
-  "skill_detail": ["ham-vong-lap"],
+  "skill_detail": ["py-ham-lap", "py-xu-ly-loi"],
   "time": "2-4h",
   "interest": "football",
   "year": "2",
